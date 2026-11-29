@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-11-28T19:01:12+00:00",
+ "collected_at": "2026-11-29T19:26:03+00:00",
  "boards_polled": 82,
  "postings": [
   {
@@ -1229,6 +1229,19 @@
    ]
   },
   {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Buyer_R8448",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Buyer",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Buyer_R8448",
+   "posted": "2026-11-09",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
    "id": "ashby:skydio:33f1f123-8cec-4e6a-b125-e8831603a62a",
    "company": "Skydio",
    "org_type": "robotics",
@@ -1942,6 +1955,137 @@
     "ml",
     "robot",
     "vision"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Customer-Success_R8234",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Customer Success",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234",
+   "posted": "2026-10-30",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Co-Op--Service-Readiness-Engineer_R8374",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Co-Op- Service Readiness Engineer",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Co-Op--Service-Readiness-Engineer_R8374",
+   "posted": "2026-10-30",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
+   "posted": "2026-10-30",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Co-op--Machine-Learning-Ops_R8327",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Co-op- Machine Learning Ops",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Co-op--Machine-Learning-Ops_R8327",
+   "posted": "2026-10-30",
+   "pay": null,
+   "matched": [
+    "machine learning"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "MBA Intern- Executive Projects",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
+   "posted": "2026-10-30",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Robot-Manipulation_R8278",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Robot Manipulation",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Robot-Manipulation_R8278",
+   "posted": "2026-10-30",
+   "pay": null,
+   "matched": [
+    "manipulat",
+    "robot"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Industrial Controls",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
+   "posted": "2026-10-30",
+   "pay": null,
+   "matched": [
+    "controls"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Data-Engineer_R7967",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Data Engineer",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
+   "posted": "2026-10-30",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Machine-Learning-Ops_R8202",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Machine Learning Ops",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202",
+   "posted": "2026-10-30",
+   "pay": null,
+   "matched": [
+    "machine learning"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Co-op- Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
+   "posted": "2026-10-30",
+   "pay": null,
+   "matched": [
+    "intern"
    ]
   },
   {
@@ -6516,27 +6660,6 @@
     "kinematic",
     "machine learning"
    ]
-  },
-  {
-   "id": "simplify:application?embed=true",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Human Computer Lab",
-   "title": "Controls Engineer Intern",
-   "location": "Toronto, ON, Canada; SF",
-   "url": "https://jobs.ashbyhq.com/human-computer-lab/3ceb956a-f231-4238-bb2e-365515b930a7/application?embed=true",
-   "posted": "2026-07-01",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "terms": [
-    "Fall 2026"
-   ],
-   "matched": [
-    "controls"
-   ]
   }
  ],
  "errors": [
@@ -6566,19 +6689,9 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
   },
   {
-   "company": "Toyota Motor North America",
-   "ats": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
-  },
-  {
    "company": "Boston Dynamics",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-  },
-  {
-   "company": "Symbotic",
-   "ats": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
   },
   {
    "company": "Oshkosh / JLG",
