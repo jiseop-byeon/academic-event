@@ -1,7 +1,158 @@
 {
- "collected_at": "2026-11-29T19:26:03+00:00",
+ "collected_at": "2026-12-01T00:11:03+00:00",
  "boards_polled": 82,
  "postings": [
+  {
+   "id": "greenhouse:waymo:jobs?gh_jid=8414710",
+   "company": "Waymo",
+   "org_type": "autonomy",
+   "title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
+   "location": "Mountain View, California, United States",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
+   "posted": "2026-11-30",
+   "pay": null,
+   "matched": [
+    "simulation"
+   ]
+  },
+  {
+   "id": "lever:tri:6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
+   "company": "Toyota Research Institute",
+   "org_type": "lab",
+   "title": "Robotics Intern, Mobile Manipulation",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
+   "posted": "2026-11-30",
+   "pay": null,
+   "matched": [
+    "manipulat",
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern - Mobile Manipulation",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply",
+   "posted": "2026-11-30",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "manipulat",
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:AI---Computer-Vision-Intern_R7675",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Thornton Tomasetti",
+   "title": "AI & Computer Vision Intern",
+   "location": "NYC",
+   "url": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675",
+   "posted": "2026-11-30",
+   "degrees": [],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "computer vision"
+   ]
+  },
+  {
+   "id": "simplify:?ats=successfactors",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Paccar",
+   "title": "Advanced Controls Automated Vehicle Diagnostics Intern 1",
+   "location": "Mount Vernon, WA",
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/?ats=successfactors",
+   "posted": "2026-11-30",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "controls"
+   ]
+  },
+  {
+   "id": "simplify:?ats=successfactors",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Paccar",
+   "title": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
+   "location": "Mount Vernon, WA",
+   "url": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors",
+   "posted": "2026-11-30",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "controls"
+   ]
+  },
+  {
+   "id": "simplify:Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructur",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "National Laboratory of the Rockies",
+   "title": "Spring Semester Undergraduate Intern - Vehicle Infrastructure Analysis",
+   "location": "Golden, CO",
+   "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639",
+   "posted": "2026-11-30",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Spring 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
+   "id": "simplify:Engineering-AI-Analytics-for-Robotics-Intern_2643387",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "KLA",
+   "title": "Engineering AI Analytics for Robotics Intern",
+   "location": "Milpitas, CA",
+   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387",
+   "posted": "2026-11-30",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "robot"
+   ]
+  },
   {
    "id": "greenhouse:samsungresearchamericainternship:8960746002",
    "company": "Samsung Research America",
@@ -59,24 +210,6 @@
    ],
    "matched": [
     "simulation"
-   ]
-  },
-  {
-   "id": "lever:gravisrobotics:8a4a157c-7569-43e6-82b1-56e84033641d",
-   "company": "Gravis Robotics",
-   "org_type": "construction-robotics",
-   "title": "Data Engineer Intern",
-   "location": "Zurich",
-   "url": "https://jobs.lever.co/gravisrobotics/8a4a157c-7569-43e6-82b1-56e84033641d",
-   "posted": "2026-11-25",
-   "pay": null,
-   "matched": [
-    "autonom",
-    "construction",
-    "control",
-    "lidar",
-    "ml",
-    "physical ai"
    ]
   },
   {
@@ -323,19 +456,6 @@
    "pay": null,
    "matched": [
     "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Software-Engineer--Front-End_R8567-1",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Software Engineer, Front-End",
-   "location": "USA Austin, TX",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
-   "posted": "2026-11-20",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -849,19 +969,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Software-Engineer_R7963",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Software Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-   "posted": "2026-11-16",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "ashby:sunday:fc993997-fb7f-4977-bdff-f09c51d96bf6",
    "company": "Sunday Robotics",
    "org_type": "robotics",
@@ -929,19 +1036,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Co-op---Software-Engineer_R8111",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op - Software Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Software-Engineer_R8111",
-   "posted": "2026-11-13",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "amazon:Amazon (Amazon Robotics, Frontier AI & Robotics, Lab126):2027-applied-science-internship-robotics-united-states",
    "company": "Amazon (Amazon Robotics, Frontier AI & Robotics, Lab126)",
    "org_type": "bigtech",
@@ -1005,20 +1099,6 @@
     "N/A"
    ],
    "matched": [
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- PhD Applied Scientist, Robotics Planning",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
-   "posted": "2026-11-12",
-   "pay": null,
-   "matched": [
-    "applied scientist",
     "robot"
    ]
   },
@@ -1229,19 +1309,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Buyer_R8448",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Buyer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Buyer_R8448",
-   "posted": "2026-11-09",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "ashby:skydio:33f1f123-8cec-4e6a-b125-e8831603a62a",
    "company": "Skydio",
    "org_type": "robotics",
@@ -1436,7 +1503,7 @@
    "id": "ashby:skydio:1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
    "company": "Skydio",
    "org_type": "robotics",
-   "title": "UX Product Design Intern - Winter 2027",
+   "title": "UX Product Design Intern",
    "location": "San Mateo, California, United States",
    "url": "https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
    "posted": "2026-11-06",
@@ -1958,137 +2025,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Customer-Success_R8234",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Customer Success",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234",
-   "posted": "2026-10-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Co-Op--Service-Readiness-Engineer_R8374",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-Op- Service Readiness Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Co-Op--Service-Readiness-Engineer_R8374",
-   "posted": "2026-10-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
-   "posted": "2026-10-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Co-op--Machine-Learning-Ops_R8327",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op- Machine Learning Ops",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Co-op--Machine-Learning-Ops_R8327",
-   "posted": "2026-10-30",
-   "pay": null,
-   "matched": [
-    "machine learning"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "MBA Intern- Executive Projects",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
-   "posted": "2026-10-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Robot-Manipulation_R8278",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Robot Manipulation",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Robot-Manipulation_R8278",
-   "posted": "2026-10-30",
-   "pay": null,
-   "matched": [
-    "manipulat",
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Industrial Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
-   "posted": "2026-10-30",
-   "pay": null,
-   "matched": [
-    "controls"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Data-Engineer_R7967",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Data Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
-   "posted": "2026-10-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Machine-Learning-Ops_R8202",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Machine Learning Ops",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202",
-   "posted": "2026-10-30",
-   "pay": null,
-   "matched": [
-    "machine learning"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op- Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
-   "posted": "2026-10-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "simplify:1126899676481179",
    "org_type": "",
    "pay": null,
@@ -2371,27 +2307,6 @@
    ],
    "matched": [
     "autonom"
-   ]
-  },
-  {
-   "id": "simplify:8046795003",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Samsung",
-   "title": "Power-Thermal Simulation Software Engineer Intern",
-   "location": "San Jose, CA",
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046795003",
-   "posted": "2026-10-28",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "terms": [
-    "N/A"
-   ],
-   "matched": [
-    "simulation"
    ]
   },
   {
@@ -4950,6 +4865,28 @@
    ]
   },
   {
+   "id": "simplify:Co-op---Robot-Perception_R8113-1",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Symbotic",
+   "title": "Robot Perception Co-op",
+   "location": "Wilmington, MA",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Robot-Perception_R8113-1",
+   "posted": "2026-09-23",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Spring 2027"
+   ],
+   "matched": [
+    "perception",
+    "robot"
+   ]
+  },
+  {
    "id": "simplify:application?embed=true",
    "org_type": "",
    "pay": null,
@@ -6689,9 +6626,24 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
   },
   {
+   "company": "Toyota Motor North America",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
+  },
+  {
+   "company": "Mujin",
+   "ats": "lever",
+   "error": "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)"
+  },
+  {
    "company": "Boston Dynamics",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+  },
+  {
+   "company": "Symbotic",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
   },
   {
    "company": "Oshkosh / JLG",
