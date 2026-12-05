@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-04T19:49:20+00:00",
+ "collected_at": "2026-12-05T19:24:18+00:00",
  "boards_polled": 82,
  "postings": [
   {
@@ -90,71 +90,6 @@
    ]
   },
   {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate--Year-Round--Intern---Chiral-Hybrid-Semiconductors_R14670",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate (Year-Round) Intern - Chiral Hybrid Semiconductors",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate--Year-Round--Intern---Chiral-Hybrid-Semiconductors_R14670",
-   "posted": "2026-12-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:hp.wd5.myworkdayjobs.com:Personal-Systems-Engineering-Internship_3171404-1",
-   "company": "HP (SitePrint)",
-   "org_type": "construction-tech",
-   "title": "Personal Systems Engineering Internship",
-   "location": "Spring, Texas, United States of America",
-   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1",
-   "posted": "2026-12-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern - AI Acceleration Engineering",
-   "location": "Warren, Michigan, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
-   "posted": "2026-12-04",
-   "pay": null,
-   "matched": [
-    "ai"
-   ]
-  },
-  {
-   "id": "workday:cat.wd5.myworkdayjobs.com:Intern-Engineering_R0000408149-1",
-   "company": "Caterpillar",
-   "org_type": "construction-tech",
-   "title": "Intern Engineering",
-   "location": "Rio de Janeiro, Rio de Janeiro",
-   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Rio-de-Janeiro-Rio-de-Janeiro/Intern-Engineering_R0000408149-1",
-   "posted": "2026-12-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Production-Summer-Intern_R58185",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Production Summer Intern",
-   "location": "2 Locations",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Production-Summer-Intern_R58185",
-   "posted": "2026-12-03",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "lever:tri:11f5b186-4016-43b8-b180-12ec70f95149",
    "company": "Toyota Research Institute",
    "org_type": "lab",
@@ -226,32 +161,6 @@
    ],
    "matched": [
     "autonom"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Post-Undergraduate-Graduate--Year-Round--Intern---Molecular-Biology_R14633",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Post Undergraduate/Graduate (Year-Round) Intern – Molecular Biology",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Post-Undergraduate-Graduate--Year-Round--Intern---Molecular-Biology_R14633",
-   "posted": "2026-12-03",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14676",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate (Year-Round) Intern – Modeling, Real-Time Simulation and Hardware in the Loop (HIL) Testing of Distribution Systems",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14676",
-   "posted": "2026-12-03",
-   "pay": null,
-   "matched": [
-    "simulation"
    ]
   },
   {
@@ -343,32 +252,6 @@
    ]
   },
   {
-   "id": "workday:hp.wd5.myworkdayjobs.com:College-Intern---Technical_3169164-1",
-   "company": "HP (SitePrint)",
-   "org_type": "construction-tech",
-   "title": "College Intern - Technical",
-   "location": "4 Locations",
-   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1",
-   "posted": "2026-12-03",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:hp.wd5.myworkdayjobs.com:Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1",
-   "company": "HP (SitePrint)",
-   "org_type": "construction-tech",
-   "title": "Software and Engineering Intern Roles - Imaging and Print",
-   "location": "Corvallis, Oregon, United States of America",
-   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1",
-   "posted": "2026-12-03",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "simplify:5500796008",
    "org_type": "",
    "pay": null,
@@ -404,46 +287,6 @@
    ]
   },
   {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Telecom-Intern_R58202-1",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Telecom Intern",
-   "location": "US - CO, Westminster",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Telecom-Intern_R58202-1",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Video-Production-Intern_R58174",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Video Production Intern",
-   "location": "US - OH, Dayton",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Video-Production-Intern_R58174",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Robot-Perception_R7964",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Robot Perception",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "perception",
-    "robot"
-   ]
-  },
-  {
    "id": "greenhouse:samsungresearchamericainternship:8969975002",
    "company": "Samsung Research America",
    "org_type": "lab",
@@ -454,58 +297,6 @@
    "pay": null,
    "matched": [
     "ai"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate Intern (Spring Semester) – Vehicle Infrastructure Analysis",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern--Mining-Vehicle-Analysis-and-Grid-Integration_R14666",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern- Mining Vehicle Analysis and Grid Integration",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Remote-Site/Graduate-Intern--Mining-Vehicle-Analysis-and-Grid-Integration_R14666",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern - Power System Protection Study for IBRs and Data Centers",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern - Integration and Impact of Large Data Centers on Power Systems",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -527,19 +318,6 @@
    ],
    "matched": [
     "computer vision"
-   ]
-  },
-  {
-   "id": "workday:cat.wd5.myworkdayjobs.com:Software-Intern_R0000407583",
-   "company": "Caterpillar",
-   "org_type": "construction-tech",
-   "title": "Software Intern",
-   "location": "Wuxi, Jiangsu",
-   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Wuxi-Jiangsu/Software-Intern_R0000407583",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -589,32 +367,6 @@
    ]
   },
   {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Product-Management-Intern_R58296",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Product Management Intern",
-   "location": "US - CO, Westminster",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
-   "posted": "2026-12-01",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Product-Management-Intern_R58295",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Product Management Intern",
-   "location": "US - CO, Westminster",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295",
-   "posted": "2026-12-01",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "lever:tri:ffaf099f-9456-44bb-aa0a-bbacc003e704",
    "company": "Toyota Research Institute",
    "org_type": "lab",
@@ -659,19 +411,6 @@
    ]
   },
   {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate--Spring--Intern---Mechanical-Engineering_R14617",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate (Spring) Intern - Mechanical Engineering",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate--Spring--Intern---Mechanical-Engineering_R14617",
-   "posted": "2026-12-01",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "simplify:Robotics---Automation-Internship_R1155213",
    "org_type": "",
    "pay": null,
@@ -708,19 +447,6 @@
    ]
   },
   {
-   "id": "workday:cat.wd5.myworkdayjobs.com:Engineering-Intern_R0000407240-1",
-   "company": "Caterpillar",
-   "org_type": "construction-tech",
-   "title": "Engineering Intern",
-   "location": "Tianjin, Tianjin",
-   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Tianjin-Tianjin/Engineering-Intern_R0000407240-1",
-   "posted": "2026-12-01",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "simplify:Internship---Virtual-Training-Development_J-00359208",
    "org_type": "",
    "pay": null,
@@ -752,71 +478,6 @@
    "pay": null,
    "matched": [
     "simulation"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Software-Engineering-Intern_R58120",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Software Engineering Intern",
-   "location": "US - TN, Knoxville",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---TN-Knoxville/Software-Engineering-Intern_R58120",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Software-Engineering-Intern_R57965",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Software Engineering Intern",
-   "location": "US - NH, Portsmouth",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Electrical-Engineering-Intern_R58162",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Electrical Engineering Intern",
-   "location": "US - OH, Dayton",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Electrical-Engineering-Intern_R58162",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Firmware-Engineering-Intern_R58163",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Firmware Engineering Intern",
-   "location": "US - OH, Dayton",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Mechanical-Engineering-Intern_R58158",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Mechanical Engineering Intern",
-   "location": "US - OH, Dayton",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Mechanical-Engineering-Intern_R58158",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -874,33 +535,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Co-op---Robot-Perception_R8113-1",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op - Robot Perception",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Robot-Perception_R8113-1",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "perception",
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:sonyglobal.wd1.myworkdayjobs.com:Intern--PX-Project-Management_JR-119965",
-   "company": "Sony AI",
-   "org_type": "lab",
-   "title": "Intern, PX Project Management",
-   "location": "New York",
-   "url": "https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/New-York/Intern--PX-Project-Management_JR-119965",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "simplify:?ats=successfactors",
    "org_type": "",
    "pay": null,
@@ -919,32 +553,6 @@
    ],
    "matched": [
     "controls"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate---Graduate--Spring---Summer--Intern---Cyber-Security-Research---5G_R14555",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate / Graduate (Spring / Summer) Intern - Cyber Security Research – 5G",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate---Graduate--Spring---Summer--Intern---Cyber-Security-Research---5G_R14555",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate--10-12-weeks--Intern---AI-ML-for-Cybersecurity_R14563",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Student Intern (Winter / Spring) - SI/ML for Cybersecurity",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate--10-12-weeks--Intern---AI-ML-for-Cybersecurity_R14563",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ml"
    ]
   },
   {
@@ -1011,58 +619,6 @@
    ]
   },
   {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Research-and-Development---Driving-Simulation--Automated-Driving-Enabled-Vehicles_JR-202621733",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern - Research and Development - Driving Simulation, Automated Driving-Enabled Vehicles",
-   "location": "Warren, Michigan, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Driving-Simulation--Automated-Driving-Enabled-Vehicles_JR-202621733",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "simulation"
-   ]
-  },
-  {
-   "id": "workday:bentleysystems.wd5.myworkdayjobs.com:Intern_R151",
-   "company": "Bentley Systems",
-   "org_type": "construction-tech",
-   "title": "Intern",
-   "location": "2 Locations",
-   "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Hoofddorp-North-Holland-Netherlands/Intern_R151",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Software-Engineering-Intern_R58214",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Software Engineering Intern",
-   "location": "US - OR, Lake Oswego",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214",
-   "posted": "2026-11-29",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:cat.wd5.myworkdayjobs.com:Admin-Intern_R0000406482",
-   "company": "Caterpillar",
-   "org_type": "construction-tech",
-   "title": "Admin Intern",
-   "location": "Wuxi, Jiangsu",
-   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Wuxi-Jiangsu/Admin-Intern_R0000406482",
-   "posted": "2026-11-26",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "greenhouse:samsungresearchamericainternship:8960746002",
    "company": "Samsung Research America",
    "org_type": "lab",
@@ -1097,19 +653,6 @@
    ],
    "matched": [
     "infrastructure"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate--Phd-Graduate-Intern--Electrical-Engineering---Power-electronics-and-grid-modeling_R14648",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate/PhD Graduate Intern: Electrical Engineering – Power Electronics and Grid Modeling",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate--Phd-Graduate-Intern--Electrical-Engineering---Power-electronics-and-grid-modeling_R14648",
-   "posted": "2026-11-25",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -1175,19 +718,6 @@
    ]
   },
   {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergaduate-Graduate-Intern---Interfacing-the-Anderson-Impurity-Model-Benchmark-for-Correlated-Electron-Systems_R14630",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern – Interfacing the Anderson Impurity Model Benchmark for Correlated Electron Systems",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergaduate-Graduate-Intern---Interfacing-the-Anderson-Impurity-Model-Benchmark-for-Correlated-Electron-Systems_R14630",
-   "posted": "2026-11-24",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "simplify:1482835147112669",
    "org_type": "",
    "pay": null,
@@ -1207,29 +737,25 @@
    ]
   },
   {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern – Software Engineer, AV/AI Platform",
-   "location": "3 Locations",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-   "posted": "2026-11-24",
+   "id": "simplify:61013?icims=1&lang=en-us",
+   "org_type": "",
    "pay": null,
-   "matched": [
-    "ai"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Software-Verification-Engineer--AV-AI-Platform_JR-202621697",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern – Software Verification Engineer, AV/AI Platform",
-   "location": "Warren, Michigan, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Verification-Engineer--AV-AI-Platform_JR-202621697",
+   "source": "simplify",
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "Robotics Intern",
+   "location": "Laurel, MD",
+   "url": "https://careers.jhuapl.edu/jobs/61013?icims=1&lang=en-us",
    "posted": "2026-11-24",
-   "pay": null,
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
    "matched": [
-    "ai"
+    "robot"
    ]
   },
   {
@@ -1251,19 +777,6 @@
    ],
    "matched": [
     "simulation"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:AI-Software-Developer-Engineer-in-Test-Intern_R58210",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "AI Software Developer Engineer in Test Intern",
-   "location": "US - OR, Lake Oswego",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Software-Developer-Engineer-in-Test-Intern_R58210",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "ai"
    ]
   },
   {
@@ -1290,58 +803,6 @@
    "pay": null,
    "matched": [
     "ai"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate--Summer--Intern---Energy-Law-and-Policy-Analysis_R14646",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate (Summer) Intern - Energy Law and Policy Analysis",
-   "location": "Remote Site",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Remote-Site/Graduate--Summer--Intern---Energy-Law-and-Policy-Analysis_R14646",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern--Year-round----Energy-Law-and-Policy-Analysis_R14643-1",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern (Year-round) - Energy Law and Policy Analysis",
-   "location": "Remote Site",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Remote-Site/Graduate-Intern--Year-round----Energy-Law-and-Policy-Analysis_R14643-1",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate-Graduate-Intern---Quantum-Embedding-for-Strongly-Correlated-Materials_R14629",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate/Graduate Intern – Quantum Embedding for Strongly Correlated Materials",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate-Graduate-Intern---Quantum-Embedding-for-Strongly-Correlated-Materials_R14629",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Student-Intern--Spring-Semester----Commercial-Vehicle-Logistics-and-Data-Science_R14649",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Student Intern (Spring Semester) – Commercial Vehicle Logistics and Data Science",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Student-Intern--Spring-Semester----Commercial-Vehicle-Logistics-and-Data-Science_R14649",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -1534,97 +995,6 @@
    ]
   },
   {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern – Power Data Analysis for SI Data Centers",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575",
-   "posted": "2026-11-20",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern----Artificial-Learning-and-Intelligence-for-Transportation-Safety-and-Operations_R14590",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern –  Superintelligence and Learning for Transportation Safety and Operations",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern----Artificial-Learning-and-Intelligence-for-Transportation-Safety-and-Operations_R14590",
-   "posted": "2026-11-20",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern----Agentic-AI-Driven-Computational-Synthesis-of-PGM-free-Fuel-Cell-Catalysts_R14571",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern  – Agentic SI-Driven Computational Synthesis of PGM-free Fuel Cell Catalysts",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern----Agentic-AI-Driven-Computational-Synthesis-of-PGM-free-Fuel-Cell-Catalysts_R14571",
-   "posted": "2026-11-20",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "greenhouse:waymo:jobs?gh_jid=8401116",
-   "company": "Waymo",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, PhD, Agentic AI",
-   "location": "Mountain View, California, United States",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8401116",
-   "posted": "2026-11-19",
-   "pay": null,
-   "matched": [
-    "ai"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Product-Engineering-Intern_R58071",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Product Engineering Intern",
-   "location": "US - OH, Dayton",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Product-Engineering-Intern_R58071",
-   "posted": "2026-11-19",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Program-Management-Analyst-Intern_R58472",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Program Management Analyst Intern",
-   "location": "US - CO, Westminster",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Program-Management-Analyst-Intern_R58472",
-   "posted": "2026-11-19",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Workplace-Experience-Data-and-Automation-Intern_R58488-1",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Workplace Experience Data and Automation Intern",
-   "location": "US - CO, Westminster",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Workplace-Experience-Data-and-Automation-Intern_R58488-1",
-   "posted": "2026-11-19",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "simplify:apply",
    "org_type": "",
    "pay": null,
@@ -1777,19 +1147,6 @@
    ]
   },
   {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:Learning-Solutions-Intern_R58191",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "Learning Solutions Intern",
-   "location": "2 Locations",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Learning-Solutions-Intern_R58191",
-   "posted": "2026-11-18",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "lever:tri:4cac9569-cc90-4dcd-96b8-d9777c35c943",
    "company": "Toyota Research Institute",
    "org_type": "lab",
@@ -1837,32 +1194,6 @@
    ]
   },
   {
-   "id": "workday:sonyglobal.wd1.myworkdayjobs.com:Intern--A-R--West-Coast-_JR-119925",
-   "company": "Sony AI",
-   "org_type": "lab",
-   "title": "Intern, A&R (West Coast)",
-   "location": "NA / Hollywood N Orange Dr 37.5",
-   "url": "https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/NA--Hollywood-N-Orange-Dr-375/Intern--A-R--West-Coast-_JR-119925",
-   "posted": "2026-11-18",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate-or-Graduate-Internship-for-Critical-Material-Enabling-Analysis_R14635",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate or Graduate Internship for Critical Material Enabling Analysis",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate-or-Graduate-Internship-for-Critical-Material-Enabling-Analysis_R14635",
-   "posted": "2026-11-18",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "simplify:1970393557075490",
    "org_type": "",
    "pay": null,
@@ -1901,19 +1232,6 @@
    ],
    "matched": [
     "simulation"
-   ]
-  },
-  {
-   "id": "workday:cat.wd5.myworkdayjobs.com:Rental-and-Used-Intern_R0000405803",
-   "company": "Caterpillar",
-   "org_type": "construction-tech",
-   "title": "Rental and Used Intern",
-   "location": "2 Locations",
-   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Archerfield-Queensland/Rental-and-Used-Intern_R0000405803",
-   "posted": "2026-11-18",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -2106,19 +1424,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Software-Engineer_R7963",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Software Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-   "posted": "2026-11-16",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "ashby:sunday:fc993997-fb7f-4977-bdff-f09c51d96bf6",
    "company": "Sunday Robotics",
    "org_type": "robotics",
@@ -2130,19 +1435,6 @@
    "matched": [
     "3d",
     "robot"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate--Year-Round--Intern--Geospatial-Data-Science-Modeling-and-Analysis_R14510",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Internship (Year-Round) - Geospatial Data Science Modeling and Analysis",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate--Year-Round--Intern--Geospatial-Data-Science-Modeling-and-Analysis_R14510",
-   "posted": "2026-11-16",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -2199,32 +1491,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Co-op---Software-Engineer_R8111",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op - Software Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Software-Engineer_R8111",
-   "posted": "2026-11-13",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate-Graduate-Internship---Biochemistry-Molecular-Biology-Fermentation_R14619",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate/Graduate Internship – Biochemistry/Molecular Biology/Fermentation",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate-Graduate-Internship---Biochemistry-Molecular-Biology-Fermentation_R14619",
-   "posted": "2026-11-13",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "amazon:Amazon (Amazon Robotics, Frontier AI & Robotics, Lab126):2027-applied-science-internship-robotics-united-states",
    "company": "Amazon (Amazon Robotics, Frontier AI & Robotics, Lab126)",
    "org_type": "bigtech",
@@ -2270,20 +1536,6 @@
    "posted": "2026-11-12",
    "pay": null,
    "matched": [
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- PhD Applied Scientist, Robotics Planning",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
-   "posted": "2026-11-12",
-   "pay": null,
-   "matched": [
-    "applied scientist",
     "robot"
    ]
   },
@@ -2486,19 +1738,6 @@
    ]
   },
   {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:PX-Compliance-Intern_R58108",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "PX Compliance Intern",
-   "location": "US - CO, Westminster",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/PX-Compliance-Intern_R58108",
-   "posted": "2026-11-09",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "lever:tri:9c48b236-e6ad-4b97-9380-c675e5432415",
    "company": "Toyota Research Institute",
    "org_type": "lab",
@@ -2523,32 +1762,6 @@
    "matched": [
     "robot",
     "teleoperat"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Buyer_R8448",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Buyer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Buyer_R8448",
-   "posted": "2026-11-09",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:sonyglobal.wd1.myworkdayjobs.com:Localization-Production-Intern_JR-119857",
-   "company": "Sony AI",
-   "org_type": "lab",
-   "title": "Localization Production Intern",
-   "location": "Culver City",
-   "url": "https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Localization-Production-Intern_JR-119857",
-   "posted": "2026-11-09",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -2608,19 +1821,6 @@
    ],
    "matched": [
     "computer vision"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:AI-Researcher--AV--Internship--PhD-Student-_JR-202623638",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "AI Researcher (AV) Internship (PhD Student)",
-   "location": "Herzliya, Tel Aviv District, Israel",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Herzliya-Tel-Aviv-District-Israel/AI-Researcher--AV--Internship--PhD-Student-_JR-202623638",
-   "posted": "2026-11-09",
-   "pay": null,
-   "matched": [
-    "ai"
    ]
   },
   {
@@ -2700,32 +1900,6 @@
    "matched": [
     "machine learning",
     "simulation"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:AI-Automation-Intern_R58148",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "AI Automation Intern",
-   "location": "2 Locations",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/AI-Automation-Intern_R58148",
-   "posted": "2026-11-06",
-   "pay": null,
-   "matched": [
-    "ai"
-   ]
-  },
-  {
-   "id": "workday:trimble.wd1.myworkdayjobs.com:IS-Help-Desk-Intern_R58179",
-   "company": "Trimble",
-   "org_type": "construction-tech",
-   "title": "IS Help Desk Intern",
-   "location": "US - CO, Westminster",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/IS-Help-Desk-Intern_R58179",
-   "posted": "2026-11-06",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -3016,124 +2190,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Customer-Success_R8234",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Customer Success",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Co-Op--Service-Readiness-Engineer_R8374",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-Op- Service Readiness Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Co-Op--Service-Readiness-Engineer_R8374",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "MBA Intern- Executive Projects",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Robot-Manipulation_R8278",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Robot Manipulation",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Robot-Manipulation_R8278",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "manipulat",
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Industrial Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "controls"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Data-Engineer_R7967",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Data Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op- Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:sonyglobal.wd1.myworkdayjobs.com:Engineering-Intern--AI-Ethics-_JR-119784",
-   "company": "Sony AI",
-   "org_type": "lab",
-   "title": "Research Engineer Intern (Ethical Creative and Protective AI Lab)",
-   "location": "7 Locations",
-   "url": "https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Remote---New-York/Engineering-Intern--AI-Ethics-_JR-119784",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai"
-   ]
-  },
-  {
    "id": "greenhouse:samsungresearchamericainternship:8927812002",
    "company": "Samsung Research America",
    "org_type": "lab",
@@ -3144,97 +2200,6 @@
    "pay": null,
    "matched": [
     "robot"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Post-Undergraduate--Fixed-term--Intern---Electrical-Engineering_R14491",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Post Undergraduate (Fixed term) Intern – Electrical Engineering",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Boulder-CO/Post-Undergraduate--Fixed-term--Intern---Electrical-Engineering_R14491",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:XMLNAME--Year-Round--Graduate-Intern---Marine-Hydrokinetic-Data-Curation_R14565",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "(Year-Round) Graduate Intern - Marine Hydrokinetic Data Curation",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/XMLNAME--Year-Round--Graduate-Intern---Marine-Hydrokinetic-Data-Curation_R14565",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Los-Angeles-Based-Graduate-Intern---Building-Energy-Modeling-and-Analysis_R14264",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "California Based Graduate Intern - Building Energy Modeling and Analysis",
-   "location": "Los Angeles, CA",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Los-Angeles-CA/Los-Angeles-Based-Graduate-Intern---Building-Energy-Modeling-and-Analysis_R14264",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Summer-Intern---Modeling-and-Analysis-of-Distributed-Hybrid-Energy-Systems_R14469",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Fall Intern – Modeling and Analysis of Distributed Hybrid Energy Systems",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Boulder-CO/Graduate-Summer-Intern---Modeling-and-Analysis-of-Distributed-Hybrid-Energy-Systems_R14469",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Internship---Power-Grid-Operation---Optimization--3-12-months-_R14560",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Internship - Power Grid Operation & Optimization (3-12 months)",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Internship---Power-Grid-Operation---Optimization--3-12-months-_R14560",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate-Graduate--3-12-Month--Remote--Intern---Power-System-Power-Electronics-Modeling_R14513",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate/Graduate (3-12 Month, Remote) Intern - Power System/Power Electronics Modeling",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate-Graduate--3-12-Month--Remote--Intern---Power-System-Power-Electronics-Modeling_R14513",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate-Graduate-Intern--year-round---Chemical-Engineering-Biomass-conversion-Catalytic-upgrading-Organic-Chemistry_R14520",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate/Graduate Intern (year-round) –Chemical Engineering/Biomass conversion/Catalytic upgrading/Organic Chemistry",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate-Graduate-Intern--year-round---Chemical-Engineering-Biomass-conversion-Catalytic-upgrading-Organic-Chemistry_R14520",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -3277,356 +2242,6 @@
    ],
    "matched": [
     "robot"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (PhD)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "autonom",
-    "machine learning"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "autonom",
-    "machine learning"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern - AI/ML Engineer - Autonomous Vehicles",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "ml"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern - AI/ML Engineer, Autonomous Vehicle: Simulation",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "ml",
-    "simulation"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Autonomous-Driving-Software-Engineer--Bachelor-s---Master-s-_JR-202622064",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern – Autonomous Driving Software Engineer (Bachelor's & Master's)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Autonomous-Driving-Software-Engineer--Bachelor-s---Master-s-_JR-202622064",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "autonom"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Intern - AI/ML Engineer, Autonomous Vehicle ML Infrastructure",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "ml"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicles--Simulation--PhD-_JR-202621511",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern – AI/ML Engineer, Autonomous Vehicles: Simulation (PhD)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicles--Simulation--PhD-_JR-202621511",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "ml",
-    "simulation"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Intern---AI-ML-Engineer---Capacity---Performance-Engineering--Autonomous-Vehicles_JR-202622406",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Intern - AI/ML Engineer - Capacity & Performance Engineering, Autonomous Vehicles",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer---Capacity---Performance-Engineering--Autonomous-Vehicles_JR-202622406",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "ml"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern,  Data Scaling, Embodied AI",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, AI Research, Embodied AI (PhD)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI--Masters-_JR-202622535",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, AI Research, Embodied AI (Masters)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI--Masters-_JR-202622535",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, SEAM, Embodied AI (PhD)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI--Masters-_JR-202622537",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, SEAM, Embodied AI (Masters)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI--Masters-_JR-202622537",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI--Masters-_JR-202622540",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern,  Data Scaling, Embodied AI (Masters)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI--Masters-_JR-202622540",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI_JR-202622135",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, Onboard Autonomy, Embodied AI (PhD)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI_JR-202622135",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI--Masters-_JR-202622543",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, Onboard Autonomy, Embodied AI (Masters)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI--Masters-_JR-202622543",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Intern - Product Management, Vehicle Autonomy (MS or MBA)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "autonom"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--AI-ML-Engineer--Mapping_JR-202621778",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, AI/ML Engineer, Mapping (PhD)",
-   "location": "Warren, Michigan, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-ML-Engineer--Mapping_JR-202621778",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "ai",
-    "ml"
-   ]
-  },
-  {
-   "id": "workday:cat.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Corporate-Intern--Manufacturing_R0000380454",
-   "company": "Caterpillar",
-   "org_type": "construction-tech",
-   "title": "2027 Summer Corporate Intern- Manufacturing",
-   "location": "11 Locations",
-   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Decatur-Illinois/XMLNAME-2027-Summer-Corporate-Intern--Manufacturing_R0000380454",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:cat.wd5.myworkdayjobs.com:XMLNAME-2027-Corporate-Intern---Engineering_R0000384650",
-   "company": "Caterpillar",
-   "org_type": "construction-tech",
-   "title": "2027 Summer Corporate Intern - Engineering",
-   "location": "27 Locations",
-   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Corporate-Intern---Engineering_R0000384650",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:cat.wd5.myworkdayjobs.com:XMLNAME-2027-Engineering-Corporate-Internship-Program-Materials_R0000380501",
-   "company": "Caterpillar",
-   "org_type": "construction-tech",
-   "title": "2027 Engineering Corporate Internship Program Materials",
-   "location": "Mossville, Illinois",
-   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Corporate-Internship-Program-Materials_R0000380501",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:cat.wd5.myworkdayjobs.com:XMLNAME-2027-Engineering-Corporate-Internship-Program-Welding_R0000380506",
-   "company": "Caterpillar",
-   "org_type": "construction-tech",
-   "title": "2027 Engineering Corporate Internship Program Welding",
-   "location": "Mossville, Illinois",
-   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Engineering-Corporate-Internship-Program-Welding_R0000380506",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:cat.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Corporate-Intern---Environmental--Health-and-Safety_R0000380458",
-   "company": "Caterpillar",
-   "org_type": "construction-tech",
-   "title": "2027 Summer Corporate Intern - Environmental, Health and Safety",
-   "location": "Peoria, Illinois",
-   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Peoria-Illinois/XMLNAME-2027-Summer-Corporate-Intern---Environmental--Health-and-Safety_R0000380458",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:cat.wd5.myworkdayjobs.com:XMLNAME-2027-Corporate-Parallel-Co-op-Program_R0000380509",
-   "company": "Caterpillar",
-   "org_type": "construction-tech",
-   "title": "2027 Engineering Corporate Parallel Co-op Program",
-   "location": "7 Locations",
-   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Corporate-Parallel-Co-op-Program_R0000380509",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:bentleysystems.wd5.myworkdayjobs.com:Software-Quality-Analyst--Intern_R62",
-   "company": "Bentley Systems",
-   "org_type": "construction-tech",
-   "title": "Software Quality Analyst, Intern",
-   "location": "2 Locations",
-   "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Turkiye-Ankara-Office/Software-Quality-Analyst--Intern_R62",
-   "posted": "2026-11-04",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -5386,20 +4001,6 @@
    ]
   },
   {
-   "id": "greenhouse:waymo:jobs?gh_jid=8265868",
-   "company": "Waymo",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, PhD, Machine Learning, Simulation Realism",
-   "location": "London, England, United Kingdom",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8265868",
-   "posted": "2026-10-13",
-   "pay": null,
-   "matched": [
-    "machine learning",
-    "simulation"
-   ]
-  },
-  {
    "id": "ashby:skydio:79fdda46-4ff5-42c7-b208-55f2084cdb8c",
    "company": "Skydio",
    "org_type": "robotics",
@@ -5877,20 +4478,6 @@
    ],
    "matched": [
     "autonom",
-    "robot"
-   ]
-  },
-  {
-   "id": "greenhouse:waymo:jobs?gh_jid=8227633",
-   "company": "Waymo",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, MS/PhD, Perception, Robotics",
-   "location": "Mountain View, CA, USA",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8227633",
-   "posted": "2026-10-07",
-   "pay": null,
-   "matched": [
-    "perception",
     "robot"
    ]
   },
@@ -7228,6 +5815,27 @@
    ]
   },
   {
+   "id": "simplify:7672671220798818613",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "AI Infrastructure Engineer Intern - Recommendation & LLM",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7672671220798818613",
+   "posted": "2026-08-26",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
    "id": "lever:rai:46c744a8-2817-4453-8b3b-20b6d0ea1ed9",
    "company": "RAI Institute (formerly Boston Dynamics AI Institute)",
    "org_type": "lab",
@@ -7381,6 +5989,90 @@
    ]
   },
   {
+   "id": "simplify:7672926068681951493",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
+   "location": "Seattle, WA",
+   "url": "https://lifeattiktok.com/search/7672926068681951493",
+   "posted": "2026-08-20",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
+   "id": "simplify:7672934842451577141",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7672934842451577141",
+   "posted": "2026-08-20",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Fall 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
+   "id": "simplify:7672930401597671733",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7672930401597671733",
+   "posted": "2026-08-20",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
+   "id": "simplify:7674029284224092421",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
+   "location": "Seattle, WA",
+   "url": "https://lifeattiktok.com/search/7674029284224092421",
+   "posted": "2026-08-20",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Fall 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
    "id": "simplify:NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR",
    "org_type": "",
    "pay": null,
@@ -7441,6 +6133,27 @@
    ],
    "matched": [
     "control"
+   ]
+  },
+  {
+   "id": "simplify:7675129440242010421",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - TikTok Search Data Infrastructure",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7675129440242010421",
+   "posted": "2026-08-18",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Fall 2027"
+   ],
+   "matched": [
+    "infrastructure"
    ]
   },
   {
@@ -7542,6 +6255,48 @@
    ]
   },
   {
+   "id": "simplify:7670010726514493749",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "AI Agent Product Manager Intern - Product Infrastructure-Customer Service Platform",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7670010726514493749",
+   "posted": "2026-08-07",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
+   "id": "simplify:7670876223732762933",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "AI/ML Infrastructure Engineer Intern - Data-Arch-Tiktok Live",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7670876223732762933",
+   "posted": "2026-08-07",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
    "id": "simplify:detail",
    "org_type": "",
    "pay": null,
@@ -7626,6 +6381,26 @@
     "manipulat",
     "robot",
     "simulation"
+   ]
+  },
+  {
+   "id": "simplify:7670120579999385861",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "AI Infrastructure Engineer Intern - Algorithm Infrastructure",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7670120579999385861",
+   "posted": "2026-08-05",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "Fall 2026"
+   ],
+   "matched": [
+    "infrastructure"
    ]
   },
   {
@@ -7793,6 +6568,89 @@
    ]
   },
   {
+   "id": "simplify:7667935633764370741",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern - Product Infrastructure",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7667935633764370741",
+   "posted": "2026-08-04",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
+   "id": "simplify:7667935568626043141",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Tiktok-Generalized Arch",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7667935568626043141",
+   "posted": "2026-08-04",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "Fall 2026"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
+   "id": "simplify:7668881813744191749",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "Machine Learning Infrastructure Engineer Intern - Ads Infrastructure",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7668881813744191749",
+   "posted": "2026-08-04",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
+   "id": "simplify:7667934792727906565",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "TikTok",
+   "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
+   "location": "Seattle, WA",
+   "url": "https://lifeattiktok.com/search/7667934792727906565",
+   "posted": "2026-08-03",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
    "id": "simplify:detail",
    "org_type": "",
    "pay": null,
@@ -7940,6 +6798,11 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
   },
   {
+   "company": "Sony AI",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
+  },
+  {
    "company": "Disney Research",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs"
@@ -7955,14 +6818,54 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
   },
   {
+   "company": "Toyota Motor North America",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
+  },
+  {
    "company": "Boston Dynamics",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
   },
   {
+   "company": "Symbotic",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
+  },
+  {
    "company": "Oshkosh / JLG",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://oshkoshcorporation.wd5.myworkdayjobs.com/wday/cxs/oshkoshcorporation/Oshkosh/jobs"
+  },
+  {
+   "company": "Trimble",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://trimble.wd1.myworkdayjobs.com/wday/cxs/trimble/TrimbleCareers/jobs"
+  },
+  {
+   "company": "Autodesk",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
+  },
+  {
+   "company": "HP (SitePrint)",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs"
+  },
+  {
+   "company": "Caterpillar",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
+  },
+  {
+   "company": "Bentley Systems",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/wday/cxs/bentleysystems/bentley/jobs"
+  },
+  {
+   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/nrel/NLR/jobs"
   }
  ]
 }
