@@ -1,19 +1,19 @@
 # Units of each currency per 1 USD — used only to put pay and award amounts on one axis.
 # Refreshed by scripts/collect_fx.py (open.er-api.com, no key). Approximate; never shown as a quote.
-date: 2026-12-05
+date: 2026-12-06
 source: https://open.er-api.com/v6/latest/USD
 per_usd:
   USD: 1
-  KRW: 1318.7
-  EUR: 0.9238
+  KRW: 1318.9
+  EUR: 0.9239
   JPY: 160.7
-  GBP: 0.7707
+  GBP: 0.7708
   CHF: 0.8524
   CAD: 1.4229
   SGD: 1.2953
-  CNY: 6.6806
-  AUD: 1.5189
-  SEK: 10.3751
-  DKK: 6.9152
-  NOK: 9.9241
-  HKD: 7.8343
+  CNY: 6.6859
+  AUD: 1.5193
+  SEK: 10.3769
+  DKK: 6.915
+  NOK: 9.9264
+  HKD: 7.8341
