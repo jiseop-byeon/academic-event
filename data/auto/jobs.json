@@ -1,7 +1,98 @@
 {
- "collected_at": "2026-12-08T22:29:22+00:00",
+ "collected_at": "2026-12-10T01:35:49+00:00",
  "boards_polled": 82,
  "postings": [
+  {
+   "id": "greenhouse:waymo:jobs?gh_jid=8465430",
+   "company": "Waymo",
+   "org_type": "autonomy",
+   "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+   "location": "Mountain View, California, United States",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+   "posted": "2026-12-09",
+   "pay": null,
+   "matched": [
+    "simulation"
+   ]
+  },
+  {
+   "id": "greenhouse:samsungresearchamericainternship:8971836002",
+   "company": "Samsung Research America",
+   "org_type": "lab",
+   "title": "2027 Summer Intern, Wireless Connectivity & AI Incubation Research",
+   "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002",
+   "posted": "2026-12-09",
+   "pay": null,
+   "matched": [
+    "ai"
+   ]
+  },
+  {
+   "id": "simplify:40046?icims=1&lang=en-us",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Rivian",
+   "title": "Research Park Intern - ML AI Motor Controls Algorithm",
+   "location": "Champaign, IL",
+   "url": "https://careers.rivian.com/jobs/40046?icims=1&lang=en-us",
+   "posted": "2026-12-09",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Spring 2027"
+   ],
+   "matched": [
+    "controls"
+   ]
+  },
+  {
+   "id": "simplify:application?embed=true",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Persona AI",
+   "title": "Reinforcement Learning Engineer Intern",
+   "location": "Houston, TX; Pensacola, FL",
+   "url": "https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb/application?embed=true",
+   "posted": "2026-12-09",
+   "degrees": [],
+   "terms": [
+    "Spring 2027",
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "matched": [
+    "reinforcement"
+   ]
+  },
+  {
+   "id": "simplify:application?embed=true",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Persona AI",
+   "title": "Perception Engineer Intern",
+   "location": "Houston, TX; Pensacola, FL",
+   "url": "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true",
+   "posted": "2026-12-09",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Spring 2027",
+    "Summer 2027",
+    "Fall 2027"
+   ],
+   "matched": [
+    "perception"
+   ]
+  },
   {
    "id": "lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd",
    "company": "Woven by Toyota",
@@ -51,42 +142,17 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Bot-Controls_R7965",
-   "company": "Symbotic",
+   "id": "ashby:skydio:36d75e36-eeb2-4399-8887-37c4a5ff5800",
+   "company": "Skydio",
    "org_type": "robotics",
-   "title": "Intern- Bot Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Bot-Controls_R7965",
+   "title": "Hardware Test and Reliability Intern - Summer 2027",
+   "location": "San Mateo, California, United States",
+   "url": "https://jobs.ashbyhq.com/skydio/36d75e36-eeb2-4399-8887-37c4a5ff5800",
    "posted": "2026-12-08",
    "pay": null,
    "matched": [
-    "controls"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Machine-Learning-Ops_R8202",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Physical AI Engineering",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202",
-   "posted": "2026-12-08",
-   "pay": null,
-   "matched": [
-    "physical ai"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Software-Engineer--Front-End_R8567-1",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Software Engineer, Front-End",
-   "location": "USA Austin, TX",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
-   "posted": "2026-12-08",
-   "pay": null,
-   "matched": [
-    "intern"
+    "ai",
+    "autonom"
    ]
   },
   {
@@ -118,6 +184,20 @@
    "pay": null,
    "matched": [
     "3d"
+   ]
+  },
+  {
+   "id": "greenhouse:samsungresearchamericainternship:8971522002",
+   "company": "Samsung Research America",
+   "org_type": "lab",
+   "title": "2027 Summer Intern, ML Research Engineer (AI Agent Security)",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+   "posted": "2026-12-08",
+   "pay": null,
+   "matched": [
+    "ai",
+    "ml"
    ]
   },
   {
@@ -160,19 +240,6 @@
     "controls",
     "ml",
     "vision"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Year-Round-Intern--Grid-Scheduling-and-Next-Generation-Ancillary-Services_R14671",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Year Round Intern: Grid Scheduling and Next-Generation Ancillary Services",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Year-Round-Intern--Grid-Scheduling-and-Next-Generation-Ancillary-Services_R14671",
-   "posted": "2026-12-07",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -320,19 +387,6 @@
    ]
   },
   {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate--Year-Round--Intern---Chiral-Hybrid-Semiconductors_R14670",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate (Year-Round) Intern - Chiral Hybrid Semiconductors",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate--Year-Round--Intern---Chiral-Hybrid-Semiconductors_R14670",
-   "posted": "2026-12-04",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "lever:tri:11f5b186-4016-43b8-b180-12ec70f95149",
    "company": "Toyota Research Institute",
    "org_type": "lab",
@@ -404,19 +458,6 @@
    ],
    "matched": [
     "autonom"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Post-Undergraduate-Graduate--Year-Round--Intern---Molecular-Biology_R14633",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Post Undergraduate/Graduate (Year-Round) Intern – Molecular Biology",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Post-Undergraduate-Graduate--Year-Round--Intern---Molecular-Biology_R14633",
-   "posted": "2026-12-03",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -521,20 +562,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Robot-Perception_R7964",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Robot Perception",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "perception",
-    "robot"
-   ]
-  },
-  {
    "id": "greenhouse:samsungresearchamericainternship:8969975002",
    "company": "Samsung Research America",
    "org_type": "lab",
@@ -545,45 +572,6 @@
    "pay": null,
    "matched": [
     "ai"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate Intern (Spring Semester) – Vehicle Infrastructure Analysis",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern--Mining-Vehicle-Analysis-and-Grid-Integration_R14666",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern- Mining Vehicle Analysis and Grid Integration",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Remote-Site/Graduate-Intern--Mining-Vehicle-Analysis-and-Grid-Integration_R14666",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern - Power System Protection Study for IBRs and Data Centers",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655",
-   "posted": "2026-12-02",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -695,19 +683,6 @@
    "pay": null,
    "matched": [
     "ai"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate--Spring--Intern---Mechanical-Engineering_R14617",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate (Spring) Intern - Mechanical Engineering",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate--Spring--Intern---Mechanical-Engineering_R14617",
-   "posted": "2026-12-01",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -874,32 +849,6 @@
    ]
   },
   {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate---Graduate--Spring---Summer--Intern---Cyber-Security-Research---5G_R14555",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate / Graduate (Spring / Summer) Intern - Cyber Security Research – 5G",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate---Graduate--Spring---Summer--Intern---Cyber-Security-Research---5G_R14555",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate--10-12-weeks--Intern---AI-ML-for-Cybersecurity_R14563",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Student Intern (Winter / Spring) - SI/ML for Cybersecurity",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate--10-12-weeks--Intern---AI-ML-for-Cybersecurity_R14563",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ml"
-   ]
-  },
-  {
    "id": "simplify:Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructur",
    "org_type": "",
    "pay": null,
@@ -997,41 +946,6 @@
    ],
    "matched": [
     "infrastructure"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate--Phd-Graduate-Intern--Electrical-Engineering---Power-electronics-and-grid-modeling_R14648",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate/PhD Graduate Intern: Electrical Engineering – Power Electronics and Grid Modeling",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate--Phd-Graduate-Intern--Electrical-Engineering---Power-electronics-and-grid-modeling_R14648",
-   "posted": "2026-11-25",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "simplify:Software-Engineering-Intern--Simulation-Technology---Summer-",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "NVIDIA",
-   "title": "Software Engineer Intern - Simulation Technology",
-   "location": "Canada; Santa Clara, CA; United States",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
-   "posted": "2026-11-25",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "matched": [
-    "simulation"
    ]
   },
   {
@@ -1160,58 +1074,6 @@
    "pay": null,
    "matched": [
     "ai"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate--Summer--Intern---Energy-Law-and-Policy-Analysis_R14646",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate (Summer) Intern - Energy Law and Policy Analysis",
-   "location": "Remote Site",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Remote-Site/Graduate--Summer--Intern---Energy-Law-and-Policy-Analysis_R14646",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern--Year-round----Energy-Law-and-Policy-Analysis_R14643-1",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern (Year-round) - Energy Law and Policy Analysis",
-   "location": "Remote Site",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Remote-Site/Graduate-Intern--Year-round----Energy-Law-and-Policy-Analysis_R14643-1",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate-Graduate-Intern---Quantum-Embedding-for-Strongly-Correlated-Materials_R14629",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate/Graduate Intern – Quantum Embedding for Strongly Correlated Materials",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate-Graduate-Intern---Quantum-Embedding-for-Strongly-Correlated-Materials_R14629",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Student-Intern--Spring-Semester----Commercial-Vehicle-Logistics-and-Data-Science_R14649",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Student Intern (Spring Semester) – Commercial Vehicle Logistics and Data Science",
-   "location": "Golden, CO",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Student-Intern--Spring-Semester----Commercial-Vehicle-Logistics-and-Data-Science_R14649",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -1379,32 +1241,6 @@
    "matched": [
     "autonom",
     "robot"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern – Power Data Analysis for SI Data Centers",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575",
-   "posted": "2026-11-20",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Intern----Artificial-Learning-and-Intelligence-for-Transportation-Safety-and-Operations_R14590",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Intern –  Superintelligence and Learning for Transportation Safety and Operations",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern----Artificial-Learning-and-Intelligence-for-Transportation-Safety-and-Operations_R14590",
-   "posted": "2026-11-20",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -1780,19 +1616,6 @@
    ]
   },
   {
-   "id": "lever:tri:3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476",
-   "company": "Toyota Research Institute",
-   "org_type": "lab",
-   "title": "Automated Driving Advanced Development Intern, Machine Learning Research (Cambridge)",
-   "location": "Cambridge, MA",
-   "url": "https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476",
-   "posted": "2026-11-16",
-   "pay": null,
-   "matched": [
-    "machine learning"
-   ]
-  },
-  {
    "id": "lever:tri:2d65fd58-00bb-49bc-b4db-e381df1ebd1e",
    "company": "Toyota Research Institute",
    "org_type": "lab",
@@ -1857,19 +1680,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Software-Engineer_R7963",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Software Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-   "posted": "2026-11-16",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "ashby:sunday:fc993997-fb7f-4977-bdff-f09c51d96bf6",
    "company": "Sunday Robotics",
    "org_type": "robotics",
@@ -1914,19 +1724,6 @@
    ],
    "matched": [
     "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Co-op---Software-Engineer_R8111",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op - Software Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Software-Engineer_R8111",
-   "posted": "2026-11-13",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -1975,20 +1772,6 @@
    "posted": "2026-11-12",
    "pay": null,
    "matched": [
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- PhD Applied Scientist, Robotics Planning",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
-   "posted": "2026-11-12",
-   "pay": null,
-   "matched": [
-    "applied scientist",
     "robot"
    ]
   },
@@ -2231,19 +2014,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Buyer_R8448",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Buyer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Buyer_R8448",
-   "posted": "2026-11-09",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "ashby:skydio:33f1f123-8cec-4e6a-b125-e8831603a62a",
    "company": "Skydio",
    "org_type": "robotics",
@@ -2317,136 +2087,6 @@
     "manipulat",
     "perception",
     "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Customer-Success_R8234",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Customer Success",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234",
-   "posted": "2026-11-08",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
-   "posted": "2026-11-08",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "MBA Intern- Executive Projects",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
-   "posted": "2026-11-08",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Industrial Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
-   "posted": "2026-11-08",
-   "pay": null,
-   "matched": [
-    "controls"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Data-Engineer_R7967",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Data Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
-   "posted": "2026-11-08",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op- Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
-   "posted": "2026-11-08",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Post-Undergraduate--Fixed-term--Intern---Electrical-Engineering_R14491",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Post Undergraduate (Fixed term) Intern – Electrical Engineering",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Boulder-CO/Post-Undergraduate--Fixed-term--Intern---Electrical-Engineering_R14491",
-   "posted": "2026-11-08",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:XMLNAME--Year-Round--Graduate-Intern---Marine-Hydrokinetic-Data-Curation_R14565",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "(Year-Round) Graduate Intern - Marine Hydrokinetic Data Curation",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/XMLNAME--Year-Round--Graduate-Intern---Marine-Hydrokinetic-Data-Curation_R14565",
-   "posted": "2026-11-08",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Graduate-Summer-Intern---Modeling-and-Analysis-of-Distributed-Hybrid-Energy-Systems_R14469",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Graduate Fall Intern – Modeling and Analysis of Distributed Hybrid Energy Systems",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Boulder-CO/Graduate-Summer-Intern---Modeling-and-Analysis-of-Distributed-Hybrid-Energy-Systems_R14469",
-   "posted": "2026-11-08",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:nrel.wd5.myworkdayjobs.com:Undergraduate-Graduate--3-12-Month--Remote--Intern---Power-System-Power-Electronics-Modeling_R14513",
-   "company": "National Laboratory of the Rockies (NLR, formerly NREL)",
-   "org_type": "lab",
-   "title": "Undergraduate/Graduate (3-12 Month, Remote) Intern - Power System/Power Electronics Modeling",
-   "location": "2 Locations",
-   "url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate-Graduate--3-12-Month--Remote--Intern---Power-System-Power-Electronics-Modeling_R14513",
-   "posted": "2026-11-08",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -2656,19 +2296,6 @@
    ]
   },
   {
-   "id": "lever:tri:11da7518-14d4-4960-a3aa-57dc010f3642",
-   "company": "Toyota Research Institute",
-   "org_type": "lab",
-   "title": "Robotics Intern, Human-Robot Interaction",
-   "location": "Cambridge, MA",
-   "url": "https://jobs.lever.co/tri/11da7518-14d4-4960-a3aa-57dc010f3642",
-   "posted": "2026-11-05",
-   "pay": null,
-   "matched": [
-    "robot"
-   ]
-  },
-  {
    "id": "lever:tri:8955d154-acfc-4e6b-a68c-14f1438034c9",
    "company": "Toyota Research Institute",
    "org_type": "lab",
@@ -2700,27 +2327,6 @@
    ],
    "matched": [
     "manipulat",
-    "robot"
-   ]
-  },
-  {
-   "id": "simplify:apply",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern - Human-Robot Interaction",
-   "location": "Cambridge, MA",
-   "url": "https://jobs.lever.co/tri/11da7518-14d4-4960-a3aa-57dc010f3642/apply",
-   "posted": "2026-11-05",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "terms": [
-    "N/A"
-   ],
-   "matched": [
     "robot"
    ]
   },
@@ -2938,6 +2544,19 @@
     "autonom",
     "humanoid",
     "mechatronic",
+    "robot"
+   ]
+  },
+  {
+   "id": "amazon:Amazon (Amazon Robotics, Frontier AI & Robotics, Lab126):robotics-software-development-engineer-intern",
+   "company": "Amazon (Amazon Robotics, Frontier AI & Robotics, Lab126)",
+   "org_type": "bigtech",
+   "title": "Robotics - Software Development Engineer Intern",
+   "location": "Toronto, Ontario, CAN",
+   "url": "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
+   "posted": "2026-11-02",
+   "pay": null,
+   "matched": [
     "robot"
    ]
   },
@@ -4057,20 +3676,6 @@
    ]
   },
   {
-   "id": "ashby:skydio:36d75e36-eeb2-4399-8887-37c4a5ff5800",
-   "company": "Skydio",
-   "org_type": "robotics",
-   "title": "Hardware Test and Reliability Intern - Summer 2027",
-   "location": "San Mateo, California, United States",
-   "url": "https://jobs.ashbyhq.com/skydio/36d75e36-eeb2-4399-8887-37c4a5ff5800",
-   "posted": "2026-10-20",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom"
-   ]
-  },
-  {
    "id": "ashby:skydio:1ac972b1-8094-4765-8869-63e1c4d50dea",
    "company": "Skydio",
    "org_type": "robotics",
@@ -5103,26 +4708,6 @@
    ]
   },
   {
-   "id": "simplify:PhD-Research-Intern--Cross-Disciplinary-Vision-Science---Sum",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "NVIDIA",
-   "title": "PhD Research Intern - Cross-Disciplinary Vision Science",
-   "location": "Santa Clara, CA; Durham, NC; Westford, MA",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Cross-Disciplinary-Vision-Science---Summer-2027_JR2026499",
-   "posted": "2026-10-06",
-   "degrees": [
-    "PhD"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "matched": [
-    "vision"
-   ]
-  },
-  {
    "id": "greenhouse:figureai:4719591006",
    "company": "Figure AI",
    "org_type": "robotics",
@@ -5757,6 +5342,27 @@
    ]
   },
   {
+   "id": "simplify:Bot-Controls_R7965",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Symbotic",
+   "title": "Bot Controls Intern",
+   "location": "Wilmington, MA",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Bot-Controls_R7965",
+   "posted": "2026-09-21",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "controls"
+   ]
+  },
+  {
    "id": "simplify:Research-Intern--Robotics---Summer-2027_JR2025647",
    "org_type": "",
    "pay": null,
@@ -5848,7 +5454,7 @@
    "location": "New York City",
    "url": "https://jobs.ashbyhq.com/gecko-robotics/c097505b-0a28-4a33-a917-268f463641e8",
    "posted": "2026-09-16",
-   "pay": "$50 – $90 per hour",
+   "pay": "$50 – $90",
    "matched": [
     "ai",
     "machine learning"
@@ -5905,6 +5511,27 @@
    ],
    "matched": [
     "physical ai"
+   ]
+  },
+  {
+   "id": "simplify:391",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Lunar Outpost",
+   "title": "Robotics Engineer Intern",
+   "location": "Golden, CO",
+   "url": "https://lunaroutpost.bamboohr.com/careers/391/",
+   "posted": "2026-09-15",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "robot"
    ]
   },
   {
@@ -6158,23 +5785,6 @@
    ]
   },
   {
-   "id": "greenhouse:viamrobotics:6185046004",
-   "company": "Viam",
-   "org_type": "robotics",
-   "title": "Software Engineering Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/viamrobotics/jobs/6185046004",
-   "posted": "2026-09-08",
-   "pay": null,
-   "matched": [
-    "ai",
-    "physical ai",
-    "robot",
-    "simulation",
-    "vision"
-   ]
-  },
-  {
    "id": "ashby:skydio:3eb06d6e-b6f0-4814-a80a-f1c43075873b",
    "company": "Skydio",
    "org_type": "robotics",
@@ -6341,6 +5951,31 @@
     "computer vision",
     "lidar",
     "machine learning",
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:application?embed=true",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Persona AI",
+   "title": "Robotics Software Intern - Manipulation",
+   "location": "Houston, TX",
+   "url": "https://jobs.ashbyhq.com/persona.ai/1e8d195c-e28e-423d-a06a-9eeb401ed4fc/application?embed=true",
+   "posted": "2026-08-29",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Fall 2026",
+    "Spring 2027",
+    "Summer 2027"
+   ],
+   "matched": [
+    "manipulat",
     "robot"
    ]
   },
@@ -7221,6 +6856,28 @@
    ]
   },
   {
+   "id": "simplify:application?embed=true",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Persona AI",
+   "title": "Machine Learning Intern - Manipulation",
+   "location": "Houston, TX",
+   "url": "https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630/application?embed=true",
+   "posted": "2026-07-31",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Fall 2026",
+    "Spring 2027"
+   ],
+   "matched": [
+    "manipulat"
+   ]
+  },
+  {
    "id": "simplify:4941957101?gh_jid=4941957101",
    "org_type": "",
    "pay": null,
@@ -7337,6 +6994,11 @@
    "company": "Boston Dynamics",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+  },
+  {
+   "company": "Symbotic",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
   },
   {
    "company": "Oshkosh / JLG",
