@@ -16,11 +16,11 @@ activities_en:
   - "Round 1: submit a short video and an executive summary"
   - "As a finalist, use $1,000 for customer discovery, then pitch live to investors, entrepreneurs and alumni judges"
 benefits:
-  - "상금(2026년 우승 $6,000)과 멘토링"
+  - "상금(2026년 우승 $6,000; 2026–27년 1위 $20,000·2위 $2,000·3위 $1,000)과 멘토링, 1라운드 통과 팀에 Brown Rudnick 법률 자문·Altitut.ai 창업 지원(현물)"
   - "교수·동문·산업계 리더·투자자와의 네트워킹 (2026년 심사위원에 National Instruments 공동창업자, Longhorn Ventures 관계자 등)"
   - "연구 기술을 고객·시장 관점에서 정리하는 경험 — 우승팀은 SBIR 지원 등 다음 단계로 연결"
 benefits_en:
-  - "Prize money (2026 winner: $6,000) and mentorship"
+  - "Prize money (2026 winner: $6,000; 2026–27: $20,000 first, $2,000 second, $1,000 third) and mentorship, plus in-kind legal support from Brown Rudnick and founder support from Altitut.ai for Round 1 advancers"
   - "Networking with faculty, alumni, industry leaders and investors (2026 judges included a National Instruments co-founder and a Longhorn Ventures representative)"
   - "Practice framing research technology for customers and markets — the 2026 winners moved on to SBIR applications"
 commitment: "가을부터 이듬해 3월까지 몇 주 간격의 행사 — 정보 세션, 피칭 행사, 1라운드 제출, 결선 피칭"
@@ -29,16 +29,19 @@ location: {city: "Austin", region: "TX", country: US, lat: 30.28, lon: -97.74}
 eligibility:
   international_ok: true
   ut_only: true
-  notes: "CAEE 학생(학부·대학원)과 교수가 중심이며 McCombs 등 다른 단과대 학생과 팀 구성 가능. 2026년 결선에는 학부생 팀과 교수·대학원생·박사후연구원 팀이 함께 올랐음. 국적 제한 언급 없음. 프로그램 책임: Javad Mohammadi 교수(CAEE)."
-  notes_en: "Built around CAEE students (undergraduate and graduate) and faculty, with teammates from McCombs and other schools welcome. The 2026 finalists ranged from undergraduate teams to teams of faculty, graduate students and postdocs. No nationality restriction is mentioned. Program lead: Professor Javad Mohammadi (CAEE)."
+  notes: "팀에 CAEE 학생이 최소 1명 있어야 함. CAEE 학생(학부·대학원)과 교수가 중심이며 McCombs 등 다른 단과대 학생과 팀 구성 가능. 2026년 결선에는 학부생 팀과 교수·대학원생·박사후연구원 팀이 함께 올랐음. 국적 제한 언급 없음. 프로그램 책임: Javad Mohammadi 교수(CAEE)."
+  notes_en: "Each team needs at least one CAEE student. Built around CAEE students (undergraduate and graduate) and faculty, with teammates from McCombs and other schools welcome. The 2026 finalists ranged from undergraduate teams to teams of faculty, graduate students and postdocs. No nationality restriction is mentioned. Program lead: Professor Javad Mohammadi (CAEE)."
 cycle:
-  typical: "첫 회(2025–26): 가을 킥오프·네트워킹, 1라운드로 결선 4팀 선정, 2026년 3월 26일 결선 피칭 — 2026–27년 일정은 아직 공지되지 않음"
-  typical_en: "First edition (2025–26): fall kickoff and networking, four finalists chosen in Round 1, final pitch on March 26, 2026 — the 2026–27 schedule has not been announced"
-status: upcoming
+  typical: "가을 정보 세션·피칭 행사 → 12월 중순 1라운드 제출 → 봄 결선 라이브 피칭 (첫 회 2025–26: 2026/3/26 결선; 2026–27: 1라운드 12/15, 결선 4/27, 상금 1위 $20,000·2위 $2,000·3위 $1,000)"
+  typical_en: "Fall information session and pitch events, Round 1 in mid-December, live final pitch in spring (first edition 2025–26: finals on March 26, 2026; 2026–27: Round 1 due December 15, finals April 27, prizes $20,000 / $2,000 / $1,000)"
+  deadlines:
+    - {kind: application, date: 2026-12-15, label: "2026–27 1라운드 마감 (executive summary + 3분 피칭 영상)", label_en: "2026–27 Round 1 deadline (executive summary and a three-minute pitch video)"}
+    - {kind: event, date: 2027-04-27, label: "2026–27 결선 라이브 피칭", label_en: "2026–27 final live pitch"}
+status: open
 apply_url: "https://caee.utexas.edu/events/maseeh-innovation-competition/"
 fit: 2
-take: "연구실 기술을 건설·인프라 현장의 제품으로 풀어 보는 학과 내부 기회이니, 가을 정보 세션이 공지되면 McCombs 학생과 팀을 꾸려 1라운드 영상·요약서부터 준비하라."
-take_en: "An in-department chance to turn lab technology into a product for construction and infrastructure sites — when the fall information session is announced, team up with McCombs students and start on the Round 1 video and executive summary."
+take: "연구실 기술을 건설·인프라 현장의 제품으로 풀어 보는 학과 내부 기회로 올해 1위 상금이 $20,000로 커졌으니, 12/15 1라운드 마감을 놓치면 다음 학년도 가을 정보 세션부터 McCombs 학생과 팀을 꾸려 준비하라."
+take_en: "An in-department chance to turn lab technology into a product for construction and infrastructure sites, now with a $20,000 first prize — if the December 15 Round 1 deadline is too close, team up with McCombs students from next fall's information session."
 links:
   home: "https://caee.utexas.edu/events/maseeh-innovation-competition/"
   news_2026_finals: "https://caee.utexas.edu/news/tx-filter-takes-home-inaugural-maseeh-innovation-competition-prize/"
@@ -47,4 +50,4 @@ sources:
   - "https://caee.utexas.edu/events/maseeh-innovation-competition/"
   - "https://caee.utexas.edu/news/a-new-civil-engineering-startup-ecosystem-takes-shape/"
   - "https://caee.utexas.edu/news/tx-filter-takes-home-inaugural-maseeh-innovation-competition-prize/"
-last_verified: 2026-10-02
+last_verified: 2026-12-13

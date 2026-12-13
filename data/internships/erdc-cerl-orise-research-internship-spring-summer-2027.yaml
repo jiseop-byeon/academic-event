@@ -1,0 +1,29 @@
+id: erdc-cerl-orise-research-internship-spring-summer-2027
+company: "US Army ERDC — Construction Engineering Research Laboratory (CERL)"
+org_type: lab
+team: "ERDC-CERL (ORISE Research Participation Program)"
+title: "ERDC-CERL: 2027 Spring/Summer Research Internship (ERDC-CERL-2027-0001)"
+fields: [construction]
+degree: [phd, ms, bs]
+season: "Spring/Summer 2027"
+start: "flexible"
+duration: "Up to 12 months (extension possible), part-time or full-time"
+duration_weeks: [1, 52]
+locations:
+  - {city: "Champaign", region: "IL", country: US, lat: 40.12, lon: -88.24}
+work_mode: unknown
+required: ["Currently pursuing (or received within the last 60 months) a degree from high school up to doctoral, in a STEM or related discipline", "Zintellect profile with essay responses", "Resume, transcripts and one recommendation"]
+skills: []
+responsibilities: ["Research with CERL mentors in areas such as installation and contingency-base sustainability, resilient facilities and infrastructure, smart sustainable materials, installation decision support and urban/stability operations"]
+citizenship: none
+eligibility_note: "공고에 시민권 요건 문구가 없음(같은 사이클 ORNL RSI 등 다수 ORISE 공고는 미국 시민/영주권자 전용). 마감일 없이 충원 시까지, 즉시 임용 가능하며 시작일은 선발 후 협의. 지원금은 학위 단계·전공·경력·근무지에 따라 CERL이 결정. 공고상 근무지는 'Location Varies'이며 CERL 본소는 일리노이주 Champaign."
+eligibility_note_en: "The posting has no citizenship language (many ORISE postings this cycle, e.g., ORNL RSI, are US citizen/LPR only). No deadline — open until filled, with immediate appointments possible and the start date set after selection. CERL sets the stipend by academic standing, discipline, experience and location. Location is listed as 'Location Varies'; CERL headquarters is in Champaign, Illinois."
+status: open
+apply_url: "https://www.zintellect.com/Opportunity/Details/ERDC-CERL-2027-0001"
+fit: 2
+take: "시민권 제한 문구가 없는 ERDC 건설공학연구소의 2027 봄·여름 인턴이지만 공고 연구 분야에 로보틱스가 없으니, CERL 연구자와 건설 자동화·인프라 과제를 먼저 맞춘 경우에 여름 인턴으로 노려볼 만하다."
+take_en: "ERDC's construction-engineering lab Spring/Summer 2027 internship without citizenship language, but robotics is not among the listed research areas; worth pursuing for the summer only after agreeing on a construction-automation or infrastructure project with a CERL researcher."
+notes: "Fall/Winter 공고(ERDC-CERL-2026-0004)와 같은 형식의 다음 사이클 공고. 게시일은 페이지에 표시되지 않음. duration_weeks의 최솟값은 공고에 명시되지 않아 1로 둠."
+notes_en: "The next-cycle counterpart of the Fall/Winter posting (ERDC-CERL-2026-0004), in the same format. The page does not show a posting date. The posting gives no minimum duration, so duration_weeks starts at 1."
+sources: ["https://www.zintellect.com/Opportunity/Details/ERDC-CERL-2027-0001", "https://www.erdc.usace.army.mil/Locations/CERL/"]
+last_verified: 2026-12-13

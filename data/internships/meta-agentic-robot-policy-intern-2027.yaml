@@ -1,0 +1,41 @@
+id: meta-agentic-robot-policy-intern-2027
+company: "Meta"
+org_type: bigtech
+team: "Reality Labs Research"
+title: "Research Scientist Intern, Agentic Robot Policy (PhD)"
+fields: [manipulation, robotics, physical-ai, ml]
+degree: [phd]
+season: "Start dates throughout the year"
+start: "flexible"
+duration: "12–24 weeks; some projects need at least 16 consecutive weeks"
+duration_weeks: [12, 24]
+locations:
+  - {city: "Redmond", region: "WA", country: US, lat: 47.67, lon: -122.12}
+work_mode: unknown
+required:
+  - "Has or is pursuing a PhD in robotics, ML, computer vision, CS or related; intent to return to the degree program"
+  - "Python and PyTorch; research in robot learning or manipulation, LLM/VLM agents, VLA models or learning from human demonstrations/videos"
+  - "Must obtain and maintain work authorization in the country of employment"
+preferred:
+  - "First-author papers at CoRL, RSS, ICRA, IROS, NeurIPS, ICML, ICLR or CVPR; agentic systems on frontier LLMs/VLMs (code-as-policy, tool use)"
+  - "Real robot arms, dexterous hands or humanoids; MuJoCo, Isaac Sim/Lab, ManiSkill and sim-to-real"
+  - "Training VLA or visuomotor policies (imitation, RL post-training); hand pose, hand-object reconstruction, retargeting, tactile/force sensing; 16+ weeks availability"
+skills: [python, pytorch, vla, llm, foundation-models, imitation-learning, reinforcement-learning, tactile-sensing, mujoco, isaac-sim]
+responsibilities:
+  - "Build agentic frameworks in which LLM/VLM agents control robots in closed loop, in simulation and the real world, including dexterous-hand open-world manipulation"
+  - "Design the agent interface to learned skills, VLAs and motion planners (skills, tool use, memory, failure recovery); learn reusable skills from human and robot data"
+  - "Benchmark agentic against end-to-end policies and publish at CoRL, RSS, ICRA, NeurIPS, ICLR or CVPR"
+citizenship: none
+eligibility_note: "시민권 요건 없음. 근무국 취업 허가를 채용 시점에 확보·유지해야 한다고 명시. 박사과정 대상, 학위 과정 복귀 조건. 급여는 공고 페이지 구조화 데이터에 없음."
+eligibility_note_en: "No citizenship requirement; work authorization for the country of employment must be obtained at hire and maintained. For PhD students returning to their degree program. Pay is not in the posting page's structured data."
+status: open
+posted: 2026-12-03
+apply_url: "https://www.metacareers.com/jobs/2145755106044175/"
+fit: 3
+take: "LLM/VLM 에이전트가 학습된 스킬·VLA를 호출해 정밀·장기 조작을 수행하게 하는 연구로 촉각·힘 경험도 우대하니 조작 연구와 직결돼 바로 지원하라."
+take_en: "Research on LLM/VLM agents that call learned skills and VLAs for precise, long-horizon manipulation, with tactile and force experience valued — directly tied to manipulation research; apply now."
+notes: "공고 본문은 Meta 채용 페이지의 JobPosting 구조화 데이터(JSON-LD)로 확인함. 급여·근무 형태는 해당 데이터에 없어 미확인."
+notes_en: "The posting body was verified from the JobPosting structured data (JSON-LD) on Meta's careers page. Pay and work arrangement are not in that data and remain unverified."
+sources:
+  - "https://www.metacareers.com/jobs/2145755106044175/"
+last_verified: 2026-12-13

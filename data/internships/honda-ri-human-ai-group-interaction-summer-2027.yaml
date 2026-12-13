@@ -1,0 +1,43 @@
+id: honda-ri-human-ai-group-interaction-summer-2027
+company: "Honda Research Institute USA"
+org_type: lab
+team: "HRI-US (San Jose)"
+title: "Research Intern: Human-AI Group Interaction"
+fields: [hri]
+degree: [phd]
+season: "Summer 2027"
+start: "2027-05"
+duration: "3 months (desired start May 2027)"
+duration_weeks: [12, 13]
+locations:
+  - {city: "San Jose", region: "CA", country: US, lat: 37.34, lon: -121.89}
+work_mode: unknown
+required:
+  - "Enrolled in a PhD program in HCI, human factors, cognitive science, psychology, CS, information science, robotics, communication or related"
+  - "Designing, conducting or analyzing human-subject, user or behavioral studies"
+  - "Experimental and survey design; quantitative analysis in Python, R or MATLAB"
+  - "Qualitative or mixed-methods analysis; familiarity with human-AI collaboration research"
+preferred:
+  - "Human-AI interaction, human-robot interaction, CSCW, group dynamics, team cognition or trust in automation"
+  - "Team interaction data (chat logs, turn-taking, intervention timing)"
+  - "Human-factors measures: trust, workload, usability, situation awareness"
+  - "Online studies (Prolific, Qualtrics, MTurk); Unity or web-based experiment systems"
+skills: [python, matlab]
+responsibilities:
+  - "Design and run online or in-person user studies of human-AI group collaboration"
+  - "Study how AI teammate roles (peer, facilitator, leader, observer) affect coordination, trust, workload and participation"
+  - "Turn mixed-methods findings into design implications for adaptive AI teammates"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 박사과정 재학생 대상, 희망 시작 2027년 5월, 기간 3개월."
+eligibility_note_en: "No citizenship requirement in the posting. For current PhD students; desired start May 2027, 3 months."
+status: open
+apply_url: "https://usa.honda-ri.com/-/research-intern-human-ai-group-interaction-2"
+fit: 2
+take: "사람과 AI 팀원의 협업을 사용자 실험으로 분석하는 HCI·인적요인 과제라 로봇을 직접 다루지는 않지만, HRI 사용자 실험 경험을 신뢰·작업부하 연구로 넓히고 싶다면 여름 인턴으로 지원할 만하다."
+take_en: "HCI and human-factors work that studies how people collaborate with AI teammates through user studies — no robots involved, but a reasonable summer option if you want to extend HRI user-study experience into trust and workload research."
+notes: "공고번호 P26INT-19(여름). 같은 주제의 겨울/봄 공고(P25INT-64)는 마감됨. 게시일 미표기."
+notes_en: "Job number P26INT-19 (summer). The winter/spring posting on the same topic (P25INT-64) has closed. Posting date not shown."
+sources:
+  - "https://usa.honda-ri.com/-/research-intern-human-ai-group-interaction-2"
+  - "https://usa.honda-ri.com/intern-positions"
+last_verified: 2026-12-13

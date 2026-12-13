@@ -31,24 +31,22 @@ eligibility:
   notes: "공식 페이지에 참가 자격 제한(국적·소속)은 명시되어 있지 않음 — 상금 수령 등 세부 규정은 회차별 공지를 확인. 데이터는 CC BY-NC-SA 3.0(비상업적 이용) 라이선스."
   notes_en: "The official pages state no eligibility limits on nationality or affiliation — check each edition's rules for details such as prize payment. Data are licensed CC BY-NC-SA 3.0 (non-commercial use)."
 cycle:
-  typical: "매년 봄 진행 — 2–3월 시작, 5월 초 종료, ICRA 워크숍에서 결과 발표 (2024: 2/15–5/1, 2025: 3/6–5/7). 2026 회차 종료 후에도 평가 서버는 계속 열려 있음"
-  typical_en: "Runs every spring — starts in February or March, ends in early May, results at the ICRA workshop (2024: Feb 15–May 1; 2025: Mar 6–May 7). The evaluation server stays open after the 2026 edition"
-  deadlines:
-    - {kind: other, date: 2027-03-01, estimated: true, label: "2027 챌린지 시작 (예상, 2–3월)", label_en: "2027 challenge opens (expected, February–March)"}
-    - {kind: application, date: 2027-05-05, estimated: true, label: "2027 챌린지 결과 제출 마감 (예상, 5월 초)", label_en: "2027 challenge submission deadline (expected, early May)"}
-status: upcoming
+  typical: "매년 봄 진행 — 2–3월 시작, 5월 초 종료, ICRA 워크숍에서 결과 발표 (2024: 2/15–5/1, 2025: 3/6–5/7). 2026 회차 종료 후에도 평가 서버는 계속 열려 있음. 2026년 12월 기준 2027 회차는 미발표이고, ICRA 2027 Future of Construction 워크숍의 챌린지는 IronSite Challenge로 공지됨"
+  typical_en: "Runs every spring — starts in February or March, ends in early May, results at the ICRA workshop (2024: Feb 15–May 1; 2025: Mar 6–May 7). The evaluation server stays open after the 2026 edition. As of December 2026 no 2027 edition has been announced, and the challenge at the ICRA 2027 Future of Construction workshop is listed as the IronSite Challenge"
+status: rolling
 apply_url: "https://hilti-trimble-challenge.com/"
 fit: 3
-take: "건설 현장 SLAM·점군 정합은 내비게이션 연구와 바로 맞닿는 실데이터 벤치마크이니, 지금 2026 평가 서버로 연습해 두고 2027년 봄 회차에 참가해 상금과 ICRA 워크숍 발표를 노려라."
-take_en: "Construction-site SLAM and point-cloud registration is a real-data benchmark right next to navigation research — practice on the still-open 2026 evaluation server now and enter the spring 2027 edition for prize money and an ICRA workshop talk."
+take: "건설 현장 SLAM·점군 정합은 내비게이션 연구와 바로 맞닿는 실데이터 벤치마크이니, 계속 열려 있는 2026 평가 서버로 결과를 내 두고 2027 회차가 공지되는지 지켜보라."
+take_en: "Construction-site SLAM and point-cloud registration is a real-data benchmark right next to navigation research — post results on the still-open 2026 evaluation server and watch whether a 2027 edition is announced."
 links:
-  home: "https://hilti-challenge.com/index.html"
+  home: "https://hilti-challenge.com/"
   nss2025: "https://www.nothing-stands-still.com/challenge_2025"
 sources:
-  - "https://hilti-challenge.com/index.html"
+  - "https://hilti-challenge.com/"
+  - "https://construction-robots.github.io/challenge.html"
   - "https://hilti-trimble-challenge.com/"
   - "https://construction-robots.github.io/index2025.html"
   - "https://construction-robots.github.io/index2024.html"
   - "https://construction-robots.github.io/index2023.html"
   - "https://www.ieee-ras.org/construction-robotics/"
-last_verified: 2026-10-02
+last_verified: 2026-12-13

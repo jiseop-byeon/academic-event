@@ -1,0 +1,53 @@
+id: autodesk-predictive-agentic-building-design-2027
+company: "Autodesk"
+org_type: construction-tech
+team: "Autodesk Research — AI, AEC and design"
+title: "PhD Researcher, Predictive Agentic Systems for Building Design"
+fields: [construction, ml]
+degree: [phd]
+season: "Summer 2027 (May 24 – Sep 10)"
+start: "2027-05"
+duration: "16 weeks (May 24 – Sep 10, 2027)"
+duration_weeks: [16, 16]
+locations:
+  - {city: "New York", region: "NY", country: US, lat: 40.71, lon: -74.01}
+  - {city: "Boston", region: "MA", country: US, lat: 42.36, lon: -71.06}
+work_mode: remote
+pay:
+  min: 118560
+  max: 162240
+  currency: USD
+  unit: year
+  source: posting
+  note: "공고 기재 박사과정 인턴 연환산 기본급 범위"
+  note_en: "annualized intern base range for PhD students stated in the posting"
+required:
+  - "Pursuing a PhD in CS, ML, computational design, architecture, civil/structural engineering or related, completing in 2028 or later"
+  - "Research experience in AI/ML, AI agents, world models, RL or a related computational field"
+  - "Strong programming, ideally Python and modern ML frameworks"
+  - "Designing computational experiments with complex datasets"
+preferred:
+  - "World models, JEPA or model-based RL; multi-agent systems or agent orchestration"
+  - "Tool-using LLM agents or MCP; self-supervised learning for 3D geometry or graphs"
+  - "Building performance simulation or surrogate models; AEC practice or computational design"
+  - "Autodesk tools such as Revit or Forma"
+skills: [python, world-models, reinforcement-learning, llm, bim, simulation]
+responsibilities:
+  - "Research agentic workflows that predict the consequences of AEC design and construction decisions"
+  - "Develop world-model, multi-agent or fast decision-model methods on geometry, BIM and performance data"
+  - "Build benchmarks and prototypes evaluated against simulation and expert judgment"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 2028년 이후 졸업 예정 박사과정생 대상(미국 근무)."
+eligibility_note_en: "No citizenship requirement in the posting. For PhD students graduating in 2028 or later (US-based)."
+status: open
+posted: 2026-11-09
+apply_url: "https://jobs.autodesk.com/careers/job/1443154034919"
+fit: 2
+take: "BIM·시공 의사결정의 결과를 예측하는 월드모델·에이전트 연구로 로봇은 없지만 건설 도메인을 정면으로 다루고 토목 박사과정을 명시하니 건설 AI 경력을 쌓을 후보로 지원할 만하다."
+take_en: "World-model and agent research that predicts the outcomes of BIM and construction decisions — no robots, but squarely in construction and it names civil engineering PhDs; worth applying to build construction-AI experience."
+notes: "요청번호 26WD101631. Autodesk 채용은 Eightfold(jobs.autodesk.com)로 옮겨졌고 Workday 'Ext'·'uni' 검색은 사실상 비어 있음. posted는 Eightfold postedTs 값."
+notes_en: "Requisition 26WD101631. Autodesk hiring has moved to Eightfold (jobs.autodesk.com); the Workday 'Ext' and 'uni' searches are effectively empty. `posted` is the Eightfold postedTs value."
+sources:
+  - "https://jobs.autodesk.com/careers/job/1443154034919"
+  - "https://autodesk.eightfold.ai/api/pcsx/position_details?position_id=1443154034919&domain=autodesk.com"
+last_verified: 2026-12-13

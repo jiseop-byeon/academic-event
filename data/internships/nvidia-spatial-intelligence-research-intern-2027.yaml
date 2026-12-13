@@ -1,0 +1,42 @@
+id: nvidia-spatial-intelligence-research-intern-2027
+company: "NVIDIA"
+org_type: bigtech
+team: "NVIDIA Research — Spatial Intelligence"
+title: "Research Intern, Spatial Intelligence - Summer 2027"
+fields: [vision, physical-ai, ml]
+degree: [phd]
+season: "Summer 2027"
+locations:
+  - {city: "Santa Clara", region: "CA", country: US, lat: 37.35, lon: -121.96}
+work_mode: unknown
+pay:
+  min: 38
+  max: 94
+  currency: USD
+  unit: hour
+  source: posting
+  note: "공고 기재 인턴 시급 범위"
+  note_en: "intern hourly range stated in the posting"
+required:
+  - "At least a second-year PhD student in CS/CE, mathematics or related"
+  - "Theory and practice of computer vision and deep learning"
+  - "Python; C++ and parallel programming (CUDA); PyTorch"
+  - "At least 2 papers (1 as main author) at CVPR, ICCV, ECCV, NeurIPS, ICML or ICLR"
+skills: [python, pytorch, cpp, cuda, computer-vision, 3d-vision, reinforcement-learning, simulation]
+responsibilities:
+  - "Research on generative video, reconstruction, simulation, video understanding, policy learning, RL or VLMs"
+  - "Publish original research at the end of the internship"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 박사 2년차 이상이며 최상위 비전·ML 학회 논문 2편(주저자 1편) 이상 필요."
+eligibility_note_en: "No citizenship requirement in the posting. Requires at least second-year PhD standing and two or more papers (one as main author) at top vision or ML venues."
+status: open
+posted: 2026-11-25
+apply_url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Spatial-Intelligence---Summer-2027_JR2027305"
+fit: 1
+take: "재구성·시뮬레이션·정책 학습까지 다루는 공간지능 연구 인턴이지만 박사 2년차 이상과 CVPR급 논문 2편을 요구해 지금은 문턱이 높으니 참고용으로 두라."
+take_en: "A spatial-intelligence research internship spanning reconstruction, simulation and policy learning, but it requires second-year PhD standing and two CVPR-level papers — too high a bar for now; keep for reference."
+notes: "요청번호 JR2027305. posted는 Workday startDate 값. '최소 2026-11-29까지 접수' 문구는 마감일이 아님."
+notes_en: "Requisition JR2027305. `posted` is the Workday startDate value. The 'accepting applications until at least 2026-11-29' line is not a deadline."
+sources:
+  - "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Spatial-Intelligence---Summer-2027_JR2027305"
+last_verified: 2026-12-13

@@ -34,8 +34,10 @@ eligibility:
   notes: "RAS 기술위원회는 누구나 무료로 가입할 수 있으며 IEEE 회원이 아니어도 무료 IEEE 계정만 있으면 됨(IEEE 카탈로그에서 TC를 장바구니에 담아 $0로 결제). 국적 제한 없음."
   notes_en: "Anyone can join RAS technical committees for free; IEEE membership is not required, only a free IEEE account (add the TC to the cart in the IEEE catalog and check out at $0). No nationality restriction."
 cycle:
-  typical: "상시 가입 — 주요 행사는 매년 ICRA(5–6월) 또는 IROS(9–10월)의 Future of Construction 워크숍과 봄철 Hilti 챌린지"
-  typical_en: "Join any time — the main yearly events are the Future of Construction workshop at ICRA (May–June) or IROS (September–October) and the Hilti challenge in spring"
+  typical: "상시 가입 — 주요 행사는 매년 ICRA(5–6월) 또는 IROS(9–10월)의 Future of Construction 워크숍과 워크숍 연계 데이터 챌린지(2021–2026 Hilti, 2027 IronSite) — 6회 워크숍은 ICRA 2027 서울"
+  typical_en: "Join any time — the main yearly events are the Future of Construction workshop at ICRA (May–June) or IROS (September–October) and the data challenge tied to it (Hilti 2021–2026, IronSite in 2027) — the 6th workshop is at ICRA 2027 in Seoul"
+  deadlines:
+    - {kind: event, date: 2027-05-24, estimated: true, label: "6회 Future of Construction 워크숍 (ICRA 2027 서울, 5/24 또는 5/28 — 확정 전)", label_en: "6th Future of Construction workshop (ICRA 2027, Seoul; May 24 or 28 — to be confirmed)"}
 status: rolling
 apply_url: "https://www.ieee-ras.org/technical-committees/how-to-join-a-ras-technical-committee/"
 fit: 3
@@ -49,4 +51,4 @@ sources:
   - "https://www.ieee-ras.org/technical-committees/how-to-join-a-ras-technical-committee/"
   - "https://www.ieee-ras.org/technical-committees/list-of-technical-committees/"
   - "https://construction-robots.github.io/"
-last_verified: 2026-10-02
+last_verified: 2026-12-13

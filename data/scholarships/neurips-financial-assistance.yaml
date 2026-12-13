@@ -25,8 +25,8 @@ requirements: ["Financial Assistance 신청서 (NeurIPS.cc 계정 로그인)", "
 requirements_en: ["Financial Assistance application (NeurIPS.cc account)", "OpenReview profile ID", "Feasible locations, with reasons for any you cannot attend"]
 nomination: false
 cycle:
-  typical: "9월 초 오픈, 10월 초 마감, 약 8일 뒤 통보 — 2025년 9/1 오픈·10/2 마감·10/10 통보, 2026년 9/7 오픈·10/6 마감·10/14 통보. NeurIPS 2027(유럽) 일정은 미발표라 같은 패턴으로 추정"
-  typical_en: "Opens in early September, closes in early October, decisions about eight days later — 2025: opened Sep 1, closed Oct 2, decisions Oct 10; 2026: opened Sep 7, closed Oct 6, decisions Oct 14. NeurIPS 2027 (Europe) dates are not announced, so the same pattern is assumed"
+  typical: "9월 초 오픈, 10월 초 마감, 약 8일 뒤 통보 — 2025년 9/1 오픈·10/2 마감·10/10 통보, 2026년 9/7 오픈·10/6 마감·10/14 통보. NeurIPS 2027(유럽) 일정은 미발표라 같은 패턴으로 추정(2026-12-13 재확인: 공식 Future Meetings 페이지는 2027년을 '유럽'으로만 표기)"
+  typical_en: "Opens in early September, closes in early October, decisions about eight days later — 2025: opened Sep 1, closed Oct 2, decisions Oct 10; 2026: opened Sep 7, closed Oct 6, decisions Oct 14. NeurIPS 2027 (Europe) dates are not announced, so the same pattern is assumed (rechecked 2026-12-13: the official Future Meetings page still lists 2027 only as 'Europe')"
   deadlines:
     - {kind: application, date: 2026-10-06, tz: "AoE", time: "23:59", label: "NeurIPS 2026 신청 마감(참고)", label_en: "NeurIPS 2026 application deadline (reference)"}
     - {kind: application, date: 2027-10-04, tz: "AoE", label: "NeurIPS 2027 신청 마감 (추정)", label_en: "NeurIPS 2027 application deadline (estimated)", estimated: true}
@@ -44,4 +44,4 @@ sources:
   - "https://neurips.cc/Conferences/2026"
   - "https://neurips.cc/Conferences/2025/FinancialAssistance"
   - "https://neurips.cc/Conferences/FutureMeetings"
-last_verified: 2026-10-17
+last_verified: 2026-12-13

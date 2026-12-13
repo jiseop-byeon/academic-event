@@ -1,0 +1,42 @@
+id: meta-machine-perception-input-interaction-intern-2027
+company: "Meta"
+org_type: bigtech
+team: "Reality Labs"
+title: "Research Scientist Intern, Machine Perception for Input and Interaction (PhD)"
+fields: [vision, ar, ml]
+degree: [phd]
+season: "Start dates throughout the year"
+start: "flexible"
+duration: "12–24 weeks"
+duration_weeks: [12, 24]
+locations:
+  - {city: "Redmond", region: "WA", country: US, lat: 47.67, lon: -122.12}
+  - {city: "Menlo Park", region: "CA", country: US, lat: 37.45, lon: -122.18}
+  - {city: "Burlingame", region: "CA", country: US, lat: 37.58, lon: -122.35}
+work_mode: unknown
+required:
+  - "Enrolled in or completing a PhD in CS, EE, Applied Math, Robotics or related, returning to the program after the internship"
+  - "Research in 3D computer vision, ML, representation learning or video processing; Python or C++ with PyTorch or TensorFlow"
+  - "Designing controlled experiments and ablations; must obtain and maintain work authorization in the country of employment"
+preferred:
+  - "First-author papers at CVPR, NeurIPS, ICCV, ECCV, SIGGRAPH or CHI"
+  - "Multi-camera streams, real-time sensor fusion or temporal video models; deploying models on low-power mobile SoCs"
+  - "Multi-view geometry, 3D hand or body pose, neural fields, Gaussian splatting or meshes"
+skills: [python, cpp, pytorch, computer-vision, 3d-vision, sensor-fusion]
+responsibilities:
+  - "Design a compact multi-view vision backbone that unifies 3D hand pose, micro-gesture and surface typing/touch input for AR with lightweight task heads"
+  - "Benchmark accuracy, latency and compute trade-offs with controlled ablations; publish at CVPR, ICCV, ECCV, 3DV, NeurIPS, ICLR or SIGGRAPH"
+citizenship: none
+eligibility_note: "시민권 요건 없음. 근무국 취업 허가를 채용 시점에 확보·유지해야 한다고 명시. 박사과정 대상, 학위 과정 복귀 조건. 급여는 공고 페이지 구조화 데이터에 없음."
+eligibility_note_en: "No citizenship requirement; work authorization for the country of employment must be obtained at hire and maintained. For PhD students returning to their degree program. Pay is not in the posting page's structured data."
+status: open
+posted: 2026-12-11
+apply_url: "https://www.metacareers.com/jobs/1129574636745960/"
+fit: 1
+take: "AR 손 입력용 경량 멀티뷰 비전 백본 연구라 손 자세 추정 경험은 쌓이지만 로봇·건설과 거리가 있어 참고용으로 두라."
+take_en: "Research on a compact multi-view vision backbone for AR hand input — builds hand-pose experience but sits far from robots and construction; keep it for reference."
+notes: "공고 본문은 Meta 채용 페이지의 JobPosting 구조화 데이터(JSON-LD)로 확인함. 급여·근무 형태는 해당 데이터에 없어 미확인."
+notes_en: "The posting body was verified from the JobPosting structured data (JSON-LD) on Meta's careers page. Pay and work arrangement are not in that data and remain unverified."
+sources:
+  - "https://www.metacareers.com/jobs/1129574636745960/"
+last_verified: 2026-12-13

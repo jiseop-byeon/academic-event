@@ -2,7 +2,7 @@ id: tri-human-aware-interactions-learning-intern-2027
 company: "Toyota Research Institute"
 org_type: lab
 team: "Robotics — Human Aware Interaction and Learning (HAIL)"
-title: "Human Aware Interactions and Learning Intern"
+title: "Robotics Intern, Human Aware Interactions and Learning"
 fields: [manipulation, hri, physical-ai, robotics]
 degree: [phd, ms]
 season: "Summer 2027"
@@ -44,4 +44,4 @@ take_en: "Covers manipulation policies (LBMs, VLAs) in the presence of people to
 sources:
   - "https://jobs.lever.co/tri/71e99c38-aa29-4414-956d-cc526644b9b7"
   - "https://api.lever.co/v0/postings/tri/71e99c38-aa29-4414-956d-cc526644b9b7?mode=json"
-last_verified: 2026-11-26
+last_verified: 2026-12-13

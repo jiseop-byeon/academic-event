@@ -1,0 +1,44 @@
+id: waymo-generative-sensor-simulation-phd-intern-2027
+company: "Waymo"
+org_type: autonomy
+team: "Software Engineering — Generative Sensor Simulation"
+title: "2027 Summer Intern, PhD, Generative Sensor Simulation"
+fields: [vision, transportation, ml]
+degree: [phd]
+season: "Summer 2027"
+locations:
+  - {city: "Mountain View", region: "CA", country: US, lat: 37.39, lon: -122.08}
+work_mode: hybrid
+pay:
+  min: 85
+  max: 85
+  currency: USD
+  unit: hour
+  source: posting
+  note: "박사 시급 $85(공고 기재)"
+  note_en: "PhD hourly $85 (stated in the posting)"
+required:
+  - "Pursuing a PhD in CS, ML, Robotics or related, graduating between Dec 2027 and Aug 2028 (returning to school for at least one term after)"
+  - "Research in generative modeling (diffusion or flow matching for images, video or 3D; autoencoders or tokenizers) or 3D computer vision"
+  - "Training deep networks in Python with JAX, PyTorch or TensorFlow; camera models, projection and point clouds"
+preferred:
+  - "Papers at CVPR, ICCV, ECCV, NeurIPS, ICLR or ICML"
+  - "Controllable or 3D-conditioned video diffusion; latent diffusion or flow models with their tokenizer"
+  - "LiDAR or multi-camera driving data, 3D/4D reconstruction or sensor simulation; JAX on TPUs"
+skills: [python, jax, pytorch, 3d-vision, lidar, point-cloud, simulation]
+responsibilities:
+  - "Train a generative model (tokenizer plus latent flow or diffusion) that produces LiDAR points from camera video"
+  - "Use projected points to condition a grounded multi-camera video diffusion model; evaluate geometry, color and multi-view consistency on TPUs"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 마운틴뷰 하이브리드, 2027년 12월–2028년 8월 졸업 예정 박사만 대상이라 초년차 박사과정생은 해당하지 않음. 상위 3개 직무까지만 지원 권장."
+eligibility_note_en: "No citizenship requirement in the posting. Hybrid in Mountain View; limited to PhD students graduating between Dec 2027 and Aug 2028, so early-stage PhD students do not qualify. Applicants are advised to apply to at most three roles."
+status: rolling
+posted: 2026-11-30
+apply_url: "https://careers.withwaymo.com/jobs?gh_jid=8414710"
+fit: 1
+take: "카메라 영상에서 LiDAR를 생성하는 센서 시뮬레이션 연구지만 2027–28년 졸업 예정 박사만 받으므로 지금은 참고용으로만 두라."
+take_en: "Sensor-simulation research generating LiDAR from camera video, but it only takes PhDs graduating in 2027–28 — keep it for reference only for now."
+sources:
+  - "https://careers.withwaymo.com/jobs?gh_jid=8414710"
+  - "https://boards-api.greenhouse.io/v1/boards/waymo/jobs/8414710"
+last_verified: 2026-12-13

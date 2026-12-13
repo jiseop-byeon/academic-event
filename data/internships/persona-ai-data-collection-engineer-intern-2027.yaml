@@ -1,0 +1,36 @@
+id: persona-ai-data-collection-engineer-intern-2027
+company: "Persona AI"
+org_type: robotics
+team: "Data and robotics engineering — multimodal data collection"
+title: "Intern, Data Collection Engineer"
+fields: [manipulation, physical-ai, haptics, vision, construction]
+degree: [phd, ms, bs]
+season: "Spring 2027 (Jan–May), Summer 2027 (May–Aug) or Fall 2027 (Aug–Dec)"
+locations:
+  - {city: "Houston", region: "TX", country: US, lat: 29.76, lon: -95.37}
+work_mode: onsite
+required:
+  - "Pursuing a BS, MS or PhD in CS, Data Engineering, ML, Robotics or related"
+  - "Solid Python; PyTorch exposure, especially data loading or multimodal datasets"
+  - "Coursework or projects in computer vision, time-series data or sensor processing"
+preferred:
+  - "OpenCV, FFmpeg or pose-estimation frameworks (MediaPipe)"
+  - "Imitation learning, VLA architectures or human-to-robot transfer; NVIDIA Isaac, Cosmos or GR00T"
+  - "Ray or Spark, Omniverse or MuJoCo; synthetic data or tactile/spatial data representations"
+skills: [python, pytorch, computer-vision, tactile-sensing, imitation-learning, vla, sensor-fusion]
+responsibilities:
+  - "Build pipelines that synchronize egocentric video with IMU, force-torque, tactile and proprioceptive streams for humanoid foundation models"
+  - "Own post-processing for contact-force estimation, occlusion handling and IK gap-filling; retarget human hand tracking to humanoid end-effectors and test data augmentation"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 학사–박사 재학생 지원 가능. 휴스턴 출근, 급여는 공고에 없음. 기수별(봄·여름·가을) 모집."
+eligibility_note_en: "No citizenship requirement in the posting. Open to BS through PhD students. Onsite in Houston; pay not stated. Recruited by cohort (spring, summer, fall)."
+status: rolling
+posted: 2026-12-09
+apply_url: "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5"
+fit: 2
+take: "사람 시연 영상과 힘·촉각 데이터를 휴머노이드 조작 학습용으로 정리하는 자리라 contact-rich 조작 데이터 경험에 좋지만 파이프라인 비중이 커 2순위로 지원하라."
+take_en: "Turns human egocentric video plus force and tactile streams into humanoid manipulation training data — good contact-rich data experience, but pipeline-heavy; apply as a second-tier target."
+sources:
+  - "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5"
+  - "https://api.ashbyhq.com/posting-api/job-board/persona.ai?includeCompensation=true"
+last_verified: 2026-12-13

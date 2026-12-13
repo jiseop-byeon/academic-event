@@ -1,0 +1,45 @@
+id: intuitive-computer-vision-intern-2027
+company: "Intuitive Surgical"
+org_type: robotics
+team: "R&D — computer vision for robotic endoscopic video"
+title: "Computer Vision Engineering Intern"
+fields: [vision, robotics, ml]
+degree: [phd, ms]
+season: "Summer 2027"
+start: "2027-05"
+duration: "10–12 weeks, full-time, starting May or June"
+duration_weeks: [10, 12]
+locations:
+  - {city: "Sunnyvale", region: "CA", country: US, lat: 37.37, lon: -122.04}
+work_mode: onsite
+pay:
+  min: 62
+  max: 82
+  currency: USD
+  unit: hour
+  source: posting
+  note: "공고 기재 시급(지역 1 $73–82, 지역 2 $62–70), 주거 지원금 별도"
+  note_en: "hourly rate stated in the posting (Region 1 $73–82, Region 2 $62–70), plus a housing allowance"
+required:
+  - "Enrolled in a PhD in CS, Robotics, ME, EE, BME or related (Master's students considered with specific relevant experience); returning to school in the fall"
+  - "Hands-on computer vision, deep learning and video analysis; one or more of VLMs, generative models, world modeling, 3D vision, scene/video understanding or multimodal learning"
+  - "Python or C++ with PyTorch, OpenCV, DINO/CLIP or HuggingFace Transformers; fast prototyping"
+skills: [python, pytorch, computer-vision, 3d-vision, foundation-models, world-models]
+responsibilities:
+  - "Experiment with vision foundation and diffusion models for video understanding, multimodal data, 3D scene representation and feature extraction on endoscopic video"
+  - "Prototype algorithms, evaluate on public and proprietary datasets, and summarize literature in reports"
+citizenship: none
+eligibility_note: "시민권 요건 없음. 박사과정 우선, 석사는 관련 경험 시 고려. 수출통제 대상 직무는 일부 국적에 한해 수출 허가 또는 기술통제계획이 필요할 수 있다고 공고에 명시."
+eligibility_note_en: "No citizenship requirement. PhD students first; Master's students considered with relevant experience. The posting notes that export-controlled roles may need an export license or technology control plan for nationals of certain sanctioned countries."
+status: open
+posted: 2026-12-07
+apply_url: "https://jobs.smartrecruiters.com/Intuitive/744000165830379"
+fit: 1
+take: "수술 내시경 영상의 파운데이션·월드 모델 연구라 비전 역량은 쌓이지만 의료 영상 중심이라 조작·건설과 멀어 참고용으로 두라."
+take_en: "Foundation and world-model research on surgical endoscopic video — builds vision skills, but it centers on medical video far from manipulation and construction; keep it for reference."
+notes: "SmartRecruiters 위치 항목은 원격 가능(remote: true)으로 표시되나 공고 본문은 리더가 정하는 주간 출근 근무로 기재."
+notes_en: "The SmartRecruiters location field is flagged remote, but the posting says the role is onsite weekly at a percentage set by the leader."
+sources:
+  - "https://jobs.smartrecruiters.com/Intuitive/744000165830379"
+  - "https://api.smartrecruiters.com/v1/companies/Intuitive/postings/744000165830379"
+last_verified: 2026-12-13

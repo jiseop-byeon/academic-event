@@ -1,0 +1,43 @@
+id: waymo-ml-engineer-planner-bs-ms-intern-2027
+company: "Waymo"
+org_type: autonomy
+team: "Software Engineering — Planner (pullover behavior)"
+title: "2027 Summer Intern, BS/MS, Machine Learning Engineer"
+fields: [transportation, navigation, ml]
+degree: [ms, bs]
+season: "Summer 2027"
+locations:
+  - {city: "Mountain View", region: "CA", country: US, lat: 37.39, lon: -122.08}
+work_mode: hybrid
+pay:
+  min: 60
+  max: 70
+  currency: USD
+  unit: hour
+  source: posting
+  note: "학사 시급 $60, 석사 시급 $70(공고 기재)"
+  note_en: "Bachelor's $60/hour, Master's $70/hour (stated in the posting)"
+required:
+  - "Pursuing a Bachelor's or Master's in software engineering or similar"
+  - "Software-engineering experience; C++ and Python"
+  - "Hands-on training and evaluating ML models"
+preferred:
+  - "RL, RLFT/RLHF fine-tuning, imitation learning or VLMs"
+  - "Autonomous driving, robot motion planning or closed-loop training"
+skills: [python, cpp, reinforcement-learning, imitation-learning, motion-planning]
+responsibilities:
+  - "Analyze real and simulated parking-lot pullover behavior, build data curation and labeling, and post-train ML models"
+  - "Optionally integrate fine-tuned models into the production Planner with motion-planning engineers"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 학부·석사 대상이라 박사과정은 해당되지 않을 수 있음. 마운틴뷰 하이브리드, 상위 3개 직무까지만 지원 권장."
+eligibility_note_en: "No citizenship requirement in the posting. Aimed at Bachelor's and Master's students, so PhD students may not qualify. Hybrid in Mountain View; applicants are advised to apply to at most three roles."
+status: rolling
+posted: 2026-12-08
+apply_url: "https://careers.withwaymo.com/jobs?gh_jid=8464008"
+fit: 1
+take: "주차장 정차 행동을 위한 플래너 모델 사후학습 실무로 학부·석사 대상이고 조작과도 멀어 참고용으로만 두라."
+take_en: "Applied post-training of planner models for parking-lot pullovers, aimed at BS/MS students and far from manipulation; reference only."
+sources:
+  - "https://careers.withwaymo.com/jobs?gh_jid=8464008"
+  - "https://boards-api.greenhouse.io/v1/boards/waymo/jobs/8464008"
+last_verified: 2026-12-13

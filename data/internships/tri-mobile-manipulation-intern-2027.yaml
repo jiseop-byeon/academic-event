@@ -1,0 +1,48 @@
+id: tri-mobile-manipulation-intern-2027
+company: "Toyota Research Institute"
+org_type: lab
+team: "Robotics (Los Altos) — Mobile Manipulation"
+title: "Robotics Intern, Mobile Manipulation"
+fields: [manipulation, robotics, navigation]
+degree: [ms, bs]
+season: "Summer 2027"
+duration: "12 weeks"
+duration_weeks: [12, 12]
+locations:
+  - {city: "Los Altos", region: "CA", country: US, lat: 37.39, lon: -122.11}
+work_mode: hybrid
+pay:
+  min: 45
+  max: 70
+  currency: USD
+  unit: hour
+  source: posting
+  note: "캘리포니아 근무 기준 시급 $45–70(공고 기재)"
+  note_en: "$45–70 per hour for California-based roles (stated in the posting)"
+required:
+  - "Pursuing a BS or MS in CS, Robotics, EE, ME or related"
+  - "Strong C++ and Python; writing tests and debugging in a shared codebase"
+  - "Linux and Git; openness to code review"
+preferred:
+  - "Robotics software such as motion planning, state machines, or hardware interfaces (PLCs, cameras, motor controllers)"
+  - "Test infrastructure or CI with simulated hardware or integration tests"
+  - "Web apps or log-analysis tools; prior work on a robot that ran outside a lab"
+skills: [cpp, python, motion-planning, simulation, ros]
+responsibilities:
+  - "Build features for the onboard C++ software (perception, mapping, motion planning, behaviors) or the operator tools of general-purpose mobile manipulators aimed at manufacturing"
+  - "Build test tooling (simulated hardware, integration tests) and improve logging, fault reporting and log replay; run code on physical robots"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 학부·석사 대상이라 박사과정은 해당되지 않을 수 있음. 유급 12주, 로스알토스 하이브리드."
+eligibility_note_en: "No citizenship requirement in the posting. Aimed at Bachelor's and Master's students, so PhD students may not qualify. Paid 12 weeks, hybrid in Los Altos."
+status: open
+posted: 2026-11-30
+apply_url: "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72"
+fit: 2
+take: "제조 현장용 모바일 매니퓰레이터를 실제 현장에서 신뢰성 있게 돌리는 소프트웨어 인턴이라 현장 배치 경험엔 좋지만 학부·석사 대상이니 자격이 맞을 때만 보조 지원처로 두라."
+take_en: "A software internship on making mobile manipulators run reliably in real manufacturing settings — good field-deployment experience, but aimed at BS/MS students; keep it as a backup only if you qualify."
+notes: "제목 표기가 'Robotics Intern - Mobile Manipulation'인 /apply 변형 URL이 함께 수집됨(동일 공고)."
+notes_en: "An /apply URL variant titled 'Robotics Intern - Mobile Manipulation' was also collected (same posting)."
+sources:
+  - "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72"
+  - "https://api.lever.co/v0/postings/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72?mode=json"
+last_verified: 2026-12-13

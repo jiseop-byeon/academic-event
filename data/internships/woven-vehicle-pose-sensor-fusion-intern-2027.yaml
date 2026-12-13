@@ -1,0 +1,44 @@
+id: woven-vehicle-pose-sensor-fusion-intern-2027
+company: "Woven by Toyota"
+org_type: autonomy
+team: "Automated Driving — World Understanding"
+title: "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)"
+fields: [navigation, vision, transportation, ml]
+degree: [phd, ms]
+season: "2027 (term not stated)"
+duration: "12 weeks"
+duration_weeks: [12, 12]
+locations:
+  - {city: "Palo Alto", region: "CA", country: US, lat: 37.44, lon: -122.14}
+work_mode: hybrid
+pay:
+  min: 30
+  max: 55
+  currency: USD
+  unit: hour
+  source: posting
+  note: "기본 시급 $30–55(공고 기재)"
+  note_en: "base pay $30–55 per hour (stated in the posting)"
+required:
+  - "Pursuing an MS or PhD in CS, Robotics, EE or related, focused on deep learning, computer vision or automated driving"
+  - "Strong Python and PyTorch; extensive deep-learning experience"
+  - "Research or project experience in foundation models, end-to-end driving, visual-inertial odometry (VIO), vehicle motion estimation, autolabeling or post-training"
+skills: [python, pytorch, sensor-fusion, state-estimation, 3d-vision, computer-vision, foundation-models]
+responsibilities:
+  - "Research and develop driving ML models spanning VIO, ego-motion and multi-modal perception and prediction, from research through metric validation and vehicle testing"
+  - "Build autolabeling workflows and post-training pipelines on petabyte-scale data; report results to the autonomy team"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 석·박사 재학생 대상, 12주 임시직, 팔로알토 하이브리드. 시작 시기는 공고에 없음."
+eligibility_note_en: "No citizenship requirement in the posting. For MS and PhD students; a 12-week temporary role, hybrid in Palo Alto. The start term is not stated."
+status: open
+posted: 2026-12-08
+apply_url: "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"
+fit: 2
+take: "VIO·차량 자세 추정 같은 센서 융합 위치추정을 딥러닝으로 다루는 자리라 내비게이션 보조 축 경험으로 쓸 만하니 2순위로 지원하라."
+take_en: "Deep-learning sensor fusion for localization — VIO and vehicle pose estimation — useful experience on the navigation support axis; apply as a second-tier target."
+notes: "'Woven' 명의 /apply 변형 URL이 함께 수집됨(동일 공고)."
+notes_en: "An /apply URL variant listed under 'Woven' was also collected (same posting)."
+sources:
+  - "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"
+  - "https://api.lever.co/v0/postings/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd?mode=json"
+last_verified: 2026-12-13

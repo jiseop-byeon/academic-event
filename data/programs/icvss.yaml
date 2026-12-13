@@ -45,14 +45,15 @@ cycle:
     - {kind: registration, date: 2027-05-15, estimated: true, label: "등록·조기 납부 마감 (예상)", label_en: "Registration and early payment deadline (expected)"}
     - {kind: event, date: 2027-07-04, estimated: true, label: "ICVSS 2027 개최 (예상, 7월 첫째 주)", label_en: "ICVSS 2027 (expected, first week of July)"}
 status: upcoming
-apply_url: "https://icvss.dmi.unict.it/icvss2026/"
+apply_url: "https://icvss.dmi.unict.it/icvss2027/"
 fit: 2
 take: "2026년처럼 체화·물리 지능 쪽 주제가 이어진다면 건설 현장 인식·조작 연구에 바로 쓸 만한 최고 수준의 비전 여름학교이니, 2027년 4/1 마감(예상)에 추천서와 함께 지원하라."
 take_en: "If the embodied and physical-intelligence focus of 2026 continues, this is a top-tier vision school directly useful for construction-site perception and manipulation — apply by the expected April 1, 2027 deadline with a reference letter."
 links:
-  home: "https://icvss.dmi.unict.it/icvss2026/"
+  home: "https://icvss.dmi.unict.it/icvss2027/"
   previous: "https://icvss.dmi.unict.it/icvss2025/"
 sources:
+  - "https://icvss.dmi.unict.it/icvss2027/"
   - "https://icvss.dmi.unict.it/icvss2026/"
   - "https://icvss.dmi.unict.it/icvss2025/"
-last_verified: 2026-10-02
+last_verified: 2026-12-13

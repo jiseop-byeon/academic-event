@@ -33,8 +33,8 @@ eligibility:
   notes: "국적 제한 언급 없음. FIRE는 대학원·학부생, 박사후연구원, 신임 교원, 경력 15년 이하 직장인 대상이며, 교통·숙박 지원은 KSEA 회원 발표자에게만 줌. SEED는 성과와 필요를 함께 보고 약 80명을 선발하며 교통비 지원에 KSEA 회원 자격과 이틀 전일 참석이 필요. KSEA 대학원생 연회비는 US$15."
   notes_en: "No nationality restriction mentioned. FIRE is for graduate and undergraduate students, postdocs, junior faculty and professionals with up to 15 years of experience, and travel and lodging support goes only to KSEA-member presenters. SEED selects about 80 people on merit and need, and its travel support requires active KSEA membership and full attendance on both days. KSEA graduate-student dues are US$15 a year."
 cycle:
-  typical: "매년 8월 초 미국 내 개최지를 옮겨 개최 (2025: 8/5–9 애틀랜타, 2026: 8/5–8 올랜도); 초록·FIRE·SEED는 여름 전 접수, TGS 채택 통보는 6월 초(2026: 6/7–12)"
-  typical_en: "Every early August at a rotating US location (2025: Aug 5–9, Atlanta; 2026: Aug 5–8, Orlando); abstracts, FIRE and SEED applications before summer, TGS acceptances in early June (2026: Jun 7–12)"
+  typical: "매년 8월 초 미국 내 개최지를 옮겨 개최 (2025: 8/5–9 애틀랜타, 2026: 8/5–8 올랜도); 초록·FIRE·SEED는 여름 전 접수, TGS 채택 통보는 6월 초(2026: 6/7–12). 2026/12/13 기준 UKC 2027 일정·개최지 미발표(ukc.ksea.org는 아직 2026 사이트로 연결)"
+  typical_en: "Every early August at a rotating US location (2025: Aug 5–9, Atlanta; 2026: Aug 5–8, Orlando); abstracts, FIRE and SEED applications before summer, TGS acceptances in early June (2026: Jun 7–12). As of December 13, 2026, UKC 2027 dates and location are not announced (ukc.ksea.org still points to the 2026 site)"
   deadlines:
     - {kind: event, date: 2027-08-04, estimated: true, label: "UKC 2027 (예상, 8월 첫째 주 — 개최지 미정)", label_en: "UKC 2027 (expected first week of August — location not yet announced)"}
 status: upcoming
@@ -60,4 +60,4 @@ sources:
   - "https://seed.ksea.org/registration/lodging-and-travel-support"
   - "https://ukc2025.ksea.org/"
   - "https://award.ksea.org/scholarships/scholarships-for-graduates"
-last_verified: 2026-10-02
+last_verified: 2026-12-13

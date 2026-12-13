@@ -1,0 +1,37 @@
+id: persona-ai-perception-engineer-intern-2027
+company: "Persona AI"
+org_type: robotics
+team: "Robot Software — Perception"
+title: "Intern, Perception Engineer"
+fields: [vision, robotics, construction, physical-ai]
+degree: [phd, ms, bs]
+season: "Spring 2027 (Jan–May), Summer 2027 (May–Aug) or Fall 2027 (Aug–Dec)"
+locations:
+  - {city: "Houston", region: "TX", country: US, lat: 29.76, lon: -95.37}
+  - {city: "Pensacola", region: "FL", country: US, lat: 30.42, lon: -87.22}
+work_mode: onsite
+required:
+  - "Pursuing a BS, MS or PhD in CS, Robotics, EE or related"
+  - "Coursework, research or projects in computer vision, 3D perception or sensor processing"
+  - "C++ and/or Python; OpenCV, PyTorch, ROS or point-cloud libraries"
+preferred:
+  - "Camera or depth-sensor bring-up, calibration or drivers"
+  - "NVIDIA Jetson, CUDA or GPU pipelines; sensor fusion or time synchronization"
+  - "Published perception or computer-vision research"
+skills: [cpp, python, computer-vision, 3d-vision, point-cloud, sensor-fusion, ros, pytorch]
+responsibilities:
+  - "Bring up, calibrate and characterize cameras, depth sensors and IMUs on industrial humanoids"
+  - "Contribute to detection, segmentation, pose estimation and 3D reconstruction; build sensor pipelines on Jetson and test in simulation and on hardware"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 학사–박사 재학생 지원 가능. 휴스턴 또는 펜서콜라 출근, 급여는 공고에 없음."
+eligibility_note_en: "No citizenship requirement in the posting. Open to BS through PhD students. Onsite in Houston or Pensacola; pay not stated."
+status: rolling
+posted: 2026-12-09
+apply_url: "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38"
+fit: 2
+take: "중공업 현장 휴머노이드의 카메라·깊이 센서 인식 파이프라인을 다뤄 조작을 받치는 인식 경험에 좋으니 박사도 받는 만큼 2순위로 지원하라."
+take_en: "Camera and depth perception pipelines for heavy-industry humanoids — good perception experience in support of manipulation, and PhD students are eligible; apply as a second-tier target."
+sources:
+  - "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38"
+  - "https://api.ashbyhq.com/posting-api/job-board/persona.ai?includeCompensation=true"
+last_verified: 2026-12-13

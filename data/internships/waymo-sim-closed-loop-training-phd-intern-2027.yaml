@@ -2,7 +2,7 @@ id: waymo-sim-closed-loop-training-phd-intern-2027
 company: "Waymo"
 org_type: autonomy
 team: "Software Engineering — Simulation & Closed-Loop Training"
-title: "2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training"
+title: "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training"
 fields: [transportation, ml, physical-ai]
 degree: [phd]
 season: "Summer 2027"
@@ -42,4 +42,4 @@ take_en: "Strong ML work on RL post-training and world-model closed-loop simulat
 sources:
   - "https://careers.withwaymo.com/jobs?gh_jid=8283558"
   - "https://boards-api.greenhouse.io/v1/boards/waymo/jobs/8283558"
-last_verified: 2026-11-26
+last_verified: 2026-12-13

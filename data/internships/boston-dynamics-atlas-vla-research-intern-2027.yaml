@@ -1,0 +1,46 @@
+id: boston-dynamics-atlas-vla-research-intern-2027
+company: "Boston Dynamics"
+org_type: robotics
+team: "Atlas VLA Research Team"
+title: "Atlas VLA Research Intern"
+fields: [manipulation, physical-ai, robotics]
+degree: [phd, ms]
+season: "2027 (term not stated in the posting)"
+locations:
+  - {city: "Waltham", region: "MA", country: US, lat: 42.38, lon: -71.24}
+work_mode: onsite
+pay:
+  min: 30
+  max: 70
+  currency: USD
+  unit: hour
+  source: posting
+  note: "공고 기재 시급 범위"
+  note_en: "hourly range stated in the posting"
+required:
+  - "Pursuing a PhD (preferred) or a research-heavy master's in CS, robotics, ML or related"
+  - "Expertise in training and deploying imitation-learning models (VLAs / world action models) for robotics"
+preferred:
+  - "ML best practices, architectures and scaling laws"
+  - "Deploying algorithms on physical robots, especially mobile and humanoid platforms"
+  - "Large-scale datasets (EgoScale, Open X-Embodiment) or UMI-style data collection"
+  - "Large-scale cluster training (Kubernetes, SLURM, distributed GPU)"
+skills: [python, cpp, vla, imitation-learning, foundation-models, world-models]
+responsibilities:
+  - "Lead a research project on VLA / WAM performance using teleoperation, UMI-style and VQA data"
+  - "Deploy data-mixing and pre/mid/post-training recipes on Atlas, from simulation to hardware"
+  - "Integrate learned policies with low-level robot control"
+citizenship: none
+eligibility_note: "공고에 시민권·수출통제 요건 없음. 박사과정(우대) 또는 연구 중심 석사과정 대상."
+eligibility_note_en: "No citizenship or export-control requirement in the posting. For PhD students (preferred) or research-heavy master's students."
+status: open
+posted: 2026-10-28
+apply_url: "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317"
+fit: 3
+take: "Atlas 휴머노이드에서 VLA 기반 정교한 조작 정책을 직접 학습·배포하는 연구 인턴이라 접촉 조작 연구와 정면으로 맞으니 모방학습 경험을 갖춰 우선 지원하라."
+take_en: "A research internship training and deploying VLA policies for dexterous tasks on the Atlas humanoid — squarely aligned with contact-rich manipulation; build imitation-learning experience and apply with priority."
+notes: "요청번호 R3317. Workday 게시판에 게시일이 표시되지 않아 posted는 Workday startDate 값. 수집기 429로 jobs.json에 누락됐던 공고."
+notes_en: "Requisition R3317. The Workday board shows no posting date, so `posted` is the Workday startDate value. Missed in jobs.json because the collector got HTTP 429."
+sources:
+  - "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317"
+last_verified: 2026-12-13

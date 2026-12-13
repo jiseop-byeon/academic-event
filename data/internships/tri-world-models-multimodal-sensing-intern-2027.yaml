@@ -42,4 +42,4 @@ take_en: "World models that predict contact outcomes from tactile and force sens
 sources:
   - "https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3"
   - "https://api.lever.co/v0/postings/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3?mode=json"
-last_verified: 2026-11-26
+last_verified: 2026-12-13

@@ -33,13 +33,15 @@ responsibilities:
 citizenship: none
 eligibility_note: "공고에 시민권·영주권 요건 없음. 공고 위치는 케임브리지(MA)이지만 자격 요건에는 로스앨터스 본사 하이브리드 근무가 적혀 있어 근무지 확인 필요."
 eligibility_note_en: "No citizenship or permanent-residency requirement in the posting. The listed location is Cambridge, MA, but the qualifications ask for hybrid work at TRI headquarters in Los Altos — confirm the site."
-status: open
+status: closed
 posted: 2026-11-16
 apply_url: "https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476"
 fit: 1
 take: "주행 정책의 sim-to-real 전이 연구라 방법론은 조작에도 통하지만 자율주행 전용이니 참고용으로만 두라."
 take_en: "Sim-to-real transfer of driving policies; the methods carry over to manipulation, but the role is driving-only, so keep it for reference."
+notes: "2026-12-13 확인: Lever 공고가 삭제됨(404)되어 마감 처리."
+notes_en: "Checked 2026-12-13: the Lever posting was removed (404), so marked closed."
 sources:
   - "https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476"
   - "https://api.lever.co/v0/postings/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476?mode=json"
-last_verified: 2026-11-26
+last_verified: 2026-12-13

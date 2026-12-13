@@ -1,0 +1,46 @@
+id: symbotic-physical-ai-engineering-intern-summer-2027
+company: "Symbotic"
+org_type: robotics
+team: "ML Operations (Software)"
+title: "Intern - Physical AI Engineering"
+fields: [physical-ai, robotics, vision, ml]
+degree: [phd, ms]
+season: "Summer 2027 (May–Aug)"
+start: "2027-05"
+duration: "Summer (May–Aug)"
+locations:
+  - {city: "Wilmington", region: "MA", country: US, lat: 42.55, lon: -71.17}
+work_mode: onsite
+pay:
+  min: 32
+  max: 41.8
+  currency: USD
+  unit: hour
+  source: posting
+  note: "공고 기재 시급 범위"
+  note_en: "hourly range stated in the posting"
+required:
+  - "Pursuing a PhD or master's in a related field"
+  - "Python or C++"
+  - "Cloud infrastructure (GCP or Azure)"
+  - "Complex data systems: storage, telemetry, camera or sensor data"
+  - "ML deployment technologies such as ONNX, TensorRT, Docker or edge computing"
+skills: [python, cpp, computer-vision, simulation, embedded]
+responsibilities:
+  - "Deploy ML and perception models to the autonomous warehouse robot fleet (ONNX, TensorRT, edge hardware)"
+  - "Build pipelines for dataset curation, labeling, training, validation and evaluation"
+  - "Develop simulation, diagnostics and monitoring for fleet health"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 석·박사과정 대상. 출장 최대 10%, 운전면허 필요."
+eligibility_note_en: "No citizenship requirement in the posting. For MS and PhD students. Up to 10% travel; a valid driver's license is required."
+status: open
+posted: 2026-12-09
+apply_url: "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202"
+fit: 1
+take: "제목은 Physical AI지만 실제로는 창고 로봇 군집에 인식 모델을 배포하는 MLOps 인턴이라 연구 주제와는 거리가 있으니 로봇 시스템 배포 경험이 필요할 때만 고려하라."
+take_en: "Titled Physical AI but in practice an MLOps internship deploying perception models to a warehouse robot fleet — far from the research agenda; consider it only if you want robot-deployment experience."
+notes: "요청번호 R8202(URL에는 'Machine Learning Ops'). 게시판의 'Posted 4 Days Ago' 기준 게시일 추정. 수집기 429로 jobs.json에 누락됐던 공고."
+notes_en: "Requisition R8202 (the URL says 'Machine Learning Ops'). Posting date inferred from the board's 'Posted 4 Days Ago'. Missed in jobs.json because the collector got HTTP 429."
+sources:
+  - "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202"
+last_verified: 2026-12-13

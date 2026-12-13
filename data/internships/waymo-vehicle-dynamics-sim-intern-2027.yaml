@@ -1,0 +1,43 @@
+id: waymo-vehicle-dynamics-sim-intern-2027
+company: "Waymo"
+org_type: autonomy
+team: "Vehicle Dynamics (Simulation)"
+title: "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation"
+fields: [transportation, ml, physical-ai]
+degree: [phd, ms]
+season: "Summer 2027"
+locations:
+  - {city: "Mountain View", region: "CA", country: US, lat: 37.39, lon: -122.08}
+work_mode: hybrid
+pay:
+  min: 70
+  max: 85
+  currency: USD
+  unit: hour
+  source: posting
+  note: "석사 시급 $70, 박사 시급 $85(공고 기재)"
+  note_en: "Master's $70/hour, PhD $85/hour (stated in the posting)"
+required:
+  - "Enrolled in an MS or PhD in Mechanical, Automotive or Aerospace Engineering, Robotics, Data Science or related"
+  - "Vehicle-dynamics modeling and ML fundamentals"
+  - "Python and a deep-learning framework (TensorFlow, JAX, etc.); using AI agents for development and analysis"
+preferred:
+  - "Multibody dynamics and tire modeling"
+  - "ML architectures for physical systems (hybrid/grey-box models, PINNs)"
+skills: [python, jax, simulation, control]
+responsibilities:
+  - "Identify ML architectures for vehicle-dynamics modeling and build workflows that train them on physics-based simulations"
+  - "Train and evaluate candidate models and report findings to stakeholders"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 석·박사 재학생 대상, 마운틴뷰 하이브리드. 상위 3개 직무까지만 지원 권장, 충원 시까지 수시 접수."
+eligibility_note_en: "No citizenship requirement in the posting. For MS and PhD students; hybrid in Mountain View. Applicants are advised to apply to at most three roles; resumes are taken on a rolling basis until filled."
+status: rolling
+posted: 2026-12-10
+apply_url: "https://careers.withwaymo.com/jobs?gh_jid=8471060"
+fit: 1
+take: "차량 동역학을 ML 대리모델로 학습하는 시뮬레이션 과제라 물리 기반 학습 경험은 되지만 조작·건설과 멀어 참고용으로 두라."
+take_en: "Learning ML surrogates of vehicle dynamics for simulation — physics-informed learning experience, but far from manipulation and construction; keep it for reference."
+sources:
+  - "https://careers.withwaymo.com/jobs?gh_jid=8471060"
+  - "https://boards-api.greenhouse.io/v1/boards/waymo/jobs/8471060"
+last_verified: 2026-12-13

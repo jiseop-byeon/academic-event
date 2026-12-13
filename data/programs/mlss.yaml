@@ -21,26 +21,30 @@ benefits_en:
   - "An international network of ML researchers"
 commitment: "2027년 3월 1–12일(12일간) 오키나와 현장 참가"
 commitment_en: "Twelve days on site in Okinawa, March 1–12, 2027"
+cost: {value: 60000, currency: JPY, note: "2027 Okinawa student registration fee (about US$375), paid after acceptance; no application fee; travel and lodging extra"}
 location: {city: "Onna", region: "Okinawa", country: JP, lat: 26.50, lon: 127.85}
 eligibility:
   international_ok: true
   ut_only: false
-  notes: "ML 기술 배경이 탄탄한 석·박사생이 주 대상이며 뛰어난 학부생·교수·연구자·산업계 인력도 일부 선발. 파이썬과 선형대수·미적분·확률·통계 기초가 필요하고, 해외 지원자를 환영한다고 명시. 지원 마감·참가비는 아직 공식 페이지에 없음."
-  notes_en: "Mainly for master's and PhD students with strong technical ML backgrounds, with a limited number of exceptional undergraduates, faculty, researchers and industry professionals. Python plus foundations in linear algebra, calculus, probability and statistics are required, and international applicants are explicitly welcome. The application deadline and fees are not yet on the official page."
+  notes: "ML 기술 배경이 탄탄한 석·박사생이 주 대상이며 뛰어난 학부생·교수·연구자·산업계 인력도 일부 선발. 파이썬과 선형대수·미적분·확률·통계 기초가 필요하고, 해외 지원자를 환영한다고 명시. 2027 오키나와 회차는 OpenReview로 2026년 8월 1일–9월 30일(포스터 초록 마감, CV·추천서는 10월 10일) 접수했고 11월 5일 결과 통보로 모집이 끝났다."
+  notes_en: "Mainly for master's and PhD students with strong technical ML backgrounds, with a limited number of exceptional undergraduates, faculty, researchers and industry professionals. Python plus foundations in linear algebra, calculus, probability and statistics are required, and international applicants are explicitly welcome. The 2027 Okinawa edition took applications on OpenReview from August 1 to September 30, 2026 (poster abstract deadline; CV and references by October 10), and results went out on November 5 — applications are closed."
 cycle:
   typical: "시리즈 전체로는 매년 1–3회 여러 대륙에서 개최 — 오키나와 회차는 2024년(3/4–15)에 이어 2027년(3/1–12) 개최"
   typical_en: "As a series, one to three schools a year on different continents — the Okinawa edition follows 2024 (Mar 4–15) with 2027 (Mar 1–12)"
   deadlines:
+    - {kind: application, date: 2026-09-30, tz: "AoE", label: "MLSS 2027 오키나와 지원 마감(참고, 마감됨)", label_en: "MLSS 2027 Okinawa application deadline (reference, closed)"}
+    - {kind: other, date: 2026-11-05, tz: "AoE", label: "선발 결과 통보", label_en: "Selection results sent"}
     - {kind: event, date: 2027-03-01, label: "MLSS 2027 오키나와 (3/1–12, OIST)", label_en: "MLSS 2027 Okinawa (Mar 1–12, OIST)"}
-status: upcoming
-apply_url: "https://groups.oist.jp/cws/event/machine-learning-summer-school-2027"
+status: closed
+apply_url: "https://oist.github.io/mlss2027okinawa/application.html"
 fit: 2
-take: "로봇 학습에 필요한 ML 기초를 12일간 다지기 좋은 대표 여름학교이니, OIST 페이지에 지원 일정이 올라오는지 이번 가을부터 확인해 2027년 3월 오키나와 회차에 지원하라."
-take_en: "A flagship school for building the ML foundations behind robot learning over twelve days — watch the OIST page this fall for the application timeline and apply to the March 2027 Okinawa edition."
+take: "로봇 학습에 필요한 ML 기초를 12일간 다지기 좋은 대표 여름학교지만 2027 오키나와 회차 모집은 9월에 끝났으니, mlss.cc에서 다음 회차 공지를 일찍 확인해 지원하라(오키나와는 개최 5개월 전 마감)."
+take_en: "A flagship school for building the ML foundations behind robot learning over twelve days, but applications for the 2027 Okinawa edition closed in September — watch mlss.cc early for the next edition (the Okinawa deadline fell five months before the school) and apply then."
 links:
   home: "http://mlss.cc/"
-  mlss2027: "https://groups.oist.jp/cws/event/machine-learning-summer-school-2027"
+  mlss2027: "https://oist.github.io/mlss2027okinawa/"
 sources:
   - "http://mlss.cc/"
+  - "https://oist.github.io/mlss2027okinawa/application.html"
   - "https://groups.oist.jp/cws/event/machine-learning-summer-school-2027"
-last_verified: 2026-10-02
+last_verified: 2026-12-13

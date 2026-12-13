@@ -28,8 +28,8 @@ requirements_en: ["Online application (KSEA website, member login)", "CV (no pag
 nomination: false
 awards_per_year: "20명"
 cycle:
-  typical: "매년 봄 온라인 접수 (2025·2026년 모두 3월 31일 오후 5시 ET 마감), 5월까지 KSEA 웹사이트에 발표, 8월 UKC에서 시상"
-  typical_en: "Online applications each spring (2025 and 2026: deadline March 31 at 5 PM ET), winners posted on the KSEA website by May, awards presented at UKC in August"
+  typical: "매년 봄 온라인 접수 (2025·2026년 모두 3월 31일 오후 5시 ET 마감), 5월까지 KSEA 웹사이트에 발표, 8월 UKC에서 시상 — 2026-12-13 재확인: 공식 페이지는 아직 2026년 마감(3/31 오후 5시 ET)만 표시, 2027년 공고 없음"
+  typical_en: "Online applications each spring (2025 and 2026: deadline March 31 at 5 PM ET), winners posted on the KSEA website by May, awards presented at UKC in August — rechecked 2026-12-13: the official page still shows only the 2026 deadline (Mar 31, 5 PM ET); no 2027 call yet"
   deadlines:
     - {kind: application, date: 2027-03-31, tz: "ET", time: "17:00", label: "2027년 지원 마감 (2025·2026년 패턴으로 추정)", label_en: "2027 application deadline (estimated from the 2025 and 2026 cycles)", estimated: true}
 status: upcoming
@@ -45,4 +45,4 @@ sources:
   - "https://award.ksea.org/scholarships/scholarships-faqs"
   - "https://award.ksea.org/scholarships"
   - "https://www.ksea.org/scholarship"
-last_verified: 2026-10-17
+last_verified: 2026-12-13

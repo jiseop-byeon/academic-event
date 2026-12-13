@@ -29,15 +29,15 @@ responsibilities:
 citizenship: none
 eligibility_note: "공고에 시민권 요건 없음(연방 계약업체 EEO 문구만 기재). 서니베일 사무실 상주."
 eligibility_note_en: "No citizenship requirement in the posting (only federal-contractor EEO language). Onsite at the Sunnyvale office."
-status: rolling
+status: closed
 posted: 2026-02-13
 apply_url: "https://jobs.ashbyhq.com/applied/bb953f29-0059-4a40-aa9e-3a8c88733902"
 fit: 3
 take: "덱스터러스 조작 RL·VLA 사후학습을 하면서 회사가 건설·광산 장비 자율화까지 다루는 드문 조합이라 가치가 크지만, 2월 게시 상시 공고이니 지원 전 2027년 채용 여부를 확인하라."
 take_en: "Dexterous-manipulation RL and VLA post-training at a company that also automates construction and mining equipment — a rare, valuable combination; but it is an evergreen posting from February, so confirm 2027 hiring before applying."
-notes: "같은 연구 그룹의 'World-Action Foundation Model, Robotics', 'Robotic Hardware, Simulation and Data' 인턴(시급 동일)도 게시 중. 회사 소개에 건설·광산 자율 장비, 휴머노이드·덱스터러스 핸드 배치가 명시됨."
-notes_en: "The same research group also lists 'World-Action Foundation Model, Robotics' and 'Robotic Hardware, Simulation and Data' internships (same hourly rate). The company description names autonomous construction and mining equipment and humanoid / dexterous-hand deployments."
+notes: "2026-12-13 확인: Ashby 공고가 404이고 Applied Intuition 채용 보드(259건)에 인턴 공고가 없음 — 마감 처리. 같은 연구 그룹의 'World-Action Foundation Model, Robotics', 'Robotic Hardware, Simulation and Data' 인턴(시급 동일)도 게시 중. 회사 소개에 건설·광산 자율 장비, 휴머노이드·덱스터러스 핸드 배치가 명시됨."
+notes_en: "Checked 2026-12-13: the Ashby posting returns 404 and Applied Intuition's job board (259 postings) lists no internships — marked closed. The same research group also lists 'World-Action Foundation Model, Robotics' and 'Robotic Hardware, Simulation and Data' internships (same hourly rate). The company description names autonomous construction and mining equipment and humanoid / dexterous-hand deployments."
 sources:
   - "https://jobs.ashbyhq.com/applied/bb953f29-0059-4a40-aa9e-3a8c88733902"
   - "https://api.ashbyhq.com/posting-api/job-board/applied?includeCompensation=true"
-last_verified: 2026-11-26
+last_verified: 2026-12-13

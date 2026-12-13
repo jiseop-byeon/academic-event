@@ -1,0 +1,43 @@
+id: waymo-planner-technology-ml-intern-2027
+company: "Waymo"
+org_type: autonomy
+team: "Software Engineering — Planner Technology"
+title: "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer"
+fields: [transportation, navigation, ml]
+degree: [phd, ms]
+season: "Summer 2027"
+locations:
+  - {city: "Mountain View", region: "CA", country: US, lat: 37.39, lon: -122.08}
+work_mode: hybrid
+pay:
+  min: 70
+  max: 85
+  currency: USD
+  unit: hour
+  source: posting
+  note: "석사 시급 $70, 박사 시급 $85(공고 기재)"
+  note_en: "Master's $70/hour, PhD $85/hour (stated in the posting)"
+required:
+  - "Pursuing an MS or PhD in CS, ML, Robotics or related"
+  - "Deep learning and reinforcement learning"
+  - "Python and PyTorch, JAX or TensorFlow"
+preferred:
+  - "Autonomous-driving experience in motion planning, perception or control"
+  - "Integrating ML models into complex systems; Python and C++"
+skills: [python, pytorch, jax, reinforcement-learning, motion-planning, cpp]
+responsibilities:
+  - "Design and implement deep RL models for autonomous-vehicle planning with researchers and engineers"
+  - "Analyze model performance, triage failure cases and tune the model"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 석·박사 재학생 대상(졸업 시기 제한 없음), 마운틴뷰 하이브리드. 상위 3개 직무까지만 지원 권장."
+eligibility_note_en: "No citizenship requirement in the posting. For MS and PhD students (no graduation-date window); hybrid in Mountain View. Applicants are advised to apply to at most three roles."
+status: rolling
+posted: 2026-12-07
+apply_url: "https://careers.withwaymo.com/jobs?gh_jid=8458009"
+fit: 1
+take: "자율주행 플래너용 심층 RL 과제로 졸업 시기 제한이 없어 지원은 가능하지만 주행 계획이 중심이라 조작과 멀어 참고용으로 두라."
+take_en: "Deep RL for the driving planner with no graduation-date window, so it is open to you, but it centers on driving planning far from manipulation; keep it for reference."
+sources:
+  - "https://careers.withwaymo.com/jobs?gh_jid=8458009"
+  - "https://boards-api.greenhouse.io/v1/boards/waymo/jobs/8458009"
+last_verified: 2026-12-13

@@ -13,12 +13,12 @@ locations:
   - {city: "Seattle", region: "WA", country: US, lat: 47.61, lon: -122.33}
 work_mode: onsite
 pay:
-  min: 156060
+  min: 172584
   currency: USD
   unit: year
   source: posting
-  note: "샌프란시스코 기준 연 환산 기본급(공고 기재 단일 금액)"
-  note_en: "annualized base pay for San Francisco (single figure in the posting)"
+  note: "샌프란시스코 기준 연 환산 기본급(공고 기재 단일 금액; 2026-12-13 확인 시 $156,060에서 $172,584로 변경)"
+  note_en: "annualized base pay for San Francisco (single figure in the posting; changed from $156,060 to $172,584 as of 2026-12-13)"
 required:
   - "Enrolled in a PhD"
   - "Programming in Java, Python and C++ or JAX"
@@ -48,4 +48,4 @@ notes_en: "The body still carries last year's wording ('12 weeks between May and
 sources:
   - "https://www.amazon.jobs/en/jobs/10564600/2027-applied-science-internship-united-states-phd-student-science-recruiting-frontier-ai-robotics-frontier-ai-robotics"
   - "https://www.amazon.jobs/en/search.json?base_query=applied%20science%20internship&result_limit=100&sort=recent"
-last_verified: 2026-11-26
+last_verified: 2026-12-13

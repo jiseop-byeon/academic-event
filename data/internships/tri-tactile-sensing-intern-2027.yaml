@@ -1,0 +1,48 @@
+id: tri-tactile-sensing-intern-2027
+company: "Toyota Research Institute"
+org_type: lab
+team: "Robotics (Cambridge) — Tactile Sensing"
+title: "Robotics Intern, Tactile Sensing"
+fields: [manipulation, haptics, robotics, physical-ai]
+degree: [phd, ms]
+season: "Summer 2027"
+duration: "12 weeks"
+duration_weeks: [12, 12]
+locations:
+  - {city: "Cambridge", region: "MA", country: US, lat: 42.37, lon: -71.11}
+work_mode: hybrid
+pay:
+  min: 40
+  max: 63
+  currency: USD
+  unit: hour
+  source: posting
+  note: "매사추세츠 근무 기준 시급 $40–63(공고 기재)"
+  note_en: "$40–63 per hour for Massachusetts-based roles (stated in the posting)"
+required:
+  - "Pursuing a PhD or MS in Robotics, ME, EE, CS or related; portfolio or project list"
+  - "Mechanical CAD (Onshape or SolidWorks) and rapid prototyping (3D printing, laser cutting, hand tools)"
+  - "Strong Python; ML experience with large datasets and models; designing and summarizing system tests"
+  - "Hardware experience, ideally deploying learned policies on real robots (strongly preferred)"
+preferred:
+  - "Learned control for manipulation such as behavior cloning or RL"
+  - "Electronic assembly (crimping, soldering) and debugging; designing for small-scale contract manufacturing"
+  - "C++ or MATLAB; design documents and systems drawings"
+skills: [python, cpp, tactile-sensing, imitation-learning, reinforcement-learning, vla, hardware, simulation]
+responsibilities:
+  - "Prototype tactile sensing hardware and write code for tactile-inclusive multimodal models and policies"
+  - "Run experiments on simulated and real robots inside and outside the lab, using large datasets and TRI's own robot data"
+  - "Focus areas include haptic perception, data-efficient policies from vision, force and dense touch, mobile manipulation, UMI-style data collection and VLA plus model-based integration"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 박사·석사 재학생 대상, 유급 12주 하이브리드(케임브리지 MA). 포트폴리오 또는 프로젝트 목록 첨부 요청."
+eligibility_note_en: "No citizenship requirement in the posting. For PhD and MS students; paid 12-week hybrid role in Cambridge, MA. A portfolio or project list is requested."
+status: open
+posted: 2026-12-03
+apply_url: "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149"
+fit: 3
+take: "촉각 센서 하드웨어부터 힘·촉각·영상 결합 조작 정책까지 다루는 팀이라 contact-rich 건설 조작 연구와 정확히 맞으니 우선 지원하라."
+take_en: "Covers tactile hardware through manipulation policies that fuse force, touch and vision — an exact match for contact-rich construction manipulation research; apply first."
+sources:
+  - "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149"
+  - "https://api.lever.co/v0/postings/tri/11f5b186-4016-43b8-b180-12ec70f95149?mode=json"
+last_verified: 2026-12-13

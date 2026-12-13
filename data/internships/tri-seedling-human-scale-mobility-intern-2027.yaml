@@ -1,0 +1,46 @@
+id: tri-seedling-human-scale-mobility-intern-2027
+company: "Toyota Research Institute"
+org_type: lab
+team: "Seedling Foundry — Human-Scale Mobility"
+title: "Seedling Foundry Intern, Human-Scale Mobility"
+fields: [robotics, ml, physical-ai]
+degree: [phd]
+season: "Summer 2027"
+duration: "12 weeks"
+duration_weeks: [12, 12]
+locations:
+  - {city: "Los Altos", region: "CA", country: US, lat: 37.39, lon: -122.11}
+work_mode: hybrid
+pay:
+  min: 45
+  max: 70
+  currency: USD
+  unit: hour
+  source: posting
+  note: "캘리포니아 근무 기준 시급 $45–70(공고 기재)"
+  note_en: "$45–70 per hour for California-based roles (stated in the posting)"
+required:
+  - "Enrolled in a PhD in CS, Robotics, ME or related"
+  - "Research experience in RL or learning-based robotics; training RL policies in physics simulation (MuJoCo, Isaac Gym/Lab, PyBullet)"
+  - "Strong Python and PyTorch or JAX"
+preferred:
+  - "Dynamics and control of underactuated or balance-critical systems (bicycles, legged robots, humanoids); reduced-order modeling"
+  - "Sim-to-real or real-robot deployment (system identification, real-time embedded control)"
+  - "Human motion data: motion capture, inverse RL, imitation from demonstrations; papers at CoRL, RSS, ICRA, IROS, NeurIPS or similar"
+skills: [python, pytorch, jax, reinforcement-learning, imitation-learning, mujoco, isaac-sim, control]
+responsibilities:
+  - "Use RL, imitation learning and optimal control to study how humans (or humanoids) ride small vehicles — in simulation, sim-to-real on a reduced-order riding robot, or inverse RL from motion capture"
+  - "Scope and run a project on TRI's small-vehicle testbeds, motion capture and compute, aiming at a paper or technical report"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 박사과정 재학생 대상, 유급 12주 로스알토스 하이브리드."
+eligibility_note_en: "No citizenship requirement in the posting. For PhD students; paid 12 weeks, hybrid in Los Altos."
+status: open
+posted: 2026-12-01
+apply_url: "https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704"
+fit: 1
+take: "소형 이동체 탑승 제어를 RL·sim-to-real로 푸는 탐색형 과제라 로봇 학습 경험은 되지만 건설 조작과 연결이 약해 참고용으로 두라."
+take_en: "Exploratory RL and sim-to-real work on riding control of small vehicles — robot-learning experience, but weakly tied to construction manipulation; keep it for reference."
+sources:
+  - "https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704"
+  - "https://api.lever.co/v0/postings/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704?mode=json"
+last_verified: 2026-12-13

@@ -5,8 +5,8 @@ scope: us
 kind: doctoral-consortium
 audience: [phd]
 fields: [vision]
-summary: "CVPR 기간 중 열리는 박사과정 멘토링 행사로, 졸업을 앞두었거나 막 졸업한 컴퓨터 비전 박사에게 연구 관심사가 맞는 중견 연구자를 멘토로 한 명씩 배정해 연구와 진로를 상담하게 한다. 참가자는 현장 행사에서 학위 연구 또는 최근 논문 한 편을 포스터로 발표한다. CVPR 2027은 2027년 6월 20–25일 시애틀에서 열린다."
-summary_en: "A mentoring event held during CVPR in which each computer-vision PhD student who is about to finish (or has just finished) is paired with a senior researcher, matched by preference or research interests, to discuss ongoing research and career plans. Participants present a poster on their thesis or one recent paper at the in-person event. CVPR 2027 takes place June 20–25, 2027, in Seattle."
+summary: "CVPR 기간 중 열리는 박사과정 멘토링 행사로, 졸업을 앞두었거나 막 졸업한 컴퓨터 비전 박사에게 연구 관심사가 맞는 중견 연구자를 멘토로 한 명씩 배정해 연구와 진로를 상담하게 한다. 참가자는 현장 행사에서 학위 연구 또는 최근 논문 한 편을 포스터로 발표한다. CVPR 2027은 2027년 6월 20–24일 시애틀에서 열린다."
+summary_en: "A mentoring event held during CVPR in which each computer-vision PhD student who is about to finish (or has just finished) is paired with a senior researcher, matched by preference or research interests, to discuss ongoing research and career plans. Participants present a poster on their thesis or one recent paper at the in-person event. CVPR 2027 takes place June 20–24, 2027, in Seattle."
 activities:
   - "배정된 멘토와의 1:1 연구·진로 상담 (현장 행사)"
   - "학위 연구 또는 최근 논문 1편 포스터 발표"
@@ -36,7 +36,7 @@ cycle:
   typical_en: "Applications on OpenReview between late March and mid-April each year (2025: Mar 23; 2026: Apr 13), notification about two weeks later, event during CVPR in June"
   deadlines:
     - {kind: application, date: 2027-03-31, estimated: true, label: "CVPR 2027 DC 지원 마감 (예상, 보통 3월 말–4월 중순)", label_en: "CVPR 2027 DC application deadline (expected; usually late March to mid-April)"}
-    - {kind: event, date: 2027-06-20, label: "CVPR 2027 개막 (시애틀, 6/20–25) — DC는 학회 기간 중 개최", label_en: "CVPR 2027 opens (Seattle, Jun 20–25) — the DC is held during the conference"}
+    - {kind: event, date: 2027-06-20, label: "CVPR 2027 개막 (시애틀, 6/20–24) — DC는 학회 기간 중 개최", label_en: "CVPR 2027 opens (Seattle, Jun 20–24) — the DC is held during the conference"}
 status: upcoming
 apply_url: "https://cvpr.thecvf.com/Conferences/2027"
 fit: 1
@@ -49,4 +49,4 @@ sources:
   - "https://cvpr.thecvf.com/Conferences/2026/CallForDoctoralConsortium"
   - "https://cvpr.thecvf.com/Conferences/2025/CallForDoctoralConsortium"
   - "https://cvpr.thecvf.com/Conferences/2027"
-last_verified: 2026-10-02
+last_verified: 2026-12-13

@@ -1,0 +1,42 @@
+id: thornton-tomasetti-ai-computer-vision-intern-2027
+company: "Thornton Tomasetti"
+org_type: construction
+team: "Forensics practice — AI/ML team"
+title: "AI & Computer Vision Intern"
+fields: [construction, vision]
+degree: [phd, ms, bs]
+season: "Summer 2027"
+locations:
+  - {city: "New York", region: "NY", country: US, lat: 40.71, lon: -74.01}
+work_mode: unknown
+pay:
+  min: 30
+  max: 35
+  currency: USD
+  unit: hour
+  source: posting
+  note: "뉴욕 근무 기준 시급 $30–35(공고 기재)"
+  note_en: "$30–35 per hour for New York (stated in the posting)"
+required:
+  - "Basic understanding of CNN, U-Net, Faster R-CNN or YOLO for classification, detection and segmentation"
+  - "Python and/or MATLAB for data manipulation and visualization"
+  - "CloudCompare or similar point-cloud software; image or point-cloud annotation tools (Supervisely, CVAT, Labelbox)"
+preferred:
+  - "Interest in applying AI and computer vision to structural and forensic engineering"
+skills: [python, computer-vision, point-cloud]
+responsibilities:
+  - "Label and curate 2D datasets (photos, drone imagery, plan drawings) and 3D point clouds of structures for damage and component detection and segmentation"
+  - "Refine labeling guidelines and class schemas, QA existing labels, and prepare example datasets and figures with forensic engineers"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 학위 수준은 명시되지 않아 degree는 전 과정으로 표기. 근무 형태도 공고에 없음."
+eligibility_note_en: "No citizenship requirement in the posting. No degree level is stated, so degree lists all levels. The work arrangement is not stated either."
+status: open
+posted: 2026-11-30
+apply_url: "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675"
+fit: 2
+take: "구조물 손상 영상·점군 데이터를 다루는 드문 건설 분야 비전 인턴이지만 라벨링·데이터 정리 비중이 커 연구 경험보다는 업계 연결용으로만 지원을 고려하라."
+take_en: "A rare construction-domain vision internship on structural damage images and point clouds, but mostly labeling and data curation; consider it only as an industry foothold rather than research experience."
+sources:
+  - "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675"
+  - "https://tt.wd503.myworkdayjobs.com/wday/cxs/tt/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675"
+last_verified: 2026-12-13

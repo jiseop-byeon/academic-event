@@ -1,0 +1,47 @@
+id: sunday-robotics-systems-engineering-intern-spring-2027
+company: "Sunday Robotics"
+org_type: robotics
+team: "Systems"
+title: "Robotics Systems Engineering Intern - Spring 2027"
+fields: [robotics, manipulation, vision]
+degree: [phd, ms, bs]
+season: "Spring 2027"
+duration: "3–6 months, full-time"
+duration_weeks: [13, 26]
+locations:
+  - {city: "Redwood City", region: "CA", country: US, lat: 37.49, lon: -122.24}
+work_mode: onsite
+pay:
+  min: 35
+  max: 35
+  currency: USD
+  unit: hour
+  source: posting
+  note: "시급 $35(공고 기재)"
+  note_en: "$35 per hour (stated in the posting)"
+required:
+  - "Enrolled in a bachelor's, master's or PhD program in Robotics, ME, EE, CS or related"
+  - "Hands-on robotic or electromechanical builds (soldering, 3D printing, hand tools); Python or C++"
+  - "Spatial math: 3D rotations and coordinate-frame transforms; oscilloscope and multimeter"
+preferred:
+  - "Camera calibration or computer vision; motion-capture systems"
+  - "CAN, Ethernet or USB; CAD (Onshape or SolidWorks) for fixtures; test automation or statistical analysis"
+skills: [python, cpp, hardware, computer-vision, state-estimation]
+responsibilities:
+  - "Calibrate sensors and actuators and improve calibration tooling for home mobile manipulators and data-collection devices"
+  - "Bring up and test cameras, depth sensors and actuators; build test fixtures, plans and validation tools"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 학사–박사 재학생 지원 가능. 2027년 봄 시작, 3–6개월 풀타임 레드우드시티 출근이라 학기 중 휴학이 필요할 수 있음."
+eligibility_note_en: "No citizenship requirement in the posting. Open to BS through PhD students. Starts spring 2027, full-time for 3–6 months onsite in Redwood City, so it may require time off from the semester."
+status: open
+posted: 2026-12-04
+apply_url: "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50"
+fit: 1
+take: "가정용 모바일 매니퓰레이터의 센서 캘리브레이션·하드웨어 검증 실무라 연구 성격이 약하고 봄 학기에 걸리니 참고용으로 두라."
+take_en: "Hands-on sensor calibration and hardware validation for home mobile manipulators — light on research and it overlaps the spring semester; keep it for reference."
+notes: "'Robotics Systems Engineer Intern' 제목의 /application 변형 URL이 함께 수집됨(동일 공고). Ashby 고용 형태는 FullTime으로 표기."
+notes_en: "An /application URL variant titled 'Robotics Systems Engineer Intern' was also collected (same posting). Ashby lists the employment type as FullTime."
+sources:
+  - "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50"
+  - "https://api.ashbyhq.com/posting-api/job-board/sunday?includeCompensation=true"
+last_verified: 2026-12-13

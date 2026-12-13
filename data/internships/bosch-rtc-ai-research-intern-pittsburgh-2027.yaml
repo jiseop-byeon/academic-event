@@ -1,0 +1,38 @@
+id: bosch-rtc-ai-research-intern-pittsburgh-2027
+company: "Bosch"
+org_type: bigtech
+team: "Bosch Research and Technology Center North America — Pittsburgh (multi-modal sensing AI)"
+title: "AI Research Intern"
+fields: [vision, physical-ai, ml]
+degree: [phd, ms]
+season: "Summer 2027"
+locations:
+  - {city: "Pittsburgh", region: "PA", country: US, lat: 40.44, lon: -80.0}
+work_mode: unknown
+required:
+  - "Pursuing an MS or PhD in CS/CE, data science, EE or mathematics"
+  - "Broad knowledge of ML algorithms and principles"
+  - "Python and PyTorch"
+preferred:
+  - "Machine-learning or deep-learning project experience"
+  - "Publication record in ML, computer vision or NLP"
+skills: [python, pytorch, foundation-models, world-models, computer-vision, llm]
+responsibilities:
+  - "Develop deep-learning methods for scalable, verifiable data curation and auto-labeling on public benchmarks and Bosch driving and robotics data"
+  - "Topics include VLMs, world action models, multimodal foundation models, AI agents and embodied AI"
+  - "Publish at leading AI conferences"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 석·박사과정 대상. 약물검사·신원조회 필요."
+eligibility_note_en: "No citizenship requirement in the posting. For MS and PhD students. Drug screen and background check required."
+status: open
+posted: 2026-12-02
+apply_url: "https://jobs.smartrecruiters.com/BoschGroup/744000164843655-ai-research-intern"
+fit: 1
+take: "자율주행·로봇 데이터의 자동 라벨링과 데이터 큐레이션이 중심인 연구 인턴이라 접촉 조작과는 거리가 있으니 인식·월드모델 쪽 경험을 원할 때 참고하라."
+take_en: "A research internship centered on auto-labeling and data curation for driving and robotics data — far from contact-rich manipulation; consider it for perception or world-model experience."
+notes: "SmartRecruiters 공고 ID 744000164843655. 같은 피츠버그 센터의 'AI for Embedded System Intern'은 LLM 기반 소프트웨어 검증이라 제외."
+notes_en: "SmartRecruiters posting ID 744000164843655. The same Pittsburgh center's 'AI for Embedded System Intern' covers LLM-based software verification and is excluded."
+sources:
+  - "https://jobs.smartrecruiters.com/BoschGroup/744000164843655-ai-research-intern"
+  - "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings/744000164843655"
+last_verified: 2026-12-13

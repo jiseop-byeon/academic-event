@@ -616,6 +616,22 @@ companies:
     relevant_now: false
     note: "자율 굴착기(취리히·Austin). 인턴 없음, Austin에 Field Robotics Engineer 공고."
     note_en: "Autonomous excavators (Zurich, Austin). No internships; a Field Robotics Engineer opening in Austin."
+  - name: "Cosmic Robotics"
+    org_type: construction-robotics
+    careers: "https://jobs.ashbyhq.com/cosmic-robotics"
+    ats: ashby
+    token: "cosmic-robotics"
+    relevant_now: false
+    note: "태양광 건설 현장 로봇. 2026-12-13 ashby 엔드포인트 확인: 8건(보정·위치추정·매핑 SW, 로보틱스 코어 SW, FDE 등) 중 인턴 없음."
+    note_en: "Solar-construction site robots. Ashby endpoint checked 2026-12-13: 8 postings (calibration/localization/mapping SW, core robotics SW, FDE and others), no internships."
+  - name: "Charge Robotics"
+    org_type: construction-robotics
+    careers: "https://jobs.ashbyhq.com/charge-robotics"
+    ats: ashby
+    token: "charge-robotics"
+    relevant_now: false
+    note: "태양광 발전소 시공 자동화(San Leandro 본사). 2026-12-13 ashby 엔드포인트 확인: 14건(로보틱스 SW, 기계·전기, 현장 시공 등) 중 인턴 없음."
+    note_en: "Automated solar-plant construction (San Leandro HQ). Ashby endpoint checked 2026-12-13: 14 postings (robotics SW, mechanical/electrical, field construction and others), no internships."
   - name: "Doxel"
     org_type: construction-tech
     careers: "https://jobs.lever.co/doxel"
@@ -657,12 +673,11 @@ companies:
     note_en: "Internships are only general roles: SWE, PM, HW/SW testing, 12-month geospatial and similar."
   - name: "Autodesk"
     org_type: construction-tech
-    careers: "https://autodesk.wd1.myworkdayjobs.com/Ext"
-    ats: workday
-    workday: {host: "autodesk.wd1.myworkdayjobs.com", tenant: "autodesk", site: "Ext"}
+    careers: "https://jobs.autodesk.com/"
+    ats: custom
     relevant_now: false
-    note: "Autodesk Research 2027 Research Internship Program(16주, 2027-05-24~09-10)의 공고는 아직 HCI & Visualization 'PhD Researcher'(2026-10-01)뿐이라 적합도 1로 파일 삭제(2026-10-02). 'PhD Researcher' 검색으로 로보틱스·제조 공고 추가 여부 감시."
-    note_en: "The only posting so far in the Autodesk Research 2027 Research Internship Program (16 weeks, 2027-05-24 to 09-10) is the HCI & Visualization 'PhD Researcher' (2026-10-01); its file was deleted as fit 1 on 2026-10-02. Search 'PhD Researcher' to catch robotics or manufacturing postings."
+    note: "2026-12 채용이 Workday에서 Eightfold(jobs.autodesk.com)로 옮겨 Workday 보드가 비어 수동 확인으로 전환. Autodesk Research 2027 Research Internship Program(16주, 2027-05-24~09-10)의 공고는 아직 HCI & Visualization 'PhD Researcher'(2026-10-01)뿐이라 적합도 1로 파일 삭제(2026-10-02). 'PhD Researcher' 검색으로 로보틱스·제조 공고 추가 여부 감시."
+    note_en: "In Dec 2026 hiring moved from Workday to Eightfold (jobs.autodesk.com) and the Workday board is empty, so this is now checked by hand. The only posting so far in the Autodesk Research 2027 Research Internship Program (16 weeks, 2027-05-24 to 09-10) is the HCI & Visualization 'PhD Researcher' (2026-10-01); its file was deleted as fit 1 on 2026-10-02. Search 'PhD Researcher' to catch robotics or manufacturing postings."
   - name: "HP (SitePrint)"
     org_type: construction-tech
     careers: "https://jobs.hp.com/"

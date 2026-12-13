@@ -11,14 +11,14 @@ amount:
   currency: USD
   unit: one-time
   covers: ["registration", "travel"]
-duration: "워싱턴 DC 5일 프로그램 (2026년 5/31–6/4)"
-duration_en: "Five-day program in Washington, DC (2026: May 31–June 4)"
+duration: "워싱턴 DC 5일 프로그램 (2027년 6/6–10)"
+duration_en: "Five-day program in Washington, DC (2027: June 6–10)"
 eligibility:
   nationality: ["any"]
   where_enrolled: "교통 관련 분야 석·박사과정 재학 — 미국 대학의 추천 필수"
   where_enrolled_en: "Master's or doctoral students in a transportation-related field — nomination by a US university required"
-  stage: "석·박사과정 (2026년 회차 기준 2026학년도 이후에도 재학 예정이어야 함)"
-  stage_en: "Master's and PhD students (2026 cycle: must still be enrolled in the 2026 academic year or later)"
+  stage: "석·박사과정 (2027년 회차 기준 2026학년도 이후 재학 중이어야 함)"
+  stage_en: "Master's and PhD students (2027 cycle: must be enrolled in the 2026 academic year or later)"
   korean_ok: true
   international_in_us_ok: true
   us_citizen_only: false
@@ -28,11 +28,12 @@ requirements: ["관심 진술서 (750–1,000단어, 1.5줄 간격, 12pt)", "이
 requirements_en: ["Statement of interest (750–1,000 words, 1.5 spacing, 12-pt font)", "Résumé or CV (2-page limit)", "Nomination letter from the faculty advisor"]
 nomination: true
 cycle:
-  typical: "2026년 회차: 1월 23일(금) 지원 마감, 5/31–6/4 워싱턴 DC 개최 — 2026-11-26 현재 공식 페이지는 아직 2026년 회차 기준이며 2027년 일정은 미공지. 2024년 회차 마감이 3월 6일, 2026년이 1월 23일이어서 2027년 마감은 그 사이인 2월 중순으로 추정"
-  typical_en: "2026 cycle: applications due Friday, January 23; program held May 31–June 4 in Washington, DC — as of 2026-11-26 the official page still shows the 2026 cycle and the 2027 dates are not posted. The 2024 deadline was March 6 and the 2026 deadline January 23, so the 2027 deadline is estimated in mid-February, between the two"
+  typical: "1–3월 초 지원 마감, 초여름 워싱턴 DC 개최 (2024: 3/6, 2026: 1/23 마감). 2027년 회차(2026-12-13 공식 페이지 확인): 2027년 2월 15일(월) 마감, 6/6–10 워싱턴 DC 개최"
+  typical_en: "Applications close between January and early March and the program runs in early summer in Washington, DC (2024: Mar 6; 2026: Jan 23). 2027 cycle (confirmed on the official page 2026-12-13): applications due Monday, February 15, 2027; program June 6–10 in Washington, DC"
   deadlines:
     - {kind: application, date: 2026-01-23, label: "2026년 마감(참고)", label_en: "2026 deadline (reference)"}
-    - {kind: application, date: 2027-02-12, label: "2027년 회차 지원 마감(추정)", label_en: "2027 cycle application deadline (estimated)", estimated: true}
+    - {kind: application, date: 2027-02-15, label: "2027년 회차 지원 마감", label_en: "2027 cycle application deadline"}
+    - {kind: other, date: 2027-06-06, label: "프로그램 시작 (6/6–10, 워싱턴 DC)", label_en: "Program begins (June 6–10, Washington, DC)"}
 status: upcoming
 apply_url: "https://enotrans.org/course/ldc/"
 fit: 1
@@ -44,4 +45,4 @@ sources:
   - "https://enotrans.org/course/ldc/"
   - "https://enotrans.org/"
   - "https://enotrans.org/wp-content/uploads/2024/02/LDC-Application-Questions-2024.pdf"
-last_verified: 2026-11-26
+last_verified: 2026-12-13

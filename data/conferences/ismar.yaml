@@ -37,8 +37,8 @@ editions:
     deadlines:
       - {kind: abstract, date: 2027-03-08, tz: "AoE", estimated: true}
       - {kind: paper, date: 2027-03-15, tz: "AoE", estimated: true}
-    notes: "공식 2027 페이지에 고베 10/11–15 개최가 공지됐지만 행사장과 논문·워크숍·포스터 마감은 아직 'To be announced'다(2026-11-26 확인). 마감은 직전 두 회차(2025년 4/11, 2026년 3/16, 초록은 1주 전)를 보고 2026년 패턴으로 추정했으며 4월 초까지 늦춰질 수 있다."
-    notes_en: "The official 2027 page announces Kobe, October 11–15, but the venue and the paper, workshop and poster deadlines are still 'To be announced' (checked 2026-11-26). The deadlines follow the 2026 pattern (the last two cycles closed April 11, 2025 and March 16, 2026, with abstracts a week earlier) and could slip to early April."
+    notes: "공식 2027 페이지에 고베 10/11–15 개최가 공지됐지만 행사장과 논문·워크숍·포스터 마감은 아직 'To be announced'다(2026-11-26, 2026-12-13 확인). 마감은 직전 두 회차(2025년 4/11, 2026년 3/16, 초록은 1주 전)를 보고 2026년 패턴으로 추정했으며 4월 초까지 늦춰질 수 있다."
+    notes_en: "The official 2027 page announces Kobe, October 11–15, but the venue and the paper, workshop and poster deadlines are still 'To be announced' (checked 2026-11-26 and 2026-12-13). The deadlines follow the 2026 pattern (the last two cycles closed April 11, 2025 and March 16, 2026, with abstracts a week earlier) and could slip to early April."
 links:
   home: "https://www.ieeeismar.net/2027/"
   previous_cfp: "https://www.ieeeismar.net/2026/call-for-papers/"
@@ -52,4 +52,4 @@ sources:
   - "https://www.ieeeismar.net/2025/contribute/papers"
   - "https://portal.core.edu.au/conf-ranks/?search=ISMAR&by=all&source=all"
   - "https://scholar.google.com/citations?hl=en&view_op=search_venues&vq=Mixed+and+Augmented+Reality"
-last_verified: 2026-11-26
+last_verified: 2026-12-13

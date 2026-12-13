@@ -1,0 +1,36 @@
+id: persona-ai-rl-engineer-intern-2027
+company: "Persona AI"
+org_type: robotics
+team: "Robot Software — Reinforcement Learning"
+title: "Intern, Reinforcement Learning Engineer"
+fields: [robotics, manipulation, physical-ai, construction]
+degree: [ms, bs]
+season: "Spring 2027 (Jan–May), Summer 2027 (May–Aug) or Fall 2027 (Aug–Dec)"
+locations:
+  - {city: "Pensacola", region: "FL", country: US, lat: 30.42, lon: -87.22}
+work_mode: onsite
+required:
+  - "Current undergraduate or Master's student"
+  - "Python, C/C++, Java or Rust"
+  - "Basic machine-learning concepts"
+preferred:
+  - "PyTorch; physics simulators such as Isaac Lab/Sim or MuJoCo"
+  - "Deploying controls to robot hardware; training RL policies"
+  - "Motion diffusion models or VLAs, character animation, vision or localization"
+skills: [python, cpp, pytorch, reinforcement-learning, imitation-learning, isaac-sim, mujoco, simulation]
+responsibilities:
+  - "Build simulation training environments and new behaviors for industrial humanoids (perception, locomotion, manipulation, retargeting, sim-to-real)"
+  - "Deploy to hardware, log and analyze data; characterize sensors, actuators and robot parameters"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 학부·석사 대상이라 박사과정은 해당되지 않을 수 있음. 펜서콜라(FL) 출근, 급여는 공고에 없음."
+eligibility_note_en: "No citizenship requirement in the posting. Aimed at undergraduate and Master's students, so PhD students may not qualify. Onsite in Pensacola, FL; pay not stated."
+status: rolling
+posted: 2026-12-09
+apply_url: "https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb"
+fit: 2
+take: "조선소·제철소 용접·연삭 휴머노이드의 RL·sim-to-real 과제라 현장형 조작과 맞닿지만 학부·석사 대상이니 자격이 맞을 때 보조 지원처로 두라."
+take_en: "RL and sim-to-real for welding and grinding humanoids in shipyards and steel mills — close to field manipulation, but aimed at BS/MS students; a backup if you qualify."
+sources:
+  - "https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb"
+  - "https://api.ashbyhq.com/posting-api/job-board/persona.ai?includeCompensation=true"
+last_verified: 2026-12-13

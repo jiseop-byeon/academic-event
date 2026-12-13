@@ -5,8 +5,8 @@ scope: us
 kind: competition
 audience: [phd, ms, bs]
 fields: [physical-ai, manipulation, vision, robotics]
-summary: "CVPR에서 매년 열리는 Embodied AI 워크숍(2026년 7회, 덴버)의 벤치마크 챌린지와 2쪽 초록 포스터 세션으로, 비전·언어·그래픽스·로보틱스 연구자가 체화 지능 에이전트를 다룬다. 2026년 주제는 '체화 AI를 위한 월드 모델'이었고, 언어 지시 조작(ARNOLD), 시각-촉각 융합 양팔 조작(ManiSkill-ViTac), 데스크톱·모바일 조작(ManipArena) 등의 챌린지가 열려 각 1위에게 상금이 주어졌다. 2027년(8회 예상)은 CVPR 2027(시애틀, 6/20–25)에 맞춰 열릴 전망이다."
-summary_en: "The benchmark challenges and 2-page-abstract poster session of the Embodied AI Workshop held at CVPR every year (7th edition in Denver, 2026), where vision, language, graphics and robotics researchers meet on embodied agents. The 2026 theme was world models for embodied AI, with challenges including language-grounded manipulation (ARNOLD), vision–tactile bimanual manipulation (ManiSkill-ViTac) and desktop and mobile manipulation (ManipArena), each first-prize winner receiving a cash prize. The 2027 edition (expected to be the 8th) should follow CVPR 2027 (Seattle, June 20–25)."
+summary: "CVPR에서 매년 열리는 Embodied AI 워크숍(2026년 7회, 덴버)의 벤치마크 챌린지와 2쪽 초록 포스터 세션으로, 비전·언어·그래픽스·로보틱스 연구자가 체화 지능 에이전트를 다룬다. 2026년 주제는 '체화 AI를 위한 월드 모델'이었고, 언어 지시 조작(ARNOLD), 시각-촉각 융합 양팔 조작(ManiSkill-ViTac), 데스크톱·모바일 조작(ManipArena) 등의 챌린지가 열려 각 1위에게 상금이 주어졌다. 2027년(8회 예상)은 CVPR 2027(시애틀, 6/20–24)에 맞춰 열릴 전망이다."
+summary_en: "The benchmark challenges and 2-page-abstract poster session of the Embodied AI Workshop held at CVPR every year (7th edition in Denver, 2026), where vision, language, graphics and robotics researchers meet on embodied agents. The 2026 theme was world models for embodied AI, with challenges including language-grounded manipulation (ARNOLD), vision–tactile bimanual manipulation (ManiSkill-ViTac) and desktop and mobile manipulation (ManipArena), each first-prize winner receiving a cash prize. The 2027 edition (expected to be the 8th) should follow CVPR 2027 (Seattle, June 20–24)."
 activities:
   - "챌린지별 웹사이트에서 데이터·시뮬레이터(Isaac Sim 등) 또는 실물 로봇 평가로 참가, 5–6월 결과 제출"
   - "2쪽 확장 초록(CVPR 양식, 비아카이브)을 내 포스터·스포트라이트 발표"
@@ -32,11 +32,11 @@ eligibility:
   notes: "챌린지·초록 모두 소속·국적 제한 언급 없음 — 챌린지별 세부 규정은 각 사이트 확인. 초록 채택 시 CVPR 규정상 저자 1명 이상이 현장 등록해야 하며, 초록은 익명화하지 않아도 됨."
   notes_en: "Neither the challenges nor the abstracts mention affiliation or nationality limits — check each challenge's own rules. Under CVPR rules at least one author of an accepted abstract must register in person; abstracts need not be anonymized."
 cycle:
-  typical: "매년 CVPR(6월) 워크숍 — 챌린지 결과 제출 5–6월, 2쪽 초록 마감 5월 중·하순(2025: 5/23, 2026: 5/15), 워크숍 당일 시상. 워크숍 공지는 2–3월(2025: 3/31, 2026: 2/2)"
-  typical_en: "A CVPR (June) workshop every year — challenge submissions in May–June, 2-page abstracts due in mid-to-late May (2025: May 23; 2026: May 15), awards on workshop day. The workshop is announced in February or March (2025: Mar 31; 2026: Feb 2)"
+  typical: "매년 CVPR(6월) 워크숍 — 챌린지 결과 제출 5–6월, 2쪽 초록 마감 5월 중·하순(2025: 5/23, 2026: 5/15), 워크숍 당일 시상. 워크숍 공지는 2–3월(2025: 3/31, 2026: 2/2). CVPR 2027 채택 워크숍은 2026/12/22 통보, 워크숍 사이트는 2027년 1월 공개 예정"
+  typical_en: "A CVPR (June) workshop every year — challenge submissions in May–June, 2-page abstracts due in mid-to-late May (2025: May 23; 2026: May 15), awards on workshop day. The workshop is announced in February or March (2025: Mar 31; 2026: Feb 2). CVPR 2027 accepted workshops are notified on December 22, 2026, with workshop websites due in January 2027"
   deadlines:
     - {kind: application, date: 2027-05-21, estimated: true, label: "2쪽 초록 제출 마감 (예상, 5월 중·하순) — 챌린지 마감은 대회별", label_en: "2-page abstract deadline (expected, mid-to-late May) — challenge deadlines vary"}
-    - {kind: event, date: 2027-06-20, label: "CVPR 2027 개막 (시애틀, 6/20–25) — 워크숍은 학회 기간 중", label_en: "CVPR 2027 opens (Seattle, Jun 20–25) — the workshop is held during the conference"}
+    - {kind: event, date: 2027-06-20, label: "CVPR 2027 워크숍 기간 (시애틀, 6/20–21; 본 학회 6/20–24)", label_en: "CVPR 2027 workshop days (Seattle, Jun 20–21; main conference Jun 20–24)"}
 status: upcoming
 apply_url: "https://embodied-ai.org/"
 fit: 2
@@ -49,4 +49,5 @@ sources:
   - "https://embodied-ai.org/cvpr2026/"
   - "https://embodied-ai.org/cvpr2025/"
   - "https://cvpr.thecvf.com/Conferences/2027"
-last_verified: 2026-10-02
+  - "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops"
+last_verified: 2026-12-13

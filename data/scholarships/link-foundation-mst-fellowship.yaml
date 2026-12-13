@@ -28,11 +28,11 @@ requirements: ["프로젝트 요약 (100단어)", "프로젝트 설명 에세이
 requirements_en: ["Project summary (100 words)", "Project description essay (500 words: novelty and applicability to human-in-the-loop simulation)", "2-page proposal (objectives, timeline, budget) + 1 page of references", "Résumé (including candidacy date)", "Two recommendation letters (one from the PhD advisor confirming full-time status, candidacy stage and link to the dissertation)"]
 nomination: false
 cycle:
-  typical: "매년 2월 말–3월 1일 마감 (2025: 2/28, 2026: 3/1 오후 11:59 ET), 5월 1일까지 통보, 6월 학교로 지급, 7/1부터 1년"
-  typical_en: "Deadline at the end of February or on March 1 each year (2025: Feb 28; 2026: Mar 1, 11:59 PM ET), notification by May 1, funds sent to the school in June, fellowship year from July 1"
+  typical: "매년 2월 말–3월 1일 마감 (2025: 2/28, 2026: 3/1 오후 11:59 ET), 5월 1일까지 통보, 6월 학교로 지급, 7/1부터 1년 — 2027년 일정(3/1 23:59 마감, 5/1까지 통보)은 2026-12-13 공식 신청 페이지에서 확인"
+  typical_en: "Deadline at the end of February or on March 1 each year (2025: Feb 28; 2026: Mar 1, 11:59 PM ET), notification by May 1, funds sent to the school in June, fellowship year from July 1 — the 2027 timeline (due Mar 1, 11:59 PM; notified by May 1) was confirmed on the official apply page on 2026-12-13"
   deadlines:
-    - {kind: application, date: 2027-03-01, tz: "ET", time: "23:59", estimated: true, label: "2027년 지원 마감(추정)", label_en: "2027 application deadline (estimated)"}
-    - {kind: result, date: 2027-05-01, estimated: true, label: "선정 통보(추정)", label_en: "Notification (estimated)"}
+    - {kind: application, date: 2027-03-01, tz: "ET", time: "23:59", label: "2027년 지원 마감", label_en: "2027 application deadline"}
+    - {kind: result, date: 2027-05-01, label: "선정 통보 (이 날까지)", label_en: "Notification (by this date)"}
     - {kind: application, date: 2026-03-01, tz: "ET", time: "23:59", label: "2026년 마감(참고)", label_en: "2026 deadline (reference)"}
 status: upcoming
 apply_url: "https://linksim.org/apply/"
@@ -48,4 +48,4 @@ sources:
   - "https://linksim.org/awarded-projects/"
   - "http://www.linkfoundation.org/"
   - "http://web.archive.org/web/20250207230045/https://linksim.org/"
-last_verified: 2026-11-26
+last_verified: 2026-12-13

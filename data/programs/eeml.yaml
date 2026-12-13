@@ -5,8 +5,8 @@ scope: international
 kind: summer-school
 audience: [phd, ms, bs]
 fields: [ml]
-summary: "매년 7월 동유럽 도시를 옮겨 가며 열리는 딥러닝·강화학습 여름학교로, 기초부터 최신 주제까지 강의와 Colab 실습, 포스터 세션을 일주일간 진행한다. 지역 ML 커뮤니티를 알리려 동유럽에서 열리지만 전 세계 누구나 지원할 수 있고 합격률은 30% 미만이다. 2026년은 7/27–8/1 몬테네그로 체티녜, 2025년은 사라예보, 2024년은 노비사드에서 열렸다."
-summary_en: "A deep-learning and reinforcement-learning summer school held each July in a different Eastern European city, with a week of lectures from fundamentals to current topics, Colab labs and poster sessions. It is located in Eastern Europe to raise the visibility of local ML communities, but anyone worldwide may apply, and the acceptance rate is below 30%. 2026 was in Cetinje, Montenegro (Jul 27–Aug 1), 2025 in Sarajevo and 2024 in Novi Sad."
+summary: "매년 7월 동유럽 도시를 옮겨 가며 열리는 딥러닝·강화학습 여름학교로, 기초부터 최신 주제까지 강의와 Colab 실습, 포스터 세션을 일주일간 진행한다. 지역 ML 커뮤니티를 알리려 동유럽에서 열리지만 전 세계 누구나 지원할 수 있고 합격률은 30% 미만이다. 2026년은 7/27–8/1 몬테네그로 체티녜, 2025년은 사라예보, 2024년은 노비사드에서 열렸고, 2027년은 7/12–17 루마니아 브라쇼브에서 열린다."
+summary_en: "A deep-learning and reinforcement-learning summer school held each July in a different Eastern European city, with a week of lectures from fundamentals to current topics, Colab labs and poster sessions. It is located in Eastern Europe to raise the visibility of local ML communities, but anyone worldwide may apply, and the acceptance rate is below 30%. 2026 was in Cetinje, Montenegro (Jul 27–Aug 1), 2025 in Sarajevo and 2024 in Novi Sad; 2027 will be in Brașov, Romania (Jul 12–17)."
 activities:
   - "딥러닝·강화학습 강의와 Python(JAX·PyTorch) Colab 실습"
   - "지원 시 낸 연구·재현 프로젝트를 포스터로 발표 (선정자)"
@@ -25,6 +25,7 @@ benefits_en:
   - "Need-based travel grants — registration waived and travel fully or partly covered, with university-dorm lodging if needed"
 commitment: "3월 말까지 확장 초록(연구·재현·논문 리뷰 등 택1)과 지원서 제출, 선정 시 7월 6일간 현장 참가"
 commitment_en: "An extended abstract (research, reproduction, paper review or similar options) and application by the end of March; if selected, six days on site in July"
+location: {city: "Brașov", country: RO, lat: 45.66, lon: 25.61}
 cost: {value: 100, currency: EUR, note: "2026 student registration fee (postdoc/faculty €150, industry €400), covering lectures, labs, most meals and social events; travel and lodging extra unless a travel grant is awarded"}
 eligibility:
   international_ok: true
@@ -36,6 +37,7 @@ cycle:
   typical_en: "Applications close around March 31 each year (2025: Mar 31, extended to Apr 7; 2026: Mar 31 AoE), notification in early-to-mid May, registration from mid-June, school in July"
   deadlines:
     - {kind: application, date: 2027-03-31, estimated: true, label: "EEML 2027 지원 마감 (예상)", label_en: "EEML 2027 application deadline (expected)"}
+    - {kind: event, date: 2027-07-12, label: "EEML 2027 (루마니아 브라쇼브, 7/12–17)", label_en: "EEML 2027 (Brașov, Romania, Jul 12–17)"}
 status: upcoming
 apply_url: "https://www.eeml.eu/"
 fit: 2
@@ -52,4 +54,4 @@ sources:
   - "https://www.eeml.eu/previous-editions/eeml2025/application"
   - "https://www.eeml.eu/previous-editions/eeml2025"
   - "https://www.eeml.eu/previous-editions/eeml2024"
-last_verified: 2026-10-02
+last_verified: 2026-12-13

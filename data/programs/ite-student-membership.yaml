@@ -34,8 +34,11 @@ eligibility:
   notes: "풀타임 학부·대학원생이면 무료 가입 가능하며 국적 제한 언급 없음. 대회별 참가 자격(팀 구성, 챕터 소속 등)은 각 대회 규정을 확인."
   notes_en: "Free for full-time undergraduate and graduate students, with no nationality restriction mentioned. Check each competition's rules for eligibility such as team makeup or chapter affiliation."
 cycle:
-  typical: "연중 가입 — Sandbox Competition은 11월 하순 참가 의향서, 4월 1일 학생 제출, 4월 말 결선 통보, 7월 연차총회 결선 (2026 회차 기준)"
-  typical_en: "Join any time — the Sandbox Competition takes expressions of interest in late November, student entries on April 1, finalist notices at the end of April and finals at the July Annual Meeting (2026 cycle)"
+  typical: "연중 가입 — Sandbox Competition은 11월 하순–12월 초 참가 의향서(구속력 없음, 이후에도 참가 가능), 4월 1일 학생 제출, 7월 연차총회 결선 (2027 회차: 의향서 2026/12/4, 제출 2027/4/1, 결선 7/25–28 캘거리 — 주제는 캘거리대 캠퍼스 무배출 배송 구역)"
+  typical_en: "Join any time — the Sandbox Competition takes non-binding expressions of interest in late November or early December (teams may still join afterward), student entries on April 1 and finals at the July Annual Meeting (2027 cycle: interest by Dec 4, 2026, entries Apr 1, 2027, finals Jul 25–28 in Calgary — the brief is a zero-emission delivery zone on the University of Calgary campus)"
+  deadlines:
+    - {kind: application, date: 2027-04-01, label: "2027 Sandbox Competition 학생 부문 제출 마감", label_en: "2027 Sandbox Competition student entries due"}
+    - {kind: event, date: 2027-07-25, label: "ITE 연차총회·Sandbox 결선 (캐나다 캘거리 BMO Center, 7/25–28)", label_en: "ITE Annual Meeting and Sandbox finals (BMO Centre, Calgary, Canada, Jul 25–28)"}
 status: rolling
 apply_url: "https://www.ite.org/membership/students/"
 fit: 1
@@ -48,4 +51,4 @@ sources:
   - "https://www.ite.org/membership/students/"
   - "https://www.ite.org/membership/annual-sandbox-competition/"
   - "https://www.ite.org/membership/awards1/"
-last_verified: 2026-10-02
+last_verified: 2026-12-13

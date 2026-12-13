@@ -1,0 +1,49 @@
+id: tri-ad-pretraining-interpretability-intern-2027
+company: "Toyota Research Institute"
+org_type: lab
+team: "Automated Driving Advanced Development (AD2), with Woven by Toyota"
+title: "Automated Driving Advanced Development Intern, Pre-training and Interpretability"
+fields: [transportation, ml, navigation]
+degree: [phd, ms]
+season: "Summer 2027"
+duration: "12 weeks"
+duration_weeks: [12, 12]
+locations:
+  - {city: "Los Altos", region: "CA", country: US, lat: 37.39, lon: -122.11}
+work_mode: hybrid
+pay:
+  min: 45
+  max: 70
+  currency: USD
+  unit: hour
+  source: posting
+  note: "캘리포니아 근무 기준 시급 $45–70(공고 기재)"
+  note_en: "$45–70 per hour for California-based roles (stated in the posting)"
+required:
+  - "Pursuing a PhD or MS in CS, Robotics, ML, AI, Engineering or related"
+  - "Python and PyTorch; version control, testing and software-engineering fundamentals"
+  - "Research experience in sim-to-real, domain adaptation, RL, imitation learning, diffusion/flow models or autonomous driving; publications or substantial independent projects"
+  - "Hybrid in-office in Los Altos for the full 12 weeks"
+preferred:
+  - "CARLA or NVIDIA DriveSim, sensor simulation or neural rendering; world models or video generative models"
+  - "Policy post-training with RL, DAgger or preference methods; real sensor data (video, lidar, IMU, radar)"
+  - "Large-scale distributed training; papers at CoRL, ICRA, RSS, NeurIPS, ICML or CVPR"
+skills: [python, pytorch, reinforcement-learning, imitation-learning, simulation, world-models, diffusion-policy]
+responsibilities:
+  - "Research sim-to-sim and sim-to-real domain mapping so driving policies post-trained in low-fidelity simulation transfer to higher fidelity and real driving"
+  - "Run closed-loop evaluations across simulators on Toyota driving data and base models, develop transfer metrics, and write a conference or workshop paper"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 박사·석사 재학생 대상, 유급 12주 로스알토스 하이브리드."
+eligibility_note_en: "No citizenship requirement in the posting. For PhD and MS students; paid 12 weeks, hybrid in Los Altos."
+status: open
+posted: 2026-12-04
+apply_url: "https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374"
+fit: 1
+take: "엔드투엔드 자율주행 정책의 sim-to-real 전이 연구라 시뮬레이션·전이 역량은 쌓이지만 조작과 거리가 있어 참고용으로 두라."
+take_en: "Sim-to-real transfer research for an end-to-end driving policy — builds simulation and transfer skills but sits far from manipulation; keep it for reference."
+notes: "제목은 '사전학습·해석가능성'이지만 본문 과제는 sim-to-sim·sim-to-real 도메인 매핑이고 첫 문단만 해석가능성 도구를 언급함 — 지원 전 실제 과제 확인 필요."
+notes_en: "The title says pre-training and interpretability, but the body's project is sim-to-sim and sim-to-real domain mapping, with only the first paragraph mentioning interpretability tools — confirm the actual project before applying."
+sources:
+  - "https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374"
+  - "https://api.lever.co/v0/postings/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374?mode=json"
+last_verified: 2026-12-13

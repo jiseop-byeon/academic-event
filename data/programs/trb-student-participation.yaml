@@ -37,23 +37,24 @@ eligibility:
   notes: "학생 요금은 총회 시점에 인가된 고등교육기관의 풀타임 학생(박사후연구원 제외)만 가능하며, 학교 이메일로 등록하고 유효한 학생증이 있어야 함. Student Affiliate 요금은 2027/1/1 이후까지 유효한 TRB 회원 자격 필요. 국적 제한 언급 없음."
   notes_en: "Student rates are only for full-time students at an accredited post-secondary institution at the time of the meeting (no postdocs), registering with a school email address and holding a valid student ID. The Student Affiliate rate needs TRB membership current after January 1, 2027. No nationality restriction mentioned."
 cycle:
-  typical: "매년 1월 둘째 주 워싱턴 D.C.에서 총회 — 논문 전년 8/1 마감, 조기 등록 11월 중순(2026: 11/18), 호텔 블록 12월 하순까지; 위원회 Friend 등록은 상시"
-  typical_en: "Annual meeting in Washington, D.C., in the second week of January — papers due August 1 of the previous year, early-bird registration in mid-November (2026: Nov 18), hotel block until late December; committee Friend sign-up any time"
+  typical: "매년 1월 둘째 주 워싱턴 D.C.에서 총회 — 논문 전년 8/1 마감, 조기 등록 11월 중순(2026: 11/18), 호텔 블록 12월 하순까지; 위원회 Friend 등록은 상시. 2026/12/13 기준 TRB 서버 점검으로 등록·MyTRB·온라인 프로그램이 중단 상태(숙소는 전화 예약 가능)"
+  typical_en: "Annual meeting in Washington, D.C., in the second week of January — papers due August 1 of the previous year, early-bird registration in mid-November (2026: Nov 18), hotel block until late December; committee Friend sign-up any time. As of December 13, 2026, TRB had taken its servers offline (registration, MyTRB, online program); housing can be booked by phone"
   deadlines:
-    - {kind: registration, date: 2026-11-18, label: "TRB 2027 조기 등록 마감", label_en: "TRB 2027 early-bird registration deadline"}
+    - {kind: registration, date: 2026-11-18, label: "TRB 2027 원래 조기 등록 마감 — TRB 시스템 장애로 연장, 등록 재개 후 영업일 10일간 조기 요금 유지(새 마감 미발표)", label_en: "TRB 2027 original early-bird deadline — extended because of a TRB systems outage; the early-bird rate stays for 10 business days after registration reopens (new date not yet announced)"}
     - {kind: event, date: 2027-01-10, label: "106회 TRB 연차총회 (워싱턴 D.C., 1/10–14)", label_en: "106th TRB Annual Meeting (Washington, D.C., Jan 10–14)"}
 status: open
 apply_url: "https://www.nationalacademies.org/events/887/registration-2"
 fit: 2
-take: "노변 LiDAR·AR 보행자 안전 같은 교통 연구를 보여 줄 곳이니 11/18 조기 학생 등록으로 2027 총회에 가고, 관심 상임위원회(예: 자동화·안전 분야)에 Friend로 등록해 위원회 회의부터 얼굴을 알려라."
-take_en: "A venue for transportation work such as roadside LiDAR and AR pedestrian safety — register by the Nov 18 student early-bird for the 2027 meeting and sign up as a Friend of relevant standing committees (for example automation or safety) to start showing up at their meetings."
+take: "노변 LiDAR·AR 보행자 안전 같은 교통 연구를 보여 줄 곳이니 등록 재개 후 연장된 조기 학생 요금으로 2027 총회에 가고, 관심 상임위원회(예: 자동화·안전 분야)에 Friend로 등록해 위원회 회의부터 얼굴을 알려라."
+take_en: "A venue for transportation work such as roadside LiDAR and AR pedestrian safety — register at the extended student early-bird rate once registration reopens for the 2027 meeting and sign up as a Friend of relevant standing committees (for example automation or safety) to start showing up at their meetings."
 links:
   home: "https://www.nationalacademies.org/events/887"
   committees: "https://nap.nationalacademies.org/resource/other/trb/standing-technical-committees/"
 sources:
   - "https://www.nationalacademies.org/events/887"
+  - "https://uwnxt.nationalacademies.org/events/887"
   - "https://www.nationalacademies.org/events/887/registration-2"
   - "https://nap.nationalacademies.org/resource/other/trb/standing-technical-committees/"
   - "https://www.nationalacademies.org/get-involved-with-the-transportation-research-board"
   - "https://trb.secure-platform.com/a/page/TRBPaperReview"
-last_verified: 2026-10-02
+last_verified: 2026-12-13

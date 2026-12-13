@@ -24,8 +24,8 @@ eligibility:
 nomination: true
 awards_per_year: "전국 100명 이상(9개 대학), UT Austin 15명 (2025년 1기)"
 cycle:
-  typical: "2025년 가을 대학별 선발 후 10월 21일 1기 발표, 2년(2025–26·2026–27) 지원 — 후속 기수 모집 미발표"
-  typical_en: "Universities selected fellows in fall 2025 and the first cohort was announced on October 21, 2025, funded for two years (2025–26, 2026–27) — no follow-on cohort announced"
+  typical: "2025년 가을 대학별 선발 후 10월 21일 1기 발표, 2년(2025–26·2026–27) 지원 — 2026-12-13 재확인: 후속 기수 모집은 여전히 미발표(UT Science Hub 펠로십 페이지에도 일정 없음)"
+  typical_en: "Universities selected fellows in fall 2025 and the first cohort was announced on October 21, 2025, funded for two years (2025–26, 2026–27) — rechecked 2026-12-13: still no follow-on cohort announced (the UT Science Hub fellowship page lists no dates either)"
   deadlines:
     - {kind: result, date: 2025-10-21, label: "1기 펠로 발표(참고)", label_en: "First cohort announced (reference)"}
 status: closed
@@ -41,4 +41,4 @@ sources:
   - "https://sciencehub.utexas.edu/funding/"
   - "https://sciencehub.utexas.edu/phd-fellowship-recipients/"
   - "https://www.amazon.science/news-and-features/amazon-and-university-of-texas-at-austin-launch-science-hub"
-last_verified: 2026-11-26
+last_verified: 2026-12-13

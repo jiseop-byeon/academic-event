@@ -1,0 +1,48 @@
+id: microsoft-research-ai-digital-fabrication-intern-2027
+company: "Microsoft"
+org_type: bigtech
+team: "Microsoft Research Redmond — AI for Digital Fabrication"
+title: "Research Intern - AI for Digital Fabrication: Models, Materials and Machines"
+fields: [physical-ai, robotics, manipulation, ml]
+degree: [phd, ms]
+season: "Summer 2027"
+duration: "12 weeks"
+duration_weeks: [12, 12]
+locations:
+  - {city: "Redmond", region: "WA", country: US, lat: 47.67, lon: -122.12}
+work_mode: onsite
+pay:
+  min: 5690
+  max: 13480
+  currency: USD
+  unit: month
+  source: posting
+  note: "공고 기재 월 기본급(IC2 $5,690–11,210, IC3 $6,810–13,480; 베이 에어리어·뉴욕은 별도 범위)"
+  note_en: "monthly base stated in the posting (IC2 $5,690–11,210, IC3 $6,810–13,480; Bay Area and NYC have separate ranges)"
+required:
+  - "Enrolled in a master's program in CS, robotics, mechanical/manufacturing/materials engineering, architecture or design computation, HCI, applied math or related"
+  - "Two reference letters, a cover letter naming the project to lead, and work samples"
+preferred:
+  - "Enrolled in a PhD program in one of those fields"
+  - "Fine-tuning or RL post-training of large models (e.g. GRPO with verifiable rewards), tool-using agents, VLMs or VLAs"
+  - "CAM, G-code, ROS 2, robotic fabrication or assembly, in-situ sensing, MPC, world models"
+  - "Hands-on hardware experience; papers at SIGGRAPH, UIST, CHI, CoRL, RSS, ICRA, NeurIPS, ACADIA or similar"
+skills: [python, pytorch, jax, ros2, foundation-models, world-models, reinforcement-learning, computer-vision, simulation, hardware]
+responsibilities:
+  - "Lead one project in a shared design-to-part loop: AI-written CAD and machine code, made on real machines, measured, fed back as reward"
+  - "Build verifiers, rewards and world models from simulation and measured parts (incl. robotic assembly and timber or earth materials)"
+  - "Run controlled physical experiments against non-AI baselines and co-author a joint paper"
+citizenship: none
+eligibility_note: "공고에 시민권 요건 없음. 박사과정 우대, 석사과정도 지원 가능. 근무지 상주 필요."
+eligibility_note_en: "No citizenship requirement in the posting. PhD students preferred; master's students may apply. Must be on site."
+status: open
+posted: 2026-12-03
+apply_url: "https://apply.careers.microsoft.com/careers/job/1970393557114605"
+fit: 2
+take: "AI가 만든 설계·기계 코드를 실제 장비로 제작·측정해 보상으로 되먹이는 물리 AI 연구로 로봇 조립·목재·흙 재료까지 다뤄 건설 디지털 패브리케이션과 가까우니 하드웨어 경험을 살려 지원할 만하다."
+take_en: "Physical-AI research that fabricates and measures AI-generated designs and machine code on real machines and feeds the result back as reward — it covers robotic assembly and timber or earth materials, close to construction digital fabrication; worth applying with hands-on hardware experience."
+notes: "요청번호 200069869. 인턴 여러 명이 한 팀으로 공동 테스트베드를 운영하는 구조. 수집 경로: Eightfold(PCSX) API는 브라우저 세션에서만 응답."
+notes_en: "Job number 200069869. Several interns work as one team on a shared testbed. Collection: the Eightfold (PCSX) API answers only inside a browser session."
+sources:
+  - "https://apply.careers.microsoft.com/careers/job/1970393557114605"
+last_verified: 2026-12-13
