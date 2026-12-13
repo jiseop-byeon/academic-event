@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-12T04:20:20+00:00",
+ "collected_at": "2026-12-13T03:02:58+00:00",
  "boards_polled": 82,
  "postings": [
   {
@@ -251,6 +251,45 @@
    "pay": null,
    "matched": [
     "simulation"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Bot-Controls_R7965",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Bot Controls",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Bot-Controls_R7965",
+   "posted": "2026-12-09",
+   "pay": null,
+   "matched": [
+    "controls"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Machine-Learning-Ops_R8202",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Physical AI Engineering",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202",
+   "posted": "2026-12-09",
+   "pay": null,
+   "matched": [
+    "physical ai"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Software-Engineer--Front-End_R8567-1",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Software Engineer, Front-End",
+   "location": "USA Austin, TX",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
+   "posted": "2026-12-09",
+   "pay": null,
+   "matched": [
+    "intern"
    ]
   },
   {
@@ -655,6 +694,20 @@
     "N/A"
    ],
    "matched": [
+    "robot"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Robot-Perception_R7964",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Robot Perception",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
+   "posted": "2026-12-03",
+   "pay": null,
+   "matched": [
+    "perception",
     "robot"
    ]
   },
@@ -6584,27 +6637,6 @@
    "degrees": [
     "Bachelor's",
     "Master's"
-   ],
-   "terms": [
-    "Fall 2026"
-   ],
-   "matched": [
-    "robot"
-   ]
-  },
-  {
-   "id": "simplify:Robotics-Interns_JR107983-1",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Centific",
-   "title": "Robotics Intern",
-   "location": "Redmond, WA; East Palo Alto, CA",
-   "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/Robotics-Interns_JR107983-1",
-   "posted": "2026-08-05",
-   "degrees": [
-    "Master's",
-    "PhD"
    ],
    "terms": [
     "Fall 2026"
