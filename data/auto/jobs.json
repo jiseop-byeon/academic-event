@@ -1,7 +1,79 @@
 {
- "collected_at": "2026-12-16T05:06:16+00:00",
+ "collected_at": "2026-12-16T20:22:00+00:00",
  "boards_polled": 83,
  "postings": [
+  {
+   "id": "workday:sonyglobal.wd1.myworkdayjobs.com:Engineering-Intern--AI-Ethics-_JR-119784",
+   "company": "Sony AI",
+   "org_type": "lab",
+   "title": "Research Engineer Intern (Ethical Creative and Protective AI Lab)",
+   "location": "7 Locations",
+   "url": "https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Remote---New-York/Engineering-Intern--AI-Ethics-_JR-119784",
+   "posted": "2026-12-16",
+   "pay": null,
+   "matched": [
+    "ai"
+   ]
+  },
+  {
+   "id": "workday:sonyglobal.wd1.myworkdayjobs.com:Research-Intern---Self-evolving-Multimodal-Foundation-Models_JR-120022",
+   "company": "Sony AI",
+   "org_type": "lab",
+   "title": "Research Intern – Self-evolving Multimodal Foundation Models",
+   "location": "Remote - Virginia",
+   "url": "https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Remote---Virginia/Research-Intern---Self-evolving-Multimodal-Foundation-Models_JR-120022",
+   "posted": "2026-12-16",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "greenhouse:samsungresearchamericainternship:8983802002",
+   "company": "Samsung Research America",
+   "org_type": "lab",
+   "title": "2027 Summer Intern, Speech Research (ASR Interpretability)",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002",
+   "posted": "2026-12-16",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "greenhouse:samsungresearchamericainternship:8981580002",
+   "company": "Samsung Research America",
+   "org_type": "lab",
+   "title": "2027 Summer Intern, Tech Incubation & Acceleration",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981580002",
+   "posted": "2026-12-16",
+   "pay": null,
+   "matched": [
+    "computer vision",
+    "robot",
+    "vision"
+   ]
+  },
+  {
+   "id": "simplify:1019098644606906",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Meta",
+   "title": "Robotics Intern",
+   "location": "Menlo Park, CA",
+   "url": "https://www.metacareers.com/jobs/1019098644606906",
+   "posted": "2026-12-16",
+   "degrees": [],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "robot"
+   ]
+  },
   {
    "id": "ashby:cobot:4ebb8088-8efe-4944-b8fd-08747ef7db27",
    "company": "Collaborative Robotics",
@@ -33,7 +105,7 @@
    "id": "ashby:cobot:bd9e3402-4d7f-48ad-8ce8-febb81364b56",
    "company": "Collaborative Robotics",
    "org_type": "robotics",
-   "title": "SWE Intern, Autonomy",
+   "title": "SWE Intern, Autonomy - Rising Freshmen, Sophomores & Juniors",
    "location": "Santa Clara",
    "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56",
    "posted": "2026-12-16",
@@ -172,19 +244,6 @@
    ]
   },
   {
-   "id": "lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c",
-   "company": "Woven by Toyota",
-   "org_type": "autonomy",
-   "title": "Machine Learning Platform Engineer (Internship)",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c",
-   "posted": "2026-12-15",
-   "pay": null,
-   "matched": [
-    "machine learning"
-   ]
-  },
-  {
    "id": "simplify:Student-Cloud-Data-Integration-and-Infrastructure-Analytics-",
    "org_type": "",
    "pay": null,
@@ -224,25 +283,12 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Buyer_R8448",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Buyer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Buyer_R8448",
-   "posted": "2026-12-15",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Customer-Success_R8234",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Customer Success",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234",
+   "id": "workday:sonyglobal.wd1.myworkdayjobs.com:Creative-Merchandise-Intern_JR-120009",
+   "company": "Sony AI",
+   "org_type": "lab",
+   "title": "Creative Merchandise Intern",
+   "location": "Culver City",
+   "url": "https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Creative-Merchandise-Intern_JR-120009",
    "posted": "2026-12-15",
    "pay": null,
    "matched": [
@@ -425,6 +471,32 @@
    ],
    "matched": [
     "robot"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Buyer_R8448",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Buyer",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Buyer_R8448",
+   "posted": "2026-12-14",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Customer-Success_R8234",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Customer Success",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234",
+   "posted": "2026-12-14",
+   "pay": null,
+   "matched": [
+    "intern"
    ]
   },
   {
@@ -640,6 +712,19 @@
    ]
   },
   {
+   "id": "workday:intel.wd1.myworkdayjobs.com:Research-PhD-Intern---AI-Systems_JR0289305",
+   "company": "Intel Labs",
+   "org_type": "bigtech",
+   "title": "Research PhD Intern - AI Systems",
+   "location": "US, Oregon, Hillsboro",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305",
+   "posted": "2026-12-11",
+   "pay": null,
+   "matched": [
+    "ai"
+   ]
+  },
+  {
    "id": "simplify:intern-engineer-ml-infrastructure",
    "org_type": "",
    "pay": null,
@@ -728,6 +813,19 @@
    ]
   },
   {
+   "id": "workday:intel.wd1.myworkdayjobs.com:AI-intern_JR0289828",
+   "company": "Intel Labs",
+   "org_type": "bigtech",
+   "title": "AI intern",
+   "location": "PRC, Shenzhen",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shenzhen/AI-intern_JR0289828",
+   "posted": "2026-12-10",
+   "pay": null,
+   "matched": [
+    "ai"
+   ]
+  },
+  {
    "id": "simplify:apply",
    "org_type": "",
    "pay": null,
@@ -759,45 +857,6 @@
    "pay": null,
    "matched": [
     "simulation"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Bot-Controls_R7965",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Bot Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Bot-Controls_R7965",
-   "posted": "2026-12-09",
-   "pay": null,
-   "matched": [
-    "controls"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Machine-Learning-Ops_R8202",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Physical AI Engineering",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202",
-   "posted": "2026-12-09",
-   "pay": null,
-   "matched": [
-    "physical ai"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Software-Engineer--Front-End_R8567-1",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Software Engineer, Front-End",
-   "location": "USA Austin, TX",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
-   "posted": "2026-12-09",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -835,20 +894,6 @@
    ]
   },
   {
-   "id": "lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd",
-   "company": "Woven by Toyota",
-   "org_type": "autonomy",
-   "title": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
-   "posted": "2026-12-08",
-   "pay": null,
-   "matched": [
-    "machine learning",
-    "sensor fusion"
-   ]
-  },
-  {
    "id": "simplify:apply",
    "org_type": "",
    "pay": null,
@@ -880,6 +925,32 @@
    "pay": null,
    "matched": [
     "machine learning"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Bot-Controls_R7965",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Bot Controls",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Bot-Controls_R7965",
+   "posted": "2026-12-08",
+   "pay": null,
+   "matched": [
+    "controls"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Machine-Learning-Ops_R8202",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Physical AI Engineering",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202",
+   "posted": "2026-12-08",
+   "pay": null,
+   "matched": [
+    "physical ai"
    ]
   },
   {
@@ -928,16 +999,16 @@
    ]
   },
   {
-   "id": "lever:woven-by-toyota:262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa",
-   "company": "Woven by Toyota",
-   "org_type": "autonomy",
-   "title": "Software Engineer, Robot Platform Software (Internship)",
-   "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa",
-   "posted": "2026-12-07",
+   "id": "workday:intel.wd1.myworkdayjobs.com:AI-Software-Engineer-Intern_JR0289837",
+   "company": "Intel Labs",
+   "org_type": "bigtech",
+   "title": "AI Software Engineer Intern",
+   "location": "PRC, Shanghai",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837",
+   "posted": "2026-12-08",
    "pay": null,
    "matched": [
-    "robot"
+    "ai"
    ]
   },
   {
@@ -1168,20 +1239,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Robot-Perception_R7964",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Robot Perception",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
-   "posted": "2026-12-03",
-   "pay": null,
-   "matched": [
-    "perception",
-    "robot"
-   ]
-  },
-  {
    "id": "simplify:446722470696",
    "org_type": "",
    "pay": null,
@@ -1287,6 +1344,20 @@
    ]
   },
   {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Robot-Perception_R7964",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Robot Perception",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
+   "posted": "2026-12-02",
+   "pay": null,
+   "matched": [
+    "perception",
+    "robot"
+   ]
+  },
+  {
    "id": "greenhouse:samsungresearchamericainternship:8969975002",
    "company": "Samsung Research America",
    "org_type": "lab",
@@ -1318,20 +1389,6 @@
    ],
    "matched": [
     "computer vision"
-   ]
-  },
-  {
-   "id": "lever:woven-by-toyota:e56cc0db-ba40-4899-b618-fc17fb82f4b8",
-   "company": "Woven by Toyota",
-   "org_type": "autonomy",
-   "title": "AI / ML Engineer, Digital Twin Platform (Internship)",
-   "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8",
-   "posted": "2026-12-01",
-   "pay": null,
-   "matched": [
-    "ai",
-    "ml"
    ]
   },
   {
@@ -1553,6 +1610,19 @@
    ]
   },
   {
+   "id": "workday:sonyglobal.wd1.myworkdayjobs.com:Intern--PX-Project-Management_JR-119965",
+   "company": "Sony AI",
+   "org_type": "lab",
+   "title": "Intern, PX Project Management",
+   "location": "New York",
+   "url": "https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/New-York/Intern--PX-Project-Management_JR-119965",
+   "posted": "2026-11-30",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
    "id": "simplify:?ats=successfactors",
    "org_type": "",
    "pay": null,
@@ -1650,46 +1720,6 @@
    ],
    "matched": [
     "infrastructure"
-   ]
-  },
-  {
-   "id": "lever:woven-by-toyota:32514b0d-47b7-45d8-b62a-3910e7bd22f1",
-   "company": "Woven by Toyota",
-   "org_type": "autonomy",
-   "title": "Applied Machine Learning Engineer (Internship)",
-   "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1",
-   "posted": "2026-11-24",
-   "pay": null,
-   "matched": [
-    "machine learning"
-   ]
-  },
-  {
-   "id": "lever:woven-by-toyota:0246a3d2-2a48-4bcd-9726-876322867986",
-   "company": "Woven by Toyota",
-   "org_type": "autonomy",
-   "title": "Junior ML Platform Engineer, AD (Internship)",
-   "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986",
-   "posted": "2026-11-24",
-   "pay": null,
-   "matched": [
-    "ml"
-   ]
-  },
-  {
-   "id": "lever:woven-by-toyota:7314e017-bebe-4b96-b809-c6bf69a87fdb",
-   "company": "Woven by Toyota",
-   "org_type": "autonomy",
-   "title": "Machine Learning Engineer, Perception (Internship)",
-   "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/7314e017-bebe-4b96-b809-c6bf69a87fdb",
-   "posted": "2026-11-24",
-   "pay": null,
-   "matched": [
-    "machine learning",
-    "perception"
    ]
   },
   {
@@ -1875,6 +1905,19 @@
    "pay": null,
    "matched": [
     "robot"
+   ]
+  },
+  {
+   "id": "workday:intel.wd1.myworkdayjobs.com:AI-Software-Development-Intern_JR0288895",
+   "company": "Intel Labs",
+   "org_type": "bigtech",
+   "title": "AI Software Development Intern",
+   "location": "Poland, Gdansk",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/AI-Software-Development-Intern_JR0288895",
+   "posted": "2026-11-20",
+   "pay": null,
+   "matched": [
+    "ai"
    ]
   },
   {
@@ -2188,19 +2231,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Software-Engineer_R7963",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Software Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-   "posted": "2026-11-17",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "simplify:PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation--",
    "org_type": "",
    "pay": null,
@@ -2306,6 +2336,19 @@
    ]
   },
   {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Software-Engineer_R7963",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Software Engineer",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
+   "posted": "2026-11-16",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
    "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
    "company": "Symbotic",
    "org_type": "robotics",
@@ -2396,6 +2439,19 @@
    "matched": [
     "3d",
     "robot"
+   ]
+  },
+  {
+   "id": "workday:sonyglobal.wd1.myworkdayjobs.com:Localization-Production-Intern_JR-119857",
+   "company": "Sony AI",
+   "org_type": "lab",
+   "title": "Localization Production Intern",
+   "location": "Culver City",
+   "url": "https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers/job/Culver-City/Localization-Production-Intern_JR-119857",
+   "posted": "2026-11-16",
+   "pay": null,
+   "matched": [
+    "intern"
    ]
   },
   {
@@ -2590,19 +2646,6 @@
    "matched": [
     "infrastructure",
     "mapping"
-   ]
-  },
-  {
-   "id": "ashby:wayve:a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a",
-   "company": "Wayve",
-   "org_type": "autonomy",
-   "title": "Research Scientist Intern - GAIA World Models",
-   "location": "London, United Kingdom",
-   "url": "https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a",
-   "posted": "2026-11-10",
-   "pay": null,
-   "matched": [
-    "research scientist"
    ]
   },
   {
@@ -3589,27 +3632,6 @@
    ]
   },
   {
-   "id": "simplify:210803983",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "JP Morgan Chase",
-   "title": "Machine Learning Center of Excellence Summer Associate Intern - Time Series and Reinforcement Learning - Tsrl",
-   "location": "NYC",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803983",
-   "posted": "2026-10-27",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "matched": [
-    "reinforcement"
-   ]
-  },
-  {
    "id": "lever:tri:f6541d1f-b72f-456f-829f-bf118ac10c43",
    "company": "Toyota Research Institute",
    "org_type": "lab",
@@ -4394,41 +4416,6 @@
     "3d",
     "ai",
     "robot"
-   ]
-  },
-  {
-   "id": "ashby:wayve:05c6e89d-7e3f-4674-a0ba-ba3e151441fc",
-   "company": "Wayve",
-   "org_type": "autonomy",
-   "title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
-   "location": "London, United Kingdom",
-   "url": "https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc",
-   "posted": "2026-10-15",
-   "pay": null,
-   "matched": [
-    "reinforcement",
-    "research scientist"
-   ]
-  },
-  {
-   "id": "simplify:application?embed=true",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Wayve",
-   "title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
-   "location": "London, UK",
-   "url": "https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc/application?embed=true",
-   "posted": "2026-10-15",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "terms": [
-    "N/A"
-   ],
-   "matched": [
-    "reinforcement"
    ]
   },
   {
@@ -5745,20 +5732,6 @@
    ]
   },
   {
-   "id": "greenhouse:waymo:jobs?gh_jid=8221795",
-   "company": "Waymo",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
-   "location": "Mountain View, California, USA",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
-   "posted": "2026-09-21",
-   "pay": null,
-   "matched": [
-    "ml",
-    "simulation"
-   ]
-  },
-  {
    "id": "greenhouse:waymo:jobs?gh_jid=8221851",
    "company": "Waymo",
    "org_type": "autonomy",
@@ -6305,19 +6278,6 @@
    ]
   },
   {
-   "id": "lever:rai:dff73976-3e91-4897-af10-8d2433c63204",
-   "company": "RAI Institute (formerly Boston Dynamics AI Institute)",
-   "org_type": "lab",
-   "title": "Autonomous Agent Engineering Intern",
-   "location": "Zurich",
-   "url": "https://jobs.lever.co/rai/dff73976-3e91-4897-af10-8d2433c63204",
-   "posted": "2026-09-01",
-   "pay": null,
-   "matched": [
-    "autonom"
-   ]
-  },
-  {
    "id": "simplify:59901?icims=1",
    "org_type": "",
    "pay": null,
@@ -6339,23 +6299,6 @@
    ]
   },
   {
-   "id": "lever:rai:7add1b9b-aa30-4d93-8cef-2c0a57e6d11f",
-   "company": "RAI Institute (formerly Boston Dynamics AI Institute)",
-   "org_type": "lab",
-   "title": "Sensor Calibration & Integration Intern",
-   "location": "Zurich",
-   "url": "https://jobs.lever.co/rai/7add1b9b-aa30-4d93-8cef-2c0a57e6d11f",
-   "posted": "2026-08-31",
-   "pay": null,
-   "matched": [
-    "ai",
-    "computer vision",
-    "lidar",
-    "machine learning",
-    "robot"
-   ]
-  },
-  {
    "id": "simplify:7672671220798818613",
    "org_type": "",
    "pay": null,
@@ -6374,24 +6317,6 @@
    ],
    "matched": [
     "infrastructure"
-   ]
-  },
-  {
-   "id": "lever:rai:46c744a8-2817-4453-8b3b-20b6d0ea1ed9",
-   "company": "RAI Institute (formerly Boston Dynamics AI Institute)",
-   "org_type": "lab",
-   "title": "Internship - Software Engineering",
-   "location": "Zurich",
-   "url": "https://jobs.lever.co/rai/46c744a8-2817-4453-8b3b-20b6d0ea1ed9",
-   "posted": "2026-08-25",
-   "pay": null,
-   "matched": [
-    "ai",
-    "machine learning",
-    "ml",
-    "reinforcement",
-    "robot",
-    "simulation"
    ]
   },
   {
@@ -7191,6 +7116,27 @@
    "org_type": "",
    "pay": null,
    "source": "simplify",
+   "company": "Helsing",
+   "title": "AI Research Intern - 3D Computer Vision - Spatial Intelligence Team",
+   "location": "London, UK; Barcelona, Spain; Paris, France",
+   "url": "https://jobs.ashbyhq.com/282fac21-5bf2-4821-b2e2-c3b80daa375d/6fc5dcac-5449-493b-af25-2dfd90646c60/application?embed=true",
+   "posted": "2026-07-30",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "3d",
+    "computer vision"
+   ]
+  },
+  {
+   "id": "simplify:application?embed=true",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
    "company": "Gritt Robotics Inc",
    "title": "Robot Learning Engineer Intern",
    "location": "San Bruno, CA",
@@ -7259,11 +7205,6 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
   },
   {
-   "company": "Sony AI",
-   "ats": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs"
-  },
-  {
    "company": "Disney Research",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs"
@@ -7272,6 +7213,11 @@
    "company": "Intel Labs",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
+  },
+  {
+   "company": "Woven by Toyota",
+   "ats": "lever",
+   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/woven-by-toyota?mode=json"
   },
   {
    "company": "General Motors",
