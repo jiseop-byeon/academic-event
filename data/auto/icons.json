@@ -41,11 +41,11 @@
  },
  "acm.org": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "advancedconstructionrobotics.com": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "agilityrobotics.com": {
   "file": "agilityrobotics.com.png",
@@ -54,11 +54,11 @@
  },
  "ai.sony": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "algorithmic-robotics.org": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "amazon.jobs": {
   "file": "amazon.jobs.png",
@@ -77,11 +77,11 @@
  },
  "anl.gov": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "annualreviews.org": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "anybotics.com": {
   "file": "anybotics.com.png",
@@ -110,7 +110,7 @@
  },
  "apply2.org": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "apptronik.com": {
   "file": "apptronik.com.png",
@@ -194,7 +194,7 @@
  },
  "canvas.build": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "carbonrobotics.com": {
   "file": "carbonrobotics.com.png",
@@ -248,7 +248,7 @@
  },
  "chi.acm.org": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "chi2027.acm.org": {
   "file": "chi2027.acm.org.png",
@@ -292,7 +292,7 @@
  },
  "construction-robots.github.io": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "corl.org": {
   "file": "corl.org.png",
@@ -336,7 +336,7 @@
  },
  "doosanrobotics.com": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "doxel.ai": {
   "file": "doxel.ai.png",
@@ -360,7 +360,7 @@
  },
  "ecva.net": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "eeml.eu": {
   "file": "eeml.eu.png",
@@ -383,8 +383,9 @@
   "checked": "2026-10-03"
  },
  "facctconference.org": {
-  "file": null,
-  "checked": "2026-12-05"
+  "file": "facctconference.org.png",
+  "source": "google-s2",
+  "checked": "2026-12-19"
  },
  "fbr.com.au": {
   "file": "fbr.com.au.png",
@@ -478,7 +479,7 @@
  },
  "hilti-trimble-challenge.com": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "houseofdesign.com": {
   "file": "houseofdesign.com.png",
@@ -492,7 +493,7 @@
  },
  "humanrobotinteraction.org": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "hyundaimotorgroup.com": {
   "file": "hyundaimotorgroup.com.png",
@@ -501,7 +502,7 @@
  },
  "i3ce2026.com": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "iaarc.org": {
   "file": "iaarc.org.png",
@@ -555,7 +556,7 @@
  },
  "ieeeismar.net": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "ieeevr.org": {
   "file": "ieeevr.org.png",
@@ -569,7 +570,7 @@
  },
  "ifrr.org": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "informs.org": {
   "file": "informs.org.png",
@@ -643,7 +644,7 @@
  },
  "kajima.co.jp": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "kasf.org": {
   "file": "kasf.org.png",
@@ -657,11 +658,11 @@
  },
  "kict.re.kr": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "kist.re.kr": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "kodiak.ai": {
   "file": "kodiak.ai.png",
@@ -670,11 +671,11 @@
  },
  "komatsu.com": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "ksea.org": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "lgresearch.ai": {
   "file": "lgresearch.ai.png",
@@ -798,7 +799,7 @@
  },
  "obayashi.co.jp": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "oist.github.io": {
   "file": null,
@@ -961,7 +962,7 @@
  },
  "shimz.co.jp": {
   "file": null,
-  "checked": "2026-12-05"
+  "checked": "2026-12-19"
  },
  "sigchi.submittable.com": {
   "file": "sigchi.submittable.com.png",

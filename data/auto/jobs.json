@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T16:51:28+00:00",
+ "collected_at": "2026-12-19T15:58:12+00:00",
  "boards_polled": 83,
  "postings": [
   {
@@ -88,7 +88,7 @@
    "location": "London",
    "url": "https://jobs.ashbyhq.com/niantic-spatial/cb1e91f1-71a3-40a6-ae1e-72421847e81a",
    "posted": "2026-12-17",
-   "pay": "£0 – £7.5K per month • Niantic Spatial will pay a one-time stipend of £4,000.00 to offset the costs of living in the London, United Kingdom area (the \"Intern Stipend\") during your internship. In addition, Niantic Spatial will provide an additional benefit to cover the income taxes for this stipend so that you receive the full amount. The stipend is taxable and subject to tax withholding.",
+   "pay": null,
    "matched": [
     "3d",
     "ai",
@@ -106,7 +106,7 @@
    "location": "London",
    "url": "https://jobs.ashbyhq.com/niantic-spatial/cda87be0-0484-4b78-ac5e-679a429df98d",
    "posted": "2026-12-17",
-   "pay": "£0 – £7.5K per month • Niantic Spatial will pay a one-time stipend of £4,000.00 to offset the costs of living in the London, United Kingdom area (the \"Intern Stipend\") during your internship. In addition, Niantic Spatial will provide an additional benefit to cover the income taxes for this stipend so that you receive the full amount. The stipend is taxable and subject to tax withholding.",
+   "pay": null,
    "matched": [
     "construction"
    ]
@@ -119,7 +119,7 @@
    "location": "London",
    "url": "https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f",
    "posted": "2026-12-17",
-   "pay": "£48 – £7,500 per month • Niantic Spatial will pay a one-time stipend of £4,000.00 to offset the costs of living in the London, United Kingdom area (the \"Intern Stipend\") during your internship.  In addition, Niantic Spatial will provide an additional benefit to cover the income taxes for this stipend so that you receive the full amount. The stipend is taxable and subject to tax withholding.",
+   "pay": null,
    "matched": [
     "3d",
     "ai",
@@ -1114,19 +1114,6 @@
    ]
   },
   {
-   "id": "greenhouse:waymo:jobs?gh_jid=8465430",
-   "company": "Waymo",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-   "location": "Mountain View, California, United States",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
-   "posted": "2026-12-09",
-   "pay": null,
-   "matched": [
-    "simulation"
-   ]
-  },
-  {
    "id": "greenhouse:samsungresearchamericainternship:8971836002",
    "company": "Samsung Research America",
    "org_type": "lab",
@@ -1420,41 +1407,6 @@
    ]
   },
   {
-   "id": "ashby:sunday:438e399c-2976-4897-b796-1f1daba2be50",
-   "company": "Sunday Robotics",
-   "org_type": "robotics",
-   "title": "Robotics Systems Engineering Intern - Spring 2027",
-   "location": "Redwood City, CA",
-   "url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50",
-   "posted": "2026-12-04",
-   "pay": "$35 per hour",
-   "matched": [
-    "robot"
-   ]
-  },
-  {
-   "id": "simplify:application?embed=true",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Sunday Robotics",
-   "title": "Robotics Systems Engineer Intern",
-   "location": "Redwood City, CA",
-   "url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true",
-   "posted": "2026-12-04",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "terms": [
-    "Spring 2027"
-   ],
-   "matched": [
-    "robot"
-   ]
-  },
-  {
    "id": "lever:tri:11f5b186-4016-43b8-b180-12ec70f95149",
    "company": "Toyota Research Institute",
    "org_type": "lab",
@@ -1581,24 +1533,6 @@
    "matched": [
     "machine learning",
     "perception"
-   ]
-  },
-  {
-   "id": "simplify:2145755106044175",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Agentic Robot Policy",
-   "location": "Redmond, WA",
-   "url": "https://www.metacareers.com/jobs/2145755106044175",
-   "posted": "2026-12-03",
-   "degrees": [],
-   "terms": [
-    "N/A"
-   ],
-   "matched": [
-    "robot"
    ]
   },
   {
@@ -2299,6 +2233,98 @@
    ]
   },
   {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Software-Engineer_R7963",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Software Engineer",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
+   "posted": "2026-11-19",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- PhD Applied Scientist, Robotics Planning",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
+   "posted": "2026-11-19",
+   "pay": null,
+   "matched": [
+    "applied scientist",
+    "robot"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
+   "posted": "2026-11-19",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "MBA Intern- Executive Projects",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
+   "posted": "2026-11-19",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Industrial Controls",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
+   "posted": "2026-11-19",
+   "pay": null,
+   "matched": [
+    "controls"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Data-Engineer_R7967",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Data Engineer",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
+   "posted": "2026-11-19",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Co-op- Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
+   "posted": "2026-11-19",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
    "id": "greenhouse:samsungresearchamericainternship:8949357002",
    "company": "Samsung Research America",
    "org_type": "lab",
@@ -2433,33 +2459,6 @@
    "posted": "2026-11-18",
    "pay": null,
    "matched": [
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Software-Engineer_R7963",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Software Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-   "posted": "2026-11-18",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- PhD Applied Scientist, Robotics Planning",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
-   "posted": "2026-11-18",
-   "pay": null,
-   "matched": [
-    "applied scientist",
     "robot"
    ]
   },
@@ -2701,20 +2700,6 @@
    ]
   },
   {
-   "id": "ashby:sunday:fc993997-fb7f-4977-bdff-f09c51d96bf6",
-   "company": "Sunday Robotics",
-   "org_type": "robotics",
-   "title": "Manufacturing Engineering Intern (Winter 2027)",
-   "location": "Redwood City, CA",
-   "url": "https://jobs.ashbyhq.com/sunday/fc993997-fb7f-4977-bdff-f09c51d96bf6",
-   "posted": "2026-11-16",
-   "pay": "$35 per hour",
-   "matched": [
-    "3d",
-    "robot"
-   ]
-  },
-  {
    "id": "lever:tri:6c9002a1-6ed1-42b7-829c-5ba6661446ac",
    "company": "Toyota Research Institute",
    "org_type": "lab",
@@ -2887,6 +2872,25 @@
    "pay": null,
    "matched": [
     "ai"
+   ]
+  },
+  {
+   "id": "simplify:Local-College-Co-op--Infrastructure-Mapping---Data-Quality--",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Dow Chemical Company",
+   "title": "Infrastructure Mapping & Data Quality Co-op",
+   "location": "Midland, MI",
+   "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Local-College-Co-op--Infrastructure-Mapping---Data-Quality--Michigan-Operations-_R2069169",
+   "posted": "2026-11-11",
+   "degrees": [],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "infrastructure",
+    "mapping"
    ]
   },
   {
@@ -3438,19 +3442,6 @@
     "autonom",
     "humanoid",
     "mechatronic",
-    "robot"
-   ]
-  },
-  {
-   "id": "amazon:Amazon (Amazon Robotics, Frontier AI & Robotics, Lab126):robotics-software-development-engineer-intern",
-   "company": "Amazon (Amazon Robotics, Frontier AI & Robotics, Lab126)",
-   "org_type": "bigtech",
-   "title": "Robotics - Software Development Engineer Intern",
-   "location": "Toronto, Ontario, CAN",
-   "url": "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
-   "posted": "2026-11-02",
-   "pay": null,
-   "matched": [
     "robot"
    ]
   },
@@ -7368,71 +7359,6 @@
     "3d",
     "computer vision"
    ]
-  },
-  {
-   "id": "simplify:application?embed=true",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Gritt Robotics Inc",
-   "title": "Robot Learning Engineer Intern",
-   "location": "San Bruno, CA",
-   "url": "https://jobs.ashbyhq.com/gritt/5c4737ce-f546-453b-b30d-791a121fb9fd/application?embed=true",
-   "posted": "2026-07-21",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "terms": [
-    "Fall 2026"
-   ],
-   "matched": [
-    "robot"
-   ]
-  },
-  {
-   "id": "simplify:application?embed=true",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Gritt",
-   "title": "Robotics Perception Engineer Intern",
-   "location": "South SF",
-   "url": "https://jobs.ashbyhq.com/gritt/26af4e71-339d-4aa3-9f22-91574c1166b9/application?embed=true",
-   "posted": "2026-07-21",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "terms": [
-    "Fall 2026"
-   ],
-   "matched": [
-    "perception",
-    "robot"
-   ]
-  },
-  {
-   "id": "simplify:application?embed=true",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Gritt",
-   "title": "ML & Cloud Infrastructure Engineer Intern",
-   "location": "South SF",
-   "url": "https://jobs.ashbyhq.com/gritt/46af6e69-40fc-4e53-940e-a99757137523/application?embed=true",
-   "posted": "2026-07-21",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "terms": [
-    "N/A"
-   ],
-   "matched": [
-    "infrastructure"
-   ]
   }
  ],
  "errors": [
@@ -7470,11 +7396,6 @@
    "company": "Boston Dynamics",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
-  },
-  {
-   "company": "Symbotic",
-   "ats": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
   },
   {
    "company": "Oshkosh / JLG",
