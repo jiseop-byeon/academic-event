@@ -1,243 +1,243 @@
 {
- "collected_at": "2026-12-20T16:15:03+00:00",
+ "collected_at": "2026-12-21T20:20:44+00:00",
  "sources": {
   "S188336720": {
    "display_name": "Accident Analysis & Prevention",
    "two_year_mean_citedness": 9.43,
    "h_index": 290,
-   "works_count": 9894,
-   "cited_by_count": 606247
+   "works_count": 9895,
+   "cited_by_count": 606433
   },
   "S112141509": {
    "display_name": "Advanced Engineering Informatics",
-   "two_year_mean_citedness": 14.46,
+   "two_year_mean_citedness": 14.47,
    "h_index": 169,
-   "works_count": 5086,
-   "cited_by_count": 186022
+   "works_count": 5088,
+   "cited_by_count": 186169
   },
   "S196139623": {
    "display_name": "Artificial Intelligence",
    "two_year_mean_citedness": 7.57,
    "h_index": 325,
    "works_count": 4863,
-   "cited_by_count": 536606
+   "cited_by_count": 536904
   },
   "S4210191328": {
-   "display_name": "Annual Review of Control Robotics and Autonomous Systems",
-   "two_year_mean_citedness": 24.77,
+   "display_name": "Annual Review of Control, Robotics, and Autonomous Systems",
+   "two_year_mean_citedness": 24.8,
    "h_index": 74,
    "works_count": 187,
-   "cited_by_count": 24364
+   "cited_by_count": 24400
   },
   "S144091109": {
    "display_name": "Autonomous Robots",
    "two_year_mean_citedness": 11.2,
    "h_index": 173,
    "works_count": 1720,
-   "cited_by_count": 123804
+   "cited_by_count": 123879
   },
   "S172073041": {
    "display_name": "Automation in Construction",
-   "two_year_mean_citedness": 17.52,
-   "h_index": 282,
-   "works_count": 7155,
-   "cited_by_count": 502423
+   "two_year_mean_citedness": 17.53,
+   "h_index": 283,
+   "works_count": 7156,
+   "cited_by_count": 502812
   },
   "S206927758": {
    "display_name": "Computer-Aided Civil and Infrastructure Engineering",
    "two_year_mean_citedness": 8.63,
    "h_index": 147,
-   "works_count": 3136,
-   "cited_by_count": 120180
+   "works_count": 3137,
+   "cited_by_count": 120233
   },
   "S25538012": {
    "display_name": "International Journal of Computer Vision",
    "two_year_mean_citedness": 18.17,
    "h_index": 323,
    "works_count": 4113,
-   "cited_by_count": 741088
+   "cited_by_count": 741512
   },
   "S73484101": {
    "display_name": "The International Journal of Robotics Research",
-   "two_year_mean_citedness": 16.46,
+   "two_year_mean_citedness": 16.49,
    "h_index": 289,
    "works_count": 3171,
-   "cited_by_count": 398270
+   "cited_by_count": 398576
   },
   "S168738021": {
    "display_name": "International Journal of Social Robotics",
    "two_year_mean_citedness": 6.87,
    "h_index": 130,
    "works_count": 1446,
-   "cited_by_count": 74370
+   "cited_by_count": 74407
   },
   "S7560371": {
    "display_name": "Information Fusion",
    "two_year_mean_citedness": 24.94,
    "h_index": 240,
    "works_count": 4822,
-   "cited_by_count": 311657
+   "cited_by_count": 311906
   },
   "S173339282": {
    "display_name": "ISPRS Journal of Photogrammetry and Remote Sensing",
    "two_year_mean_citedness": 15.2,
    "h_index": 262,
-   "works_count": 5269,
-   "cited_by_count": 397938
+   "works_count": 5271,
+   "cited_by_count": 398246
   },
   "S176637136": {
    "display_name": "Journal of Computing in Civil Engineering",
    "two_year_mean_citedness": 7.51,
    "h_index": 140,
    "works_count": 2465,
-   "cited_by_count": 95489
+   "cited_by_count": 95517
   },
   "S2764777209": {
    "display_name": "Journal of Construction Engineering and Management",
    "two_year_mean_citedness": 6.99,
    "h_index": 210,
-   "works_count": 5662,
-   "cited_by_count": 293471
+   "works_count": 5664,
+   "cited_by_count": 293670
   },
   "S151299380": {
    "display_name": "Journal of Field Robotics",
    "two_year_mean_citedness": 6.7,
    "h_index": 142,
    "works_count": 1931,
-   "cited_by_count": 97019
+   "cited_by_count": 97080
   },
   "S118988714": {
    "display_name": "Journal of Machine Learning Research",
    "two_year_mean_citedness": 8.5,
    "h_index": 253,
-   "works_count": 1760,
-   "cited_by_count": 571125
+   "works_count": 1758,
+   "cited_by_count": 571658
   },
   "S2912241403": {
    "display_name": "Nature Machine Intelligence",
-   "two_year_mean_citedness": 36.8,
+   "two_year_mean_citedness": 36.81,
    "h_index": 193,
    "works_count": 1352,
-   "cited_by_count": 197078
+   "cited_by_count": 197451
   },
   "S4210169774": {
    "display_name": "IEEE Robotics and Automation Letters",
-   "two_year_mean_citedness": 8.24,
+   "two_year_mean_citedness": 8.25,
    "h_index": 204,
    "works_count": 12131,
-   "cited_by_count": 373319
+   "cited_by_count": 373804
   },
   "S132261465": {
    "display_name": "IEEE Robotics & Automation Magazine",
    "two_year_mean_citedness": 2.91,
    "h_index": 140,
    "works_count": 3041,
-   "cited_by_count": 113835
+   "cited_by_count": 113905
   },
   "S133768115": {
    "display_name": "Robotics and Autonomous Systems",
    "two_year_mean_citedness": 8.87,
    "h_index": 194,
    "works_count": 5447,
-   "cited_by_count": 230569
+   "cited_by_count": 230693
   },
   "S118216261": {
    "display_name": "Robotics and Computer-Integrated Manufacturing",
-   "two_year_mean_citedness": 15.88,
+   "two_year_mean_citedness": 15.9,
    "h_index": 177,
-   "works_count": 3977,
-   "cited_by_count": 180334
+   "works_count": 3979,
+   "cited_by_count": 180579
   },
   "S4210213233": {
    "display_name": "Science Robotics",
-   "two_year_mean_citedness": 22.64,
+   "two_year_mean_citedness": 22.67,
    "h_index": 186,
    "works_count": 1000,
-   "cited_by_count": 124601
+   "cited_by_count": 124767
   },
   "S34881539": {
    "display_name": "IEEE Transactions on Automation Science and Engineering",
    "two_year_mean_citedness": 9.91,
    "h_index": 161,
    "works_count": 7080,
-   "cited_by_count": 192172
+   "cited_by_count": 192276
   },
   "S144771191": {
    "display_name": "IEEE Transactions on Intelligent Transportation Systems",
    "two_year_mean_citedness": 12.19,
    "h_index": 296,
    "works_count": 12521,
-   "cited_by_count": 664013
+   "cited_by_count": 664301
   },
   "S4210199657": {
    "display_name": "IEEE Transactions on Intelligent Vehicles",
    "two_year_mean_citedness": 9.37,
    "h_index": 125,
    "works_count": 2509,
-   "cited_by_count": 87669
+   "cited_by_count": 87710
   },
   "S13961689": {
    "display_name": "IEEE/ASME Transactions on Mechatronics",
    "two_year_mean_citedness": 7.56,
    "h_index": 205,
    "works_count": 7373,
-   "cited_by_count": 300960
+   "cited_by_count": 301125
   },
   "S144620930": {
    "display_name": "IEEE Transactions on Robotics",
-   "two_year_mean_citedness": 15.81,
+   "two_year_mean_citedness": 15.82,
    "h_index": 259,
    "works_count": 4271,
-   "cited_by_count": 358152
+   "cited_by_count": 358445
   },
   "S2476799526": {
    "display_name": "IEEE Transactions on Human-Machine Systems",
    "two_year_mean_citedness": 4.7,
    "h_index": 100,
    "works_count": 1691,
-   "cited_by_count": 45313
+   "cited_by_count": 45330
   },
   "S4210193251": {
    "display_name": "ACM Transactions on Human-Robot Interaction",
    "two_year_mean_citedness": 10.13,
    "h_index": 63,
    "works_count": 503,
-   "cited_by_count": 14485
+   "cited_by_count": 14491
   },
   "S199944782": {
    "display_name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-   "two_year_mean_citedness": 29.19,
-   "h_index": 612,
+   "two_year_mean_citedness": 29.2,
+   "h_index": 613,
    "works_count": 12712,
-   "cited_by_count": 2392880
+   "cited_by_count": 2394143
   },
   "S96305778": {
    "display_name": "Transportation Research Part B: Methodological",
    "two_year_mean_citedness": 7.88,
    "h_index": 260,
    "works_count": 4258,
-   "cited_by_count": 351406
+   "cited_by_count": 351519
   },
   "S64511102": {
    "display_name": "Transportation Research Part C: Emerging Technologies",
-   "two_year_mean_citedness": 11.2,
+   "two_year_mean_citedness": 11.21,
    "h_index": 267,
-   "works_count": 5609,
-   "cited_by_count": 408751
+   "works_count": 5611,
+   "cited_by_count": 408939
   },
   "S130252234": {
    "display_name": "Transportation Science",
    "two_year_mean_citedness": 6.69,
    "h_index": 218,
    "works_count": 2665,
-   "cited_by_count": 212160
+   "cited_by_count": 212242
   },
   "S84775595": {
    "display_name": "IEEE Transactions on Visualization and Computer Graphics",
-   "two_year_mean_citedness": 8.49,
+   "two_year_mean_citedness": 8.5,
    "h_index": 239,
    "works_count": 8155,
-   "cited_by_count": 398124
+   "cited_by_count": 398587
   }
  },
  "errors": []
