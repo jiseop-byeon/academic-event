@@ -1,12 +1,55 @@
 {
- "collected_at": "2026-12-23T17:59:34+00:00",
+ "collected_at": "2026-12-24T17:51:10+00:00",
  "boards_polled": 83,
  "postings": [
+  {
+   "id": "simplify:1970393557158988",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Microsoft",
+   "title": "Research Intern - Robotics and Control",
+   "location": "Cambridge, UK",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
+   "posted": "2026-12-24",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "control",
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Evolve Technology",
+   "title": "Applied Scientist Intern - CV & Sensor Fusion",
+   "location": "Waltham, MA",
+   "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+   "posted": "2026-12-24",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "sensor fusion"
+   ]
+  },
   {
    "id": "lever:woven-by-toyota:043a9454-7fb3-47a2-8a46-c272d8948016",
    "company": "Woven by Toyota",
    "org_type": "autonomy",
-   "title": "Research Scientist (World Models), Vision AI Platform (Internship)",
+   "title": "Research Scientist (World Models), Vision AI Platform (FY27 Internship)",
    "location": "Tokyo",
    "url": "https://jobs.lever.co/woven-by-toyota/043a9454-7fb3-47a2-8a46-c272d8948016",
    "posted": "2026-12-23",
@@ -31,6 +74,19 @@
     "autonom",
     "control",
     "vision"
+   ]
+  },
+  {
+   "id": "greenhouse:samsungresearchamericainternship:8993554002",
+   "company": "Samsung Research America",
+   "org_type": "lab",
+   "title": "2027 Summer Intern, Security Research Engineer (KNOX)",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002",
+   "posted": "2026-12-23",
+   "pay": null,
+   "matched": [
+    "ai"
    ]
   },
   {
@@ -385,7 +441,7 @@
    "id": "lever:woven-by-toyota:0ce631a1-63bd-4b02-9f53-ff2a0805cef6",
    "company": "Woven by Toyota",
    "org_type": "autonomy",
-   "title": "Robotics Electrical System Design Engineer, Robot PF Hardware (Internship)",
+   "title": "Robotics Electrical System Design Engineer, Robot PF Hardware (FY27 Internship)",
    "location": "Tokyo",
    "url": "https://jobs.lever.co/woven-by-toyota/0ce631a1-63bd-4b02-9f53-ff2a0805cef6",
    "posted": "2026-12-17",
@@ -398,7 +454,7 @@
    "id": "lever:woven-by-toyota:ab01e5d9-3959-4948-b942-3a42e53747c0",
    "company": "Woven by Toyota",
    "org_type": "autonomy",
-   "title": "Robotics Mechanical Engineer, Robot PF Hardware (Internship)",
+   "title": "Robotics Mechanical Engineer, Robot PF Hardware (FY27 Internship)",
    "location": "Tokyo",
    "url": "https://jobs.lever.co/woven-by-toyota/ab01e5d9-3959-4948-b942-3a42e53747c0",
    "posted": "2026-12-17",
@@ -503,7 +559,7 @@
    "id": "lever:woven-by-toyota:1bf44129-f171-4896-ae20-5a1d6e688aaf",
    "company": "Woven by Toyota",
    "org_type": "autonomy",
-   "title": "Machine Learning Platform Engineer (Internship)",
+   "title": "Machine Learning Platform Engineer (FY27 Internship)",
    "location": "Tokyo",
    "url": "https://jobs.lever.co/woven-by-toyota/1bf44129-f171-4896-ae20-5a1d6e688aaf",
    "posted": "2026-12-16",
@@ -516,7 +572,7 @@
    "id": "lever:woven-by-toyota:e91bbef9-676b-4f4b-ab1a-0b08066eab51",
    "company": "Woven by Toyota",
    "org_type": "autonomy",
-   "title": "Research Engineer, Applied Robot Learning (Internship)",
+   "title": "Research Engineer, Applied Robot Learning (FY27 Internship)",
    "location": "Tokyo",
    "url": "https://jobs.lever.co/woven-by-toyota/e91bbef9-676b-4f4b-ab1a-0b08066eab51",
    "posted": "2026-12-16",
@@ -529,7 +585,7 @@
    "id": "lever:woven-by-toyota:5ecb5df1-95b2-41c6-9743-d7dc3b82bad8",
    "company": "Woven by Toyota",
    "org_type": "autonomy",
-   "title": "Software Engineer, Applied Robot Learning (Internship)",
+   "title": "Software Engineer, Applied Robot Learning (FY27 Internship)",
    "location": "Tokyo",
    "url": "https://jobs.lever.co/woven-by-toyota/5ecb5df1-95b2-41c6-9743-d7dc3b82bad8",
    "posted": "2026-12-16",
@@ -1061,27 +1117,6 @@
    ]
   },
   {
-   "id": "simplify:apply",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Bright Machines",
-   "title": "Robotics Engineer Intern",
-   "location": "Burlingame, CA",
-   "url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply",
-   "posted": "2026-12-15",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "terms": [
-    "N/A"
-   ],
-   "matched": [
-    "robot"
-   ]
-  },
-  {
    "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Buyer_R8448",
    "company": "Symbotic",
    "org_type": "robotics",
@@ -1530,26 +1565,13 @@
    "id": "lever:woven-by-toyota:262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa",
    "company": "Woven by Toyota",
    "org_type": "autonomy",
-   "title": "Software Engineer, Robot Platform Software (Internship)",
+   "title": "Software Engineer, Robot Platform Software (FY27 Internship)",
    "location": "Tokyo",
    "url": "https://jobs.lever.co/woven-by-toyota/262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa",
    "posted": "2026-12-07",
    "pay": null,
    "matched": [
     "robot"
-   ]
-  },
-  {
-   "id": "greenhouse:waymo:jobs?gh_jid=8458009",
-   "company": "Waymo",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-   "location": "Mountain View, California",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
-   "posted": "2026-12-07",
-   "pay": null,
-   "matched": [
-    "machine learning"
    ]
   },
   {
@@ -1856,7 +1878,7 @@
    "id": "lever:woven-by-toyota:e56cc0db-ba40-4899-b618-fc17fb82f4b8",
    "company": "Woven by Toyota",
    "org_type": "autonomy",
-   "title": "AI / ML Engineer, Digital Twin Platform (Internship)",
+   "title": "AI / ML Engineer, Digital Twin Platform (FY27 Internship)",
    "location": "Tokyo",
    "url": "https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8",
    "posted": "2026-12-01",
@@ -1871,7 +1893,7 @@
    "company": "Wayve",
    "org_type": "autonomy",
    "title": "Intern, Spatial AI",
-   "location": "Vancouver, Canada",
+   "location": "Office - Sunnyvale USA",
    "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
    "posted": "2026-12-01",
    "pay": "CA$190K",
@@ -2167,7 +2189,7 @@
    "id": "lever:woven-by-toyota:0246a3d2-2a48-4bcd-9726-876322867986",
    "company": "Woven by Toyota",
    "org_type": "autonomy",
-   "title": "Junior ML Platform Engineer, AD (Internship)",
+   "title": "Junior ML Platform Engineer, AD (FY27 Internship)",
    "location": "Tokyo",
    "url": "https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986",
    "posted": "2026-11-24",
@@ -2180,7 +2202,7 @@
    "id": "lever:woven-by-toyota:32514b0d-47b7-45d8-b62a-3910e7bd22f1",
    "company": "Woven by Toyota",
    "org_type": "autonomy",
-   "title": "Machine Learning Engineer (Internship)",
+   "title": "Machine Learning Engineer (FY27 Internship)",
    "location": "Tokyo",
    "url": "https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1",
    "posted": "2026-11-24",
@@ -2193,7 +2215,7 @@
    "id": "lever:woven-by-toyota:7314e017-bebe-4b96-b809-c6bf69a87fdb",
    "company": "Woven by Toyota",
    "org_type": "autonomy",
-   "title": "Machine Learning Engineer, Perception (Internship)",
+   "title": "Machine Learning Engineer, Perception (FY27 Internship)",
    "location": "Tokyo",
    "url": "https://jobs.lever.co/woven-by-toyota/7314e017-bebe-4b96-b809-c6bf69a87fdb",
    "posted": "2026-11-24",
@@ -2201,6 +2223,85 @@
    "matched": [
     "machine learning",
     "perception"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- PhD Applied Scientist, Robotics Planning",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
+   "posted": "2026-11-24",
+   "pay": null,
+   "matched": [
+    "applied scientist",
+    "robot"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
+   "posted": "2026-11-24",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "MBA Intern- Executive Projects",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
+   "posted": "2026-11-24",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Industrial Controls",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
+   "posted": "2026-11-24",
+   "pay": null,
+   "matched": [
+    "controls"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Data-Engineer_R7967",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Data Engineer",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
+   "posted": "2026-11-24",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Co-op- Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
+   "posted": "2026-11-24",
+   "pay": null,
+   "matched": [
+    "intern"
    ]
   },
   {
@@ -2263,85 +2364,6 @@
    ],
    "matched": [
     "simulation"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- PhD Applied Scientist, Robotics Planning",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "applied scientist",
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "MBA Intern- Executive Projects",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Industrial Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "controls"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Data-Engineer_R7967",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Data Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op- Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
-   "posted": "2026-11-23",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -7487,11 +7509,6 @@
    "company": "General Motors",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
-  },
-  {
-   "company": "Toyota Motor North America",
-   "ats": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
   },
   {
    "company": "Boston Dynamics",
