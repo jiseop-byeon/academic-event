@@ -1,7 +1,146 @@
 {
- "collected_at": "2026-12-24T17:51:10+00:00",
+ "collected_at": "2026-12-25T17:52:08+00:00",
  "boards_polled": 83,
  "postings": [
+  {
+   "id": "simplify:532094",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Siemens",
+   "title": "3D Tech Intern",
+   "location": "Huntsville, AL",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094",
+   "posted": "2026-12-25",
+   "degrees": [],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "3d"
+   ]
+  },
+  {
+   "id": "simplify:532871",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Siemens",
+   "title": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+   "location": "Remote in USA",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
+   "posted": "2026-12-25",
+   "degrees": [],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
+  {
+   "id": "simplify:531764",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Siemens",
+   "title": "Scientific ML for Fluid Dynamics Simulations Intern",
+   "location": "Remote in USA; Princeton, NJ",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764",
+   "posted": "2026-12-25",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "simulation"
+   ]
+  },
+  {
+   "id": "simplify:531763",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Siemens",
+   "title": "System Simulation and AI-driven Design Engineer Intern",
+   "location": "Remote in USA; Princeton, NJ",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763",
+   "posted": "2026-12-25",
+   "degrees": [],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "simulation"
+   ]
+  },
+  {
+   "id": "simplify:JobDetail?jobId=133140",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "IBM",
+   "title": "Quantum Control Systems FPGA Developer Intern",
+   "location": "Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140",
+   "posted": "2026-12-25",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "control"
+   ]
+  },
+  {
+   "id": "simplify:JobDetail?jobId=133145",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "IBM",
+   "title": "Quantum Control Distributed Runtime Intern",
+   "location": "Cambridge, MA; Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
+   "posted": "2026-12-25",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "control"
+   ]
+  },
+  {
+   "id": "simplify:OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f1",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Halff",
+   "title": "GIS Intern - Infrastructure Management & Data Analytics",
+   "location": "Austin, TX",
+   "url": "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088",
+   "posted": "2026-12-25",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "infrastructure"
+   ]
+  },
   {
    "id": "simplify:1970393557158988",
    "org_type": "",
@@ -87,6 +226,24 @@
    "pay": null,
    "matched": [
     "ai"
+   ]
+  },
+  {
+   "id": "simplify:application?embed=true",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Primordiant",
+   "title": "Robot Software Intern",
+   "location": "Menlo Park, CA",
+   "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true",
+   "posted": "2026-12-23",
+   "degrees": [],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "robot"
    ]
   },
   {
@@ -2149,6 +2306,85 @@
    ]
   },
   {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- PhD Applied Scientist, Robotics Planning",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
+   "posted": "2026-11-25",
+   "pay": null,
+   "matched": [
+    "applied scientist",
+    "robot"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
+   "posted": "2026-11-25",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "MBA Intern- Executive Projects",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
+   "posted": "2026-11-25",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Industrial Controls",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
+   "posted": "2026-11-25",
+   "pay": null,
+   "matched": [
+    "controls"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Data-Engineer_R7967",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Data Engineer",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
+   "posted": "2026-11-25",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Co-op- Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
+   "posted": "2026-11-25",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
    "id": "greenhouse:samsungresearchamericainternship:8960746002",
    "company": "Samsung Research America",
    "org_type": "lab",
@@ -2223,85 +2459,6 @@
    "matched": [
     "machine learning",
     "perception"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- PhD Applied Scientist, Robotics Planning",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
-   "posted": "2026-11-24",
-   "pay": null,
-   "matched": [
-    "applied scientist",
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
-   "posted": "2026-11-24",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "MBA Intern- Executive Projects",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
-   "posted": "2026-11-24",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Industrial Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
-   "posted": "2026-11-24",
-   "pay": null,
-   "matched": [
-    "controls"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Data-Engineer_R7967",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Data Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
-   "posted": "2026-11-24",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op- Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
-   "posted": "2026-11-24",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -7319,47 +7476,6 @@
    ]
   },
   {
-   "id": "simplify:7667935633764370741",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern - Product Infrastructure",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667935633764370741",
-   "posted": "2026-08-04",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "matched": [
-    "infrastructure"
-   ]
-  },
-  {
-   "id": "simplify:7667935568626043141",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "TikTok",
-   "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Tiktok-Generalized Arch",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667935568626043141",
-   "posted": "2026-08-04",
-   "degrees": [
-    "PhD"
-   ],
-   "terms": [
-    "Fall 2026"
-   ],
-   "matched": [
-    "infrastructure"
-   ]
-  },
-  {
    "id": "simplify:7668881813744191749",
    "org_type": "",
    "pay": null,
@@ -7369,27 +7485,6 @@
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7668881813744191749",
    "posted": "2026-08-04",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "matched": [
-    "infrastructure"
-   ]
-  },
-  {
-   "id": "simplify:7667934792727906565",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "TikTok",
-   "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7667934792727906565",
-   "posted": "2026-08-03",
    "degrees": [
     "Bachelor's",
     "Master's"
