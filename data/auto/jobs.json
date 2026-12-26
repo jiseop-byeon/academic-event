@@ -1,7 +1,554 @@
 {
- "collected_at": "2026-12-25T17:52:08+00:00",
+ "collected_at": "2026-12-26T16:54:45+00:00",
  "boards_polled": 83,
  "postings": [
+  {
+   "id": "simplify:563637173820832",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "STMicroelectronics",
+   "title": "Robot Arm Pick-and-Place Methodology Development Including Machine Vision / Triangulation Intern - Techno Character., Modeling",
+   "location": "Edinburgh, UK",
+   "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820832",
+   "posted": "2026-12-26",
+   "degrees": [],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "robot",
+    "vision"
+   ]
+  },
+  {
+   "id": "simplify:563637173820798",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "STMicroelectronics",
+   "title": "Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation Engineering",
+   "location": "Edinburgh, UK",
+   "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820798",
+   "posted": "2026-12-26",
+   "degrees": [],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "simulation"
+   ]
+  },
+  {
+   "id": "simplify:?ats=successfactors",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Purdue University",
+   "title": "Undergraduate Realtime Simulation Programmer Intern",
+   "location": "West Lafayette, IN",
+   "url": "https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors",
+   "posted": "2026-12-26",
+   "degrees": [],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "simulation"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Physical AI for Dexterous, Contact-Rich Humanoid Manipulation Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "humanoid",
+    "manipulat",
+    "physical ai"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Multimodal Embodied AI Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "embodied"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "3D Object Detection and Recognition Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/1afdc5b2-2971-da4d-c092-267fa50dce8e/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "3d"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Robotic Manipulation and Control of Deformable Objects Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "control",
+    "manipulat",
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Training Efficient Vision + Language Reasoning Models Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/0c4fe71f-8ceb-9bd7-1eb9-ed2c8a2552d1/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "vision"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Multi-modal sensor fusion for predictive maintenance Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/e4fc5513-ad86-50d2-1e59-6d1521319b0f/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "sensor fusion"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "3D Reconstruction of Dynamic Scenes Intern - 3D Reconstruction of Dynamic Scenes",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/499f95a9-5312-3b4a-c925-bc740285eadd/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "3d",
+    "construction"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Physical AI Reasoning Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/6318615a-25da-f43d-5231-0222d2f4a456/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "physical ai"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Anomaly Localization for Industrial Inspection Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/8a5a17ba-e5d8-c75a-018c-127369b6a9ed/apply",
+   "posted": "2026-12-26",
+   "degrees": [],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "localization"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Human-Robot Interaction Based on Multimodal Scene Understanding Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply",
+   "posted": "2026-12-26",
+   "degrees": [],
+   "terms": [
+    "Summer 2027",
+    "Fall 2027",
+    "Winter 2028"
+   ],
+   "matched": [
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Humanoid Dexterous Manipulation Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/48fa3fba-25a6-91c1-9988-3ee91c040ce2/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "humanoid",
+    "manipulat"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Optical sensing for airflow reconstruction Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/e3a567de-f8af-1812-eff9-e062804ee92c/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "construction"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply",
+   "posted": "2026-12-26",
+   "degrees": [],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "control"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Robot Learning Research Intern - Human-Guided Robot Learning and Collaborative Interactions",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/f6dd2a52-d147-50e0-c8ba-a94763926d7c/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Embodied Multi-Agent Cooperation Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/ecf84154-27c2-5e85-2619-24ac7a5093db/apply",
+   "posted": "2026-12-26",
+   "degrees": [],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "embodied"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Robotic Disassembly Intern - Robotic Disassembly",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/bff24001-5489-2b5f-fff3-87abfad75207/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Robotic Disassembly Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/fbb68320-9404-02cb-bbfd-1179523e2346/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Vision-Language-Action Policies for Real-World Robotic Manipulation Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/48928e43-df96-6099-1f1d-18ef820a8e0a/apply",
+   "posted": "2026-12-26",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "manipulat",
+    "robot",
+    "vision"
+   ]
+  },
+  {
+   "id": "simplify:apply",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Embodied AI & Humanoid Robotics Intern",
+   "location": "Cambridge, MA",
+   "url": "https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply",
+   "posted": "2026-12-26",
+   "degrees": [],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "embodied",
+    "humanoid",
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:?ats=successfactors",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Tactical Autonomy Co-op - Group",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600/?ats=successfactors",
+   "posted": "2026-12-26",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Spring 2027"
+   ],
+   "matched": [
+    "autonom"
+   ]
+  },
+  {
+   "id": "simplify:?ats=successfactors",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - Transportation Safety and Resilience Group",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors",
+   "posted": "2026-12-26",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "transportation"
+   ]
+  },
+  {
+   "id": "simplify:?ats=successfactors",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - Air Traffic Control Systems, Group",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors",
+   "posted": "2026-12-26",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "control",
+    "traffic"
+   ]
+  },
+  {
+   "id": "simplify:?ats=successfactors",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - Tactical Autonomy Group",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors",
+   "posted": "2026-12-26",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "autonom"
+   ]
+  },
+  {
+   "id": "simplify:?ats=successfactors",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - Tactical Autonomy Group",
+   "location": "Lexington, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1439585400/?ats=successfactors",
+   "posted": "2026-12-26",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "autonom"
+   ]
+  },
   {
    "id": "simplify:532094",
    "org_type": "",
@@ -75,6 +622,67 @@
    ],
    "matched": [
     "simulation"
+   ]
+  },
+  {
+   "id": "simplify:530519",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Siemens",
+   "title": "Research Intern - Scientific Machine Learning for Physics and Simulation",
+   "location": "Remote in USA",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
+   "posted": "2026-12-25",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "Spring 2027"
+   ],
+   "matched": [
+    "simulation"
+   ]
+  },
+  {
+   "id": "simplify:11713",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Oceaneering",
+   "title": "C++ Robotics Algorithm Developer Intern",
+   "location": "Austin, TX",
+   "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713",
+   "posted": "2026-12-25",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:996478412396",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Lockheed Martin",
+   "title": "Computer Vision Summer Intern - Space",
+   "location": "Littleton, CO",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
+   "posted": "2026-12-25",
+   "degrees": [
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "computer vision"
    ]
   },
   {
@@ -275,19 +883,6 @@
    "pay": null,
    "matched": [
     "machine learning"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Software-Engineer_R7963",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Software Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
-   "posted": "2026-12-22",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -621,19 +1216,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Machine-Learning-Ops_R8202",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - PhD, Physical AI Engineering",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202",
-   "posted": "2026-12-17",
-   "pay": null,
-   "matched": [
-    "physical ai"
-   ]
-  },
-  {
    "id": "ashby:niantic-spatial:77e89f80-3818-4329-a0a1-6eb2b421f70c",
    "company": "Niantic Spatial",
    "org_type": "robotics",
@@ -843,6 +1425,27 @@
    ],
    "matched": [
     "robot"
+   ]
+  },
+  {
+   "id": "simplify:Intern--V-V-Infrastructure_R24639",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Lanteris Space Systems",
+   "title": "Verification and Validation Infrastructure Intern",
+   "location": "San Jose, CA",
+   "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639",
+   "posted": "2026-12-16",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "infrastructure"
    ]
   },
   {
@@ -1274,32 +1877,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Buyer_R8448",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Buyer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Buyer_R8448",
-   "posted": "2026-12-14",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Customer-Success_R8234",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Customer Success",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234",
-   "posted": "2026-12-14",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
    "company": "Skydio",
    "org_type": "robotics",
@@ -1658,19 +2235,6 @@
    "pay": null,
    "matched": [
     "machine learning"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Bot-Controls_R7965",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Bot Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Bot-Controls_R7965",
-   "posted": "2026-12-08",
-   "pay": null,
-   "matched": [
-    "controls"
    ]
   },
   {
@@ -2303,85 +2867,6 @@
    ],
    "matched": [
     "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- PhD Applied Scientist, Robotics Planning",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
-   "posted": "2026-11-25",
-   "pay": null,
-   "matched": [
-    "applied scientist",
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
-   "posted": "2026-11-25",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "MBA Intern- Executive Projects",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
-   "posted": "2026-11-25",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Industrial Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
-   "posted": "2026-11-25",
-   "pay": null,
-   "matched": [
-    "controls"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Data-Engineer_R7967",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Data Engineer",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
-   "posted": "2026-11-25",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op- Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
-   "posted": "2026-11-25",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -3389,20 +3874,6 @@
    ],
    "matched": [
     "autonom"
-   ]
-  },
-  {
-   "id": "greenhouse:waymo:jobs?gh_jid=8358262",
-   "company": "Waymo",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
-   "location": "Mountain View, California, United States",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
-   "posted": "2026-11-06",
-   "pay": null,
-   "matched": [
-    "machine learning",
-    "simulation"
    ]
   },
   {
@@ -7556,27 +8027,6 @@
     "3d",
     "computer vision"
    ]
-  },
-  {
-   "id": "simplify:application?embed=true",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Helsing",
-   "title": "AI Research Intern - 3D Computer Vision - Spatial Intelligence Team",
-   "location": "London, UK; Barcelona, Spain; Paris, France",
-   "url": "https://jobs.ashbyhq.com/282fac21-5bf2-4821-b2e2-c3b80daa375d/6fc5dcac-5449-493b-af25-2dfd90646c60/application?embed=true",
-   "posted": "2026-07-30",
-   "degrees": [
-    "PhD"
-   ],
-   "terms": [
-    "N/A"
-   ],
-   "matched": [
-    "3d",
-    "computer vision"
-   ]
   }
  ],
  "errors": [
@@ -7606,9 +8056,19 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
   },
   {
+   "company": "Toyota Motor North America",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
+  },
+  {
    "company": "Boston Dynamics",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
+  },
+  {
+   "company": "Symbotic",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/Symbotic/jobs"
   },
   {
    "company": "Oshkosh / JLG",
