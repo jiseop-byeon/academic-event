@@ -1,7 +1,121 @@
 {
- "collected_at": "2026-12-27T17:27:41+00:00",
+ "collected_at": "2026-12-28T21:35:58+00:00",
  "boards_polled": 83,
  "postings": [
+  {
+   "id": "lever:woven-by-toyota:d0544c82-e643-4d25-8b94-5d09c22d94d6",
+   "company": "Woven by Toyota",
+   "org_type": "autonomy",
+   "title": "Research Scientist, Foundation Model, Vision AI (FY27 Internship)",
+   "location": "Tokyo",
+   "url": "https://jobs.lever.co/woven-by-toyota/d0544c82-e643-4d25-8b94-5d09c22d94d6",
+   "posted": "2026-12-28",
+   "pay": null,
+   "matched": [
+    "ai",
+    "research scientist",
+    "vision"
+   ]
+  },
+  {
+   "id": "lever:woven-by-toyota:0be724fc-85ea-4dff-a511-e0ef69cd05f8",
+   "company": "Woven by Toyota",
+   "org_type": "autonomy",
+   "title": "Robotics Operations Engineer, Robot PF Software (FY27 Internship)",
+   "location": "Tokyo",
+   "url": "https://jobs.lever.co/woven-by-toyota/0be724fc-85ea-4dff-a511-e0ef69cd05f8",
+   "posted": "2026-12-28",
+   "pay": null,
+   "matched": [
+    "robot"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Customer-Success_R8234",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Customer Success",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234",
+   "posted": "2026-12-28",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Robot-Perception_R7964",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- Robot Perception",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
+   "posted": "2026-12-28",
+   "pay": null,
+   "matched": [
+    "perception",
+    "robot"
+   ]
+  },
+  {
+   "id": "simplify:?ats=successfactors",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "National Research Council Canada",
+   "title": "Postdoctoral Research Intern - Reinforcement Learning and Vision",
+   "location": "Hamilton, ON, Canada",
+   "url": "https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Hamilton-Stagiaire-de-recherche-postdoctorale,-Apprentissage-par-renforcement-et-la-vision-ON/596863917/?ats=successfactors",
+   "posted": "2026-12-28",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "reinforcement",
+    "vision"
+   ]
+  },
+  {
+   "id": "simplify:1133916569076",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "MTSI",
+   "title": "Modeling & Simulation Analysis Intern",
+   "location": "St. Louis, MO",
+   "url": "https://mtsi-va.eightfold.ai/careers/job/1133916569076",
+   "posted": "2026-12-28",
+   "degrees": [],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "simulation"
+   ]
+  },
+  {
+   "id": "simplify:744000169163197",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Intuitive Surgical",
+   "title": "Reinforcement Learning Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197",
+   "posted": "2026-12-28",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "reinforcement"
+   ]
+  },
   {
    "id": "simplify:application?c=kypersonnelcabinet",
    "org_type": "",
@@ -568,6 +682,19 @@
    ]
   },
   {
+   "id": "lever:woven-by-toyota:e2af2a7e-84af-4805-8813-ac94af948f45",
+   "company": "Woven by Toyota",
+   "org_type": "autonomy",
+   "title": "ML Engineer, Offboard ML Behavior (FY27 Internship)",
+   "location": "Tokyo",
+   "url": "https://jobs.lever.co/woven-by-toyota/e2af2a7e-84af-4805-8813-ac94af948f45",
+   "posted": "2026-12-25",
+   "pay": null,
+   "matched": [
+    "ml"
+   ]
+  },
+  {
    "id": "simplify:532094",
    "org_type": "",
    "pay": null,
@@ -714,28 +841,6 @@
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140",
    "posted": "2026-12-25",
    "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "matched": [
-    "control"
-   ]
-  },
-  {
-   "id": "simplify:JobDetail?jobId=133145",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "IBM",
-   "title": "Quantum Control Distributed Runtime Intern",
-   "location": "Cambridge, MA; Yorktown Heights, NY",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
-   "posted": "2026-12-25",
-   "degrees": [
-    "Bachelor's",
     "Master's",
     "PhD"
    ],
@@ -1200,6 +1305,19 @@
    ]
   },
   {
+   "id": "workday:cat.wd5.myworkdayjobs.com:Software-Intern_R0000407583",
+   "company": "Caterpillar",
+   "org_type": "construction-tech",
+   "title": "Software Intern",
+   "location": "Wuxi, Jiangsu",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Wuxi-Jiangsu/Software-Intern_R0000407583",
+   "posted": "2026-12-21",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
    "id": "simplify:790320171999",
    "org_type": "",
    "pay": null,
@@ -1218,6 +1336,19 @@
    "matched": [
     "control",
     "traffic"
+   ]
+  },
+  {
+   "id": "workday:cat.wd5.myworkdayjobs.com:Caterpillar-Indonesia-Batam---Internship-Program-2027_R0000408991",
+   "company": "Caterpillar",
+   "org_type": "construction-tech",
+   "title": "Caterpillar Indonesia Batam - Internship Program 2027",
+   "location": "Batam, Kepulauan Riau",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Batam-Kepulauan-Riau/Caterpillar-Indonesia-Batam---Internship-Program-2027_R0000408991",
+   "posted": "2026-12-18",
+   "pay": null,
+   "matched": [
+    "intern"
    ]
   },
   {
@@ -1336,6 +1467,19 @@
    ],
    "matched": [
     "robot"
+   ]
+  },
+  {
+   "id": "workday:cat.wd5.myworkdayjobs.com:Quality-Intern_R0000409485",
+   "company": "Caterpillar",
+   "org_type": "construction-tech",
+   "title": "Quality Intern",
+   "location": "Suzhou, Jiangsu",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Suzhou-Jiangsu/Quality-Intern_R0000409485",
+   "posted": "2026-12-17",
+   "pay": null,
+   "matched": [
+    "intern"
    ]
   },
   {
@@ -1934,19 +2078,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Intern--Customer-Success_R8234",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Customer Success",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234",
-   "posted": "2026-12-14",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
    "company": "Skydio",
    "org_type": "robotics",
@@ -2308,19 +2439,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Bot-Controls_R7965",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- Bot Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Bot-Controls_R7965",
-   "posted": "2026-12-08",
-   "pay": null,
-   "matched": [
-    "controls"
-   ]
-  },
-  {
    "id": "greenhouse:samsungresearchamericainternship:8975329002",
    "company": "Samsung Research America",
    "org_type": "lab",
@@ -2482,6 +2600,19 @@
    ],
    "matched": [
     "robot"
+   ]
+  },
+  {
+   "id": "workday:cat.wd5.myworkdayjobs.com:Intern-Engineering_R0000408149-1",
+   "company": "Caterpillar",
+   "org_type": "construction-tech",
+   "title": "Intern Engineering",
+   "location": "Rio de Janeiro, Rio de Janeiro",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Rio-de-Janeiro-Rio-de-Janeiro/Intern-Engineering_R0000408149-1",
+   "posted": "2026-12-04",
+   "pay": null,
+   "matched": [
+    "intern"
    ]
   },
   {
@@ -2959,7 +3090,7 @@
    "title": "Intern- PhD Applied Scientist, Robotics Planning",
    "location": "USA Wilmington,  MA - HQ",
    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
-   "posted": "2026-11-27",
+   "posted": "2026-11-28",
    "pay": null,
    "matched": [
     "applied scientist",
@@ -2973,7 +3104,7 @@
    "title": "Intern - Hardware Engineer",
    "location": "USA Wilmington, MA - ITC",
    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
-   "posted": "2026-11-27",
+   "posted": "2026-11-28",
    "pay": null,
    "matched": [
     "intern"
@@ -2986,7 +3117,7 @@
    "title": "MBA Intern- Executive Projects",
    "location": "USA Wilmington,  MA - HQ",
    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
-   "posted": "2026-11-27",
+   "posted": "2026-11-28",
    "pay": null,
    "matched": [
     "intern"
@@ -2999,7 +3130,7 @@
    "title": "Intern - Industrial Controls",
    "location": "USA Wilmington,  MA - HQ",
    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
-   "posted": "2026-11-27",
+   "posted": "2026-11-28",
    "pay": null,
    "matched": [
     "controls"
@@ -3012,7 +3143,7 @@
    "title": "Intern- Data Engineer",
    "location": "USA Wilmington,  MA - HQ",
    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967",
-   "posted": "2026-11-27",
+   "posted": "2026-11-28",
    "pay": null,
    "matched": [
     "intern"
@@ -3025,7 +3156,33 @@
    "title": "Co-op- Hardware Engineer",
    "location": "USA Wilmington, MA - ITC",
    "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
-   "posted": "2026-11-27",
+   "posted": "2026-11-28",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:cat.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Corporate-Intern--Manufacturing_R0000380454",
+   "company": "Caterpillar",
+   "org_type": "construction-tech",
+   "title": "2027 Summer Corporate Intern- Manufacturing",
+   "location": "11 Locations",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Decatur-Illinois/XMLNAME-2027-Summer-Corporate-Intern--Manufacturing_R0000380454",
+   "posted": "2026-11-28",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:cat.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Corporate-Intern---Environmental--Health-and-Safety_R0000380458",
+   "company": "Caterpillar",
+   "org_type": "construction-tech",
+   "title": "2027 Summer Corporate Intern - Environmental, Health and Safety",
+   "location": "Peoria, Illinois",
+   "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Peoria-Illinois/XMLNAME-2027-Summer-Corporate-Intern---Environmental--Health-and-Safety_R0000380458",
+   "posted": "2026-11-28",
    "pay": null,
    "matched": [
     "intern"
@@ -3329,26 +3486,6 @@
    ],
    "terms": [
     "Summer 2027"
-   ],
-   "matched": [
-    "robot"
-   ]
-  },
-  {
-   "id": "simplify:25016336",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Texas Instruments",
-   "title": "Systems Engineer Intern - Robotics and AI",
-   "location": "Dallas, TX",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336",
-   "posted": "2026-11-19",
-   "degrees": [
-    "PhD"
-   ],
-   "terms": [
-    "Summer 2026"
    ],
    "matched": [
     "robot"
@@ -6880,6 +7017,28 @@
    ]
   },
   {
+   "id": "simplify:Robot-Perception_R7964",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Symbotic",
+   "title": "Robot Perception",
+   "location": "Wilmington, MA",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
+   "posted": "2026-09-21",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "perception",
+    "robot"
+   ]
+  },
+  {
    "id": "simplify:Bot-Controls_R7965",
    "org_type": "",
    "pay": null,
@@ -8168,27 +8327,6 @@
    "matched": [
     "perception"
    ]
-  },
-  {
-   "id": "simplify:4941957101?gh_jid=4941957101",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Helsing",
-   "title": "AI Research Intern - 3D Computer Vision",
-   "location": "London, UK; Paris, France; Berlin, Germany",
-   "url": "https://helsing.ai/jobs/4941957101?gh_jid=4941957101",
-   "posted": "2026-07-30",
-   "degrees": [
-    "PhD"
-   ],
-   "terms": [
-    "Fall 2026"
-   ],
-   "matched": [
-    "3d",
-    "computer vision"
-   ]
   }
  ],
  "errors": [
@@ -8218,11 +8356,6 @@
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs"
   },
   {
-   "company": "Toyota Motor North America",
-   "ats": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs"
-  },
-  {
    "company": "Boston Dynamics",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs"
@@ -8241,11 +8374,6 @@
    "company": "HP (SitePrint)",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs"
-  },
-  {
-   "company": "Caterpillar",
-   "ats": "workday",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs"
   },
   {
    "company": "Bentley Systems",
