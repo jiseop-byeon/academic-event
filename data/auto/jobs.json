@@ -1,7 +1,57 @@
 {
- "collected_at": "2026-12-30T23:20:38+00:00",
+ "collected_at": "2026-12-31T18:53:58+00:00",
  "boards_polled": 83,
  "postings": [
+  {
+   "id": "greenhouse:samsungresearchamericainternship:9001225002",
+   "company": "Samsung Research America",
+   "org_type": "lab",
+   "title": "2027 Summer Intern, AI Wireless Research",
+   "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002",
+   "posted": "2026-12-31",
+   "pay": null,
+   "matched": [
+    "ai"
+   ]
+  },
+  {
+   "id": "greenhouse:samsungresearchamericainternship:8993715002",
+   "company": "Samsung Research America",
+   "org_type": "lab",
+   "title": "2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence",
+   "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
+   "posted": "2026-12-31",
+   "pay": null,
+   "matched": [
+    "ai",
+    "deep learning",
+    "imitation",
+    "perception",
+    "reinforcement",
+    "vision"
+   ]
+  },
+  {
+   "id": "simplify:R0089451",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "UVA Health",
+   "title": "Undergraduate / Graduate Research Assistant Intern - VR/AR Developer",
+   "location": "Charlottesville, VA",
+   "url": "https://careers.uvahealth.org/us/en/job/R0089451",
+   "posted": "2026-12-30",
+   "degrees": [],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "ar",
+    "vr"
+   ]
+  },
   {
    "id": "ashby:skydio:8994767e-fd53-4ca2-b0ef-fe0923c1e260",
    "company": "Skydio",
@@ -13,6 +63,44 @@
    "pay": null,
    "matched": [
     "autonom"
+   ]
+  },
+  {
+   "id": "simplify:R117720",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "MITRE",
+   "title": "Autonomous Systems Intern",
+   "location": "McLean, VA",
+   "url": "https://careers.mitre.org/us/en/job/R117720",
+   "posted": "2026-12-30",
+   "degrees": [],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "autonom"
+   ]
+  },
+  {
+   "id": "simplify:2528",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Idaho National Laboratory",
+   "title": "Radiation-Hardened Electronics Simulation Intern",
+   "location": "Idaho Falls, ID",
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2528",
+   "posted": "2026-12-30",
+   "degrees": [
+    "Master's"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "simulation"
    ]
   },
   {
@@ -1377,19 +1465,6 @@
    ]
   },
   {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern – Research and Developement – Display Optical Simulation",
-   "location": "Warren, Michigan, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740",
-   "posted": "2026-12-21",
-   "pay": null,
-   "matched": [
-    "simulation"
-   ]
-  },
-  {
    "id": "simplify:XMLNAME-2027-Summer-Intern---Research-and-Developement---Dis",
    "org_type": "",
    "pay": null,
@@ -1452,60 +1527,6 @@
    "matched": [
     "control",
     "traffic"
-   ]
-  },
-  {
-   "id": "workday:hp.wd5.myworkdayjobs.com:Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1",
-   "company": "HP (SitePrint)",
-   "org_type": "construction-tech",
-   "title": "Software and Engineering Intern Roles - Imaging and Print",
-   "location": "Corvallis, Oregon, United States",
-   "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1",
-   "posted": "2026-12-18",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (PhD)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
-   "posted": "2026-12-18",
-   "pay": null,
-   "matched": [
-    "autonom",
-    "machine learning"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655",
-   "posted": "2026-12-18",
-   "pay": null,
-   "matched": [
-    "autonom",
-    "machine learning"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Intern - Product Management, Vehicle Autonomy (MS or MBA)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449",
-   "posted": "2026-12-18",
-   "pay": null,
-   "matched": [
-    "autonom"
    ]
   },
   {
@@ -1781,19 +1802,6 @@
    ]
   },
   {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Research-and-Development---Defense-Lab-Modeling-and-Simulation_JR-202621729",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern - Research and Development - Defense Lab Modeling and Simulation",
-   "location": "Warren, Michigan, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Defense-Lab-Modeling-and-Simulation_JR-202621729",
-   "posted": "2026-12-16",
-   "pay": null,
-   "matched": [
-    "simulation"
-   ]
-  },
-  {
    "id": "greenhouse:figureai:4736955006",
    "company": "Figure AI",
    "org_type": "robotics",
@@ -2025,27 +2033,6 @@
    ],
    "matched": [
     "autonom"
-   ]
-  },
-  {
-   "id": "simplify:Internship---Data-Science---Computer-Vision_J-00361796",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "ASML",
-   "title": "Engineering Intern - Data Science & Computer Vision",
-   "location": "San Diego, CA",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796",
-   "posted": "2026-12-16",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "terms": [
-    "N/A"
-   ],
-   "matched": [
-    "computer vision"
    ]
   },
   {
@@ -2315,19 +2302,6 @@
     "humanoid",
     "mechatronic",
     "robot"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern – Software Engineer, AV/AI Platform",
-   "location": "3 Locations",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
-   "posted": "2026-12-13",
-   "pay": null,
-   "matched": [
-    "ai"
    ]
   },
   {
@@ -2773,19 +2747,6 @@
    ]
   },
   {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern - AI Acceleration Engineering",
-   "location": "Warren, Michigan, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
-   "posted": "2026-12-04",
-   "pay": null,
-   "matched": [
-    "ai"
-   ]
-  },
-  {
    "id": "lever:tri:11f5b186-4016-43b8-b180-12ec70f95149",
    "company": "Toyota Research Institute",
    "org_type": "lab",
@@ -3044,6 +3005,72 @@
    ]
   },
   {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- PhD Applied Scientist, Robotics Planning",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
+   "posted": "2026-12-01",
+   "pay": null,
+   "matched": [
+    "applied scientist",
+    "robot"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
+   "posted": "2026-12-01",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "MBA Intern- Executive Projects",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
+   "posted": "2026-12-01",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Industrial Controls",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
+   "posted": "2026-12-01",
+   "pay": null,
+   "matched": [
+    "controls"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Co-op- Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
+   "posted": "2026-12-01",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
    "id": "ashby:skydio:ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
    "company": "Skydio",
    "org_type": "robotics",
@@ -3124,27 +3151,6 @@
    ]
   },
   {
-   "id": "simplify:Internship---Virtual-Training-Development_J-00359208",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "ASML",
-   "title": "Virtual Training Simulation Engineering Intern - Virtual Training Development",
-   "location": "San Diego, CA",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208",
-   "posted": "2026-12-01",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "terms": [
-    "N/A"
-   ],
-   "matched": [
-    "simulation"
-   ]
-  },
-  {
    "id": "greenhouse:waymo:jobs?gh_jid=8414710",
    "company": "Waymo",
    "org_type": "autonomy",
@@ -3212,72 +3218,6 @@
    ]
   },
   {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- PhD Applied Scientist, Robotics Planning",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "applied scientist",
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "MBA Intern- Executive Projects",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Industrial Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "controls"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op- Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
    "id": "simplify:Hardware-Applications-Engineering-Intern--Physical-AI---Summ",
    "org_type": "",
    "pay": null,
@@ -3317,210 +3257,6 @@
    ],
    "matched": [
     "robot"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern - AI/ML Engineer - Autonomous Vehicles",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "ml"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern - AI/ML Engineer, Autonomous Vehicle: Simulation",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "ml",
-    "simulation"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Intern - AI/ML Engineer, Autonomous Vehicle ML Infrastructure",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "ml"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicles--Simulation--PhD-_JR-202621511",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern – AI/ML Engineer, Autonomous Vehicles: Simulation (PhD)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicles--Simulation--PhD-_JR-202621511",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "ml",
-    "simulation"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Intern---AI-ML-Engineer---Capacity---Performance-Engineering--Autonomous-Vehicles_JR-202622406",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Intern - AI/ML Engineer - Capacity & Performance Engineering, Autonomous Vehicles",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer---Capacity---Performance-Engineering--Autonomous-Vehicles_JR-202622406",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "ml"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern,  Data Scaling, Embodied AI",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, SEAM, Embodied AI (PhD)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI--Masters-_JR-202622537",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, SEAM, Embodied AI (Masters)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI--Masters-_JR-202622537",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, AI Research, Embodied AI (PhD)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI_JR-202622146",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI--Masters-_JR-202622535",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, AI Research, Embodied AI (Masters)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI--Masters-_JR-202622535",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI--Masters-_JR-202622540",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern,  Data Scaling, Embodied AI (Masters)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI--Masters-_JR-202622540",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI_JR-202622135",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, Onboard Autonomy, Embodied AI (PhD)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI_JR-202622135",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI--Masters-_JR-202622543",
-   "company": "General Motors",
-   "org_type": "autonomy",
-   "title": "2027 Summer Intern, Onboard Autonomy, Embodied AI (Masters)",
-   "location": "Sunnyvale, California, United States of America",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI--Masters-_JR-202622543",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "ai",
-    "autonom",
-    "embodied"
-   ]
-  },
-  {
-   "id": "workday:bentleysystems.wd5.myworkdayjobs.com:Intern_R151",
-   "company": "Bentley Systems",
-   "org_type": "construction-tech",
-   "title": "Intern",
-   "location": "2 Locations",
-   "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Hoofddorp-North-Holland-Netherlands/Intern_R151",
-   "posted": "2026-11-30",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -8440,26 +8176,6 @@
    ]
   },
   {
-   "id": "simplify:detail",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "ByteDance",
-   "title": "Student Researcher - LLM Post Training - Agent & Reinforcement Learning",
-   "location": "San Jose, CA",
-   "url": "https://jobs.bytedance.com/en/position/7670325736893565189/detail",
-   "posted": "2026-08-05",
-   "degrees": [
-    "PhD"
-   ],
-   "terms": [
-    "N/A"
-   ],
-   "matched": [
-    "reinforcement"
-   ]
-  },
-  {
    "id": "simplify:7668881813744191749",
    "org_type": "",
    "pay": null,
@@ -8566,6 +8282,11 @@
    "company": "Trimble",
    "ats": "workday",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://trimble.wd1.myworkdayjobs.com/wday/cxs/trimble/TrimbleCareers/jobs"
+  },
+  {
+   "company": "HP (SitePrint)",
+   "ats": "workday",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs"
   },
   {
    "company": "Caterpillar",
