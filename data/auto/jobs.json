@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-31T18:53:58+00:00",
+ "collected_at": "2027-01-01T18:55:57+00:00",
  "boards_polled": 83,
  "postings": [
   {
@@ -31,6 +31,47 @@
     "perception",
     "reinforcement",
     "vision"
+   ]
+  },
+  {
+   "id": "simplify:102",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Overwatch Imaging",
+   "title": "Computer Vision Intern - Computer Vision/AI",
+   "location": "Hood River, OR",
+   "url": "https://overwatchimaging.bamboohr.com/careers/102/",
+   "posted": "2026-12-31",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "terms": [
+    "N/A"
+   ],
+   "matched": [
+    "computer vision"
+   ]
+  },
+  {
+   "id": "simplify:XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accele",
+   "org_type": "",
+   "pay": null,
+   "source": "simplify",
+   "company": "Genentech",
+   "title": "Summer Intern - R&D Autonomous Lab Accelerator",
+   "location": "South SF",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632",
+   "posted": "2026-12-31",
+   "degrees": [
+    "PhD"
+   ],
+   "terms": [
+    "Summer 2027"
+   ],
+   "matched": [
+    "autonom"
    ]
   },
   {
@@ -1002,26 +1043,6 @@
    "degrees": [],
    "terms": [
     "N/A"
-   ],
-   "matched": [
-    "simulation"
-   ]
-  },
-  {
-   "id": "simplify:530519",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "Siemens",
-   "title": "Research Intern - Scientific Machine Learning for Physics and Simulation",
-   "location": "Remote in USA",
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
-   "posted": "2026-12-25",
-   "degrees": [
-    "PhD"
-   ],
-   "terms": [
-    "Spring 2027"
    ],
    "matched": [
     "simulation"
@@ -2907,6 +2928,72 @@
    ]
   },
   {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern- PhD Applied Scientist, Robotics Planning",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
+   "posted": "2026-12-02",
+   "pay": null,
+   "matched": [
+    "applied scientist",
+    "robot"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
+   "posted": "2026-12-02",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "MBA Intern- Executive Projects",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
+   "posted": "2026-12-02",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Intern - Industrial Controls",
+   "location": "USA Wilmington,  MA - HQ",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
+   "posted": "2026-12-02",
+   "pay": null,
+   "matched": [
+    "controls"
+   ]
+  },
+  {
+   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
+   "company": "Symbotic",
+   "org_type": "robotics",
+   "title": "Co-op- Hardware Engineer",
+   "location": "USA Wilmington, MA - ITC",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
+   "posted": "2026-12-02",
+   "pay": null,
+   "matched": [
+    "intern"
+   ]
+  },
+  {
    "id": "greenhouse:samsungresearchamericainternship:8969975002",
    "company": "Samsung Research America",
    "org_type": "lab",
@@ -2938,6 +3025,19 @@
    ],
    "matched": [
     "computer vision"
+   ]
+  },
+  {
+   "id": "workday:bentleysystems.wd5.myworkdayjobs.com:Intern_R151",
+   "company": "Bentley Systems",
+   "org_type": "construction-tech",
+   "title": "Intern",
+   "location": "2 Locations",
+   "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Hoofddorp-North-Holland-Netherlands/Intern_R151",
+   "posted": "2026-12-02",
+   "pay": null,
+   "matched": [
+    "intern"
    ]
   },
   {
@@ -3002,72 +3102,6 @@
     "imitation",
     "machine learning",
     "reinforcement"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:PhD-Applied-Scientist--Routing_R7966",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern- PhD Applied Scientist, Robotics Planning",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966",
-   "posted": "2026-12-01",
-   "pay": null,
-   "matched": [
-    "applied scientist",
-    "robot"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R8101",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101",
-   "posted": "2026-12-01",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:MBA-Intern--Executive-Projects_R8293",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "MBA Intern- Executive Projects",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/MBA-Intern--Executive-Projects_R8293",
-   "posted": "2026-12-01",
-   "pay": null,
-   "matched": [
-    "intern"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Industrial-Controls_R7973",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Intern - Industrial Controls",
-   "location": "USA Wilmington,  MA - HQ",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Industrial-Controls_R7973",
-   "posted": "2026-12-01",
-   "pay": null,
-   "matched": [
-    "controls"
-   ]
-  },
-  {
-   "id": "workday:symbotic.wd504.myworkdayjobs.com:Hardware-Engineer_R7976",
-   "company": "Symbotic",
-   "org_type": "robotics",
-   "title": "Co-op- Hardware Engineer",
-   "location": "USA Wilmington, MA - ITC",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976",
-   "posted": "2026-12-01",
-   "pay": null,
-   "matched": [
-    "intern"
    ]
   },
   {
@@ -8194,46 +8228,6 @@
    ],
    "matched": [
     "infrastructure"
-   ]
-  },
-  {
-   "id": "simplify:detail",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "ByteDance",
-   "title": "Software Engineer Intern - AI Infrastructure Compute",
-   "location": "San Jose, CA",
-   "url": "https://jobs.bytedance.com/en/position/7667377525182662965/detail",
-   "posted": "2026-08-03",
-   "degrees": [
-    "Master's"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "matched": [
-    "infrastructure"
-   ]
-  },
-  {
-   "id": "simplify:detail",
-   "org_type": "",
-   "pay": null,
-   "source": "simplify",
-   "company": "ByteDance",
-   "title": "AI Perception Intern - Pico",
-   "location": "San Jose, CA",
-   "url": "https://jobs.bytedance.com/en/position/7665457718334425349/detail",
-   "posted": "2026-08-03",
-   "degrees": [
-    "PhD"
-   ],
-   "terms": [
-    "Summer 2027"
-   ],
-   "matched": [
-    "perception"
    ]
   }
  ],
